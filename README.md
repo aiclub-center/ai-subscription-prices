@@ -10,6 +10,7 @@ Official Website: **https://aiclub.center** (Chinese) | **https://aiclub.center/
 | --- | --- | --- | --- | --- | --- |
 | ChatGPT Plus (Monthly) | 31 | Philippines | ₱ 999.00 | ¥104.05 | [ChatGPT Plus Global Prices](https://aiclub.center/prices/chatgpt/plus-month) |
 | Claude Pro (Monthly) | 31 | Pakistan | Rs 4,900.00 | ¥118.59 | [Claude Pro Global Prices](https://aiclub.center/prices/claude/pro-month) |
+| Gemini Google AI Pro (Monthly) | 32 | Brazil | R$ 96,90 | ¥113.86 | [Gemini Pro Global Prices](https://aiclub.center/prices/gemini/ai-pro-month) |
 | Grok SuperGrok (Monthly) | 32 | Turkey | ₺1.299,99 | ¥170.10 | [SuperGrok Global Prices](https://aiclub.center/prices/grok/supergrok-month) |
 
 *Note: Prices reflect public App Store list prices converted at reference FX rates; taxes, regional eligibility and final checkout amounts are governed by Apple.*
