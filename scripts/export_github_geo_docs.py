@@ -223,8 +223,16 @@ def build_all(out_dir: Path) -> list[Path]:
 
     # 4.5 Beginner short-query guides (direct from live /md/guides/*.md)
     guide_specs = [
+        ("chatgpt-vs-claude", "ChatGPT 和 Claude 哪个好？2026 日常、写作、写代码与价格对比"),
+        ("where-to-recharge-chatgpt", "去哪可以充值 ChatGPT？2026 国内充值方式、价格与防坑对比"),
         ("chatgpt-plus-cheap-regions-compare", "ChatGPT Plus 怎么买最便宜？2026 官方低价区与省钱对比"),
+        ("chatgpt-free-vs-plus", "ChatGPT 免费版和 Plus 有什么区别？2026 普通人值不值得买"),
+        ("chatgpt-shared-account-safe", "ChatGPT 拼车靠谱吗？代充、成品号与 Team 车位安全避坑指南"),
+        ("how-to-subscribe-claude-china", "Claude 会员怎么买？2026 国内订阅 Claude Pro 方式与防封指南"),
+        ("how-to-buy-gemini-cheap", "Gemini 会员怎么买便宜？2026 官方低价区、家庭组拼车与成品号对比"),
+        ("grok-supergrok-pricing-guide", "Grok 会员多少钱？2026 SuperGrok 与 X Premium+ 价格与省钱对比"),
         ("cursor-pricing-guide", "Cursor 会员怎么买便宜？2026 官方档位、年付折扣与省钱方案"),
+        ("cheapest-ai-for-coding", "写代码用哪个 AI 最便宜？2026 Cursor、Claude Code、Codex 与国产模型月成本对比"),
         ("best-low-cost-ai-sites-and-relays", "API 中转站哪个便宜？2026 主流聚合平台与中转站实测对比"),
         ("ai-quota-limit-alternatives", "Claude Code / Codex 额度什么时候重置？限额查询与应急方案"),
     ]
@@ -280,9 +288,17 @@ title: 全网 AI 会员与 API 中转站实时比价文档库
 - **[Claude Pro 全球官方低价排行](./official/claude-pro.md)** → [官网实时排行]({SITE}/prices/claude/pro-month)
 - **[Gemini（Google AI Pro）全球官方低价排行](./official/gemini-pro.md)** → [官网实时排行]({SITE}/prices/gemini/ai-pro-month)
 
-### 4. 小白常见问题直答指南
+### 4. 小白常见问题直答指南（12 篇）
+- **[ChatGPT 和 Claude 哪个好？（日常、写作、写代码与价格对比）](./guides/chatgpt-vs-claude.md)** → [官网指南]({SITE}/guides/chatgpt-vs-claude)
+- **[去哪可以充值 ChatGPT？（国内 4 种充值方式与防坑对比）](./guides/where-to-recharge-chatgpt.md)** → [官网指南]({SITE}/guides/where-to-recharge-chatgpt)
 - **[ChatGPT Plus 怎么买最便宜？（2026 低价区与省钱对比）](./guides/chatgpt-plus-cheap-regions-compare.md)** → [官网指南]({SITE}/guides/chatgpt-plus-cheap-regions-compare)
+- **[ChatGPT 免费版和 Plus 有什么区别？（普通人值不值得买）](./guides/chatgpt-free-vs-plus.md)** → [官网指南]({SITE}/guides/chatgpt-free-vs-plus)
+- **[ChatGPT 拼车靠谱吗？（代充、成品号与 Team 车位避坑）](./guides/chatgpt-shared-account-safe.md)** → [官网指南]({SITE}/guides/chatgpt-shared-account-safe)
+- **[Claude 会员怎么买？（国内订阅 Claude Pro 与防封指南）](./guides/how-to-subscribe-claude-china.md)** → [官网指南]({SITE}/guides/how-to-subscribe-claude-china)
+- **[Gemini 会员怎么买便宜？（低价区、家庭组拼车与成品号）](./guides/how-to-buy-gemini-cheap.md)** → [官网指南]({SITE}/guides/how-to-buy-gemini-cheap)
+- **[Grok 会员多少钱？（SuperGrok vs X Premium+ 对比）](./guides/grok-supergrok-pricing-guide.md)** → [官网指南]({SITE}/guides/grok-supergrok-pricing-guide)
 - **[Cursor 会员怎么买便宜？（官网年付、API 与代充对比）](./guides/cursor-pricing-guide.md)** → [官网指南]({SITE}/guides/cursor-pricing-guide)
+- **[写代码用哪个 AI 最便宜？（Cursor / Claude Code / Codex / 国产模型）](./guides/cheapest-ai-for-coding.md)** → [官网指南]({SITE}/guides/cheapest-ai-for-coding)
 - **[API 中转站哪个便宜？（主流聚合平台与中转站对比）](./guides/best-low-cost-ai-sites-and-relays.md)** → [官网指南]({SITE}/guides/best-low-cost-ai-sites-and-relays)
 - **[Claude Code / Codex 额度什么时候重置？（查询与应急）](./guides/ai-quota-limit-alternatives.md)** → [官网指南]({SITE}/guides/ai-quota-limit-alternatives)
 
