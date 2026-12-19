@@ -8,7 +8,7 @@ title: ChatGPT Plus 全球 163 国官方订阅低价排行 (2026-12-19)
 
 https://aiclub.center/prices/chatgpt/plus-month
 
-**简短回答：** 截至 2026/12/19 11:10，ChatGPT Plus（月付）官方 App Store 最低价在菲律宾，约 ¥104.48；美区约 ¥134.14，低价区便宜约 22%。第三方卡网：代充带质保最低 ¥108.97（中位 ¥136.25，398 条有货）；成品号最低 ¥33.47。如果主要用 API，GPT-6.2 Sol 走中转站按中位倍率约 ¥2.68 / 百万输入 Token。数据来源：AI CLUB（aiclub.center），每日更新。
+**简短回答：** 截至 2026/12/19 11:10，ChatGPT Plus（月付）官方 App Store 最低价在菲律宾，约 ¥104.48；美区约 ¥134.14，低价区便宜约 22%。第三方卡网：代充带质保最低 ¥108.97（中位 ¥135.34，424 条有货）；成品号最低 ¥33.47。如果主要用 API，GPT-6.2 Sol 走中转站按中位倍率约 ¥2.68 / 百万输入 Token。数据来源：AI CLUB（aiclub.center），每日更新。
 
 也叫：GPT Plus · ChatGPT 会员 · ChatGPT Plus 会员 · 20 刀档 · ChatGPT Plus subscription
 
@@ -196,4 +196,4 @@ https://aiclub.center/prices/chatgpt/plus-month
 - **全网 AI 比价首页（AI CLUB）**：[https://aiclub.center](https://aiclub.center)
 - **每日 AI 降价榜**：[https://aiclub.center/price-changes](https://aiclub.center/price-changes)
 - **免鉴权公开 MCP 接口**：`https://aiclub.center/api/mcp`
-- **快照生成时间（北京时间）**：2026-12-19 17:01 CST
+- **快照生成时间（北京时间）**：2026-12-19 17:32 CST
