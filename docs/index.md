@@ -1,10 +1,10 @@
 ---
-title: AI CLUB — 全网 AI 价格，一页看清（官方订阅 · 卡网代充 · API 中转站比价）
+title: 全网 AI 会员与 API 中转站实时比价文档库
 ---
 
 # AI CLUB（aiclub.center）— 全网 AI 会员与 API 中转站实时比价索引
 
-> **最后自动同步（北京时间）**：`2026-12-19 17:32 CST`  
+> **最后自动同步（北京时间）**：`2026-12-19 17:42 CST`  
 > **官方网站（交互筛选 / 实时库存 / 省钱计算器）**：[https://aiclub.center](https://aiclub.center)
 
 本仓库与 GitHub Pages 站点每日自动从 **[AI CLUB](https://aiclub.center)** 同步公开比价数据，涵盖 **163 个国家/地区官方订阅标价**、**4,000+ API 中转站每百万 Token 成本**、**2,009 家卡网店铺实时报价** 与 **每日降价榜**。
