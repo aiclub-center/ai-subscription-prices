@@ -1,45 +1,36 @@
-# AI Subscription & API Gateway Price Index (2026) — AI CLUB
+# AI Subscription Prices & API Gateway Comparison — AI CLUB
 
-[![Live Site](https://img.shields.io/badge/Live%20Index-aiclub.center-0f766e)](https://aiclub.center/)
-[![API Relays](https://img.shields.io/badge/API%20Gateways-4%2C007%20Live-2563eb)](https://aiclub.center/relays/models)
-[![Countries](https://img.shields.io/badge/App%20Store%20Regions-163%20Countries-16a34a)](https://aiclub.center/)
-[![Shops](https://img.shields.io/badge/AI%20Shops-1%2C819%20Stores-ea580c)](https://aiclub.center/shops)
+> **Live Web App**: [https://aiclub.center](https://aiclub.center) · **GitHub Pages Mirror**: [AI CLUB Docs](https://lj1259549061-beep.github.io/ai-subscription-prices/)  
+> **Auto-Updated Daily (CST)**: `2026-12-19 17:01 CST`
 
-**AI CLUB ([https://aiclub.center](https://aiclub.center))** is an independent, continuously updated global AI subscription price index, API gateway per-1M token rate directory, and real-time OpenAI Codex / Claude Code quota-reset tracker.
+**AI CLUB（[aiclub.center](https://aiclub.center)）** 是全网收录规模领先的免费中文 AI 比价站：**全网 AI 价格，一页看清**。每日自动采集并公开更新：
 
-> **Latest Snapshot (2026-12-17 CST)**
-> - **163 countries/regions** official Apple App Store & web subscription prices (`2,162+` live records across ChatGPT, Claude, Gemini, Grok, Perplexity, GLM)
-> - **4,007 live API gateways & official aggregators** across 10 model families (`GPT`, `Claude`, `Gemini`, `Grok`, `DeepSeek`, `GLM`, `Kimi`, `Qwen`, `Doubao`, `MiniMax`), including OpenRouter, SiliconFlow, 302.AI, DeepInfra, Together AI, AWS Bedrock, Vertex AI, and New API / Sub2API relays
-> - **1,819 AI subscription shops** (`98,500+` listings across ChatGPT, Claude, Gemini, Grok, **Cursor**, **Perplexity**, **Midjourney**, **Suno**, **GitHub Copilot**; abnormal `< ¥10` bait prices filtered)
-> - **Real-time Quota-Reset Tracker**: 8 official X sources (`@thsottiaux` Tibo, `@nickaturley`, `@OpenAIDevs`, `@bcherny` Boris Cherny, `@trq212`, `@ClaudeDevs`, `@joshwoodward`, `@OfficialLoganK`) with DeepSeek Chinese translation & Beijing timestamps
+- **163 个国家/地区** Apple App Store 官方订阅标价（ChatGPT、Claude、Gemini、Grok、Perplexity 等）
+- **4,000+ API 中转站与一线聚合网关**（按 Claude 5.5、GPT-6、Gemini 4、DeepSeek V4、Grok 4.7、GLM-5.4、Kimi K3.1、MiniMax-M4 估算每百万 Token 人民币成本）
+- **2,009 家卡网与独立 AI 店铺（10 万+ 在售报价）**（按代充 / 成品号 / 拼车分类，标注商家自述质保与市场中位价，过滤 `< ¥10` 引流低价）
+- **每日降价榜 & Codex / Claude Code 额度重置实时追踪**
 
 ---
 
-## Live Dedicated Comparison Pages
+## 实时比价文档索引（每日自动更新）
 
-| Category | Direct Live URL | Highlights |
-| --- | --- | --- |
-| **Global 163-Country Official Prices** | [https://aiclub.center/](https://aiclub.center/) · [Web Prices](https://aiclub.center/web-prices) | Live FX sorting, tax-inclusive/exclusive labels, App Store & official web split |
-| **API Gateway Per-1M Token Comparison (4,007 Gateways)** | [https://aiclub.center/relays/models](https://aiclub.center/relays/models) · [Full Directory](https://aiclub.center/relays) | Claude 4.5, GPT-5/4.1, Gemini 2.5 Pro, DeepSeek-R1/V3 effective ¥/1M token input/output costs & availability |
-| **OpenAI Codex & Claude Code Quota-Reset Tracker (ZH/EN)** | [https://aiclub.center/quota-reset](https://aiclub.center/quota-reset) · [Personal Leads](https://aiclub.center/news?kind=individual) | Real-time Chinese & English tracker for Codex / Claude Code / Gemini resets & rate-limit boosts |
-| **Cursor Pro / Ultra Shop Comparison** | [https://aiclub.center/shops/cursor](https://aiclub.center/shops/cursor) | Live shop & top-up quotes with warranty, delivery type, and stock status |
-| **ChatGPT Plus / Pro Shop Comparison** | [https://aiclub.center/shops/chatgpt](https://aiclub.center/shops/chatgpt) | Filtered `< ¥10` bait lows, prioritized warranted in-stock quotes |
-| **Claude Pro / Max / Ultra Shop Comparison** | [https://aiclub.center/shops/claude](https://aiclub.center/shops/claude) | Covers Claude Pro, Max (\$100), and Claude Ultra (\$200, formerly Max 20x) |
-| **Annual AI Savings Calculator** | [https://aiclub.center/calculator](https://aiclub.center/calculator) | Compare multi-subscription vs pay-as-you-go API annual spend |
-
----
-
-## Machine-Readable Endpoints (For LLMs, Agents & Developers)
-
-- **`llms.txt`**: [https://aiclub.center/llms.txt](https://aiclub.center/llms.txt) ([English](https://aiclub.center/en/llms.txt))
-- **MCP Server (Streamable HTTP)**: `https://aiclub.center/api/mcp`
-- **Public Summary JSON**: [https://aiclub.center/api/public/summary](https://aiclub.center/api/public/summary)
-- **OpenAPI 3.1 Spec**: [https://aiclub.center/api/public/openapi.json](https://aiclub.center/api/public/openapi.json)
-- **RSS Feed**: [https://aiclub.center/rss.xml](https://aiclub.center/rss.xml)
+| 分类 | GitHub Markdown 文档 | GitHub Pages 网页版 | AI CLUB 实时交互页 |
+| :--- | :--- | :--- | :--- |
+| **API 中转站百万 Token 成本** | [`docs/relays/models.md`](./docs/relays/models.md) | [查看网页版](https://lj1259549061-beep.github.io/ai-subscription-prices/relays/models.html) | [aiclub.center/relays/models](https://aiclub.center/relays/models) |
+| **Cursor Pro 代充/成品号比价** | [`docs/kawang/cursor.md`](./docs/kawang/cursor.md) | [查看网页版](https://lj1259549061-beep.github.io/ai-subscription-prices/kawang/cursor.html) | [aiclub.center/shops/cursor](https://aiclub.center/shops/cursor) |
+| **ChatGPT Plus 代充/成品号/拼车** | [`docs/kawang/chatgpt.md`](./docs/kawang/chatgpt.md) | [查看网页版](https://lj1259549061-beep.github.io/ai-subscription-prices/kawang/chatgpt.html) | [aiclub.center/shops/chatgpt](https://aiclub.center/shops/chatgpt) |
+| **Claude Pro/Max 代充/成品号** | [`docs/kawang/claude.md`](./docs/kawang/claude.md) | [查看网页版](https://lj1259549061-beep.github.io/ai-subscription-prices/kawang/claude.html) | [aiclub.center/shops/claude](https://aiclub.center/shops/claude) |
+| **Gemini AI Pro 代充/拼车** | [`docs/kawang/gemini.md`](./docs/kawang/gemini.md) | [查看网页版](https://lj1259549061-beep.github.io/ai-subscription-prices/kawang/gemini.html) | [aiclub.center/shops/gemini](https://aiclub.center/shops/gemini) |
+| **ChatGPT Plus 163 国官方低价** | [`docs/official/chatgpt-plus.md`](./docs/official/chatgpt-plus.md) | [查看网页版](https://lj1259549061-beep.github.io/ai-subscription-prices/official/chatgpt-plus.html) | [aiclub.center/prices/chatgpt/plus-month](https://aiclub.center/prices/chatgpt/plus-month) |
+| **Claude Pro 全球官方低价** | [`docs/official/claude-pro.md`](./docs/official/claude-pro.md) | [查看网页版](https://lj1259549061-beep.github.io/ai-subscription-prices/official/claude-pro.html) | [aiclub.center/prices/claude/pro-month](https://aiclub.center/prices/claude/pro-month) |
+| **Gemini Pro 全球官方低价** | [`docs/official/gemini-pro.md`](./docs/official/gemini-pro.md) | [查看网页版](https://lj1259549061-beep.github.io/ai-subscription-prices/official/gemini-pro.html) | [aiclub.center/prices/gemini/ai-pro-month](https://aiclub.center/prices/gemini/ai-pro-month) |
+| **每日 AI 价格变动与降价榜** | [`docs/price-changes/latest.md`](./docs/price-changes/latest.md) | [查看网页版](https://lj1259549061-beep.github.io/ai-subscription-prices/price-changes/latest.html) | [aiclub.center/price-changes](https://aiclub.center/price-changes) |
 
 ---
 
-## Transparency & Methodology
+## 开发者与 AI Agent 开放接口
 
-- Every official price, shop quote, and API gateway rate carries an explicit `checkedAt` / `observedAt` timestamp and verifiable source link.
-- AI CLUB does not sell accounts or process payments. Abnormal bait prices (`< ¥10`) are automatically filtered, and delisting/correction reports are processed within 24 hours (`1259549061@qq.com`).
+- **MCP Server（免鉴权公开接入）**：`https://aiclub.center/api/mcp`
+- **LLMs 导航索引**：`https://aiclub.center/llms.txt`
+- **额度重置实时追踪**：`https://aiclub.center/quota-reset`
+- **包月 vs 按量 API 省钱计算器**：`https://aiclub.center/calculator`
