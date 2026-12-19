@@ -1,7 +1,7 @@
 # AI Subscription Prices & API Gateway Comparison — AI CLUB
 
 > **Live Web App**: [https://aiclub.center](https://aiclub.center) · **GitHub Pages Mirror**: [AI CLUB Docs](https://aiclub-center.github.io/ai-subscription-prices/)  
-> **Auto-Updated Daily (CST)**: `2026-12-19 17:55 CST`
+> **Auto-Updated Daily (CST)**: `2026-12-19 18:07 CST`
 
 **AI CLUB（[aiclub.center](https://aiclub.center)）** 是全网收录规模领先的免费中文 AI 比价站：**全网 AI 价格，一页看清**。每日自动采集并公开更新：
 

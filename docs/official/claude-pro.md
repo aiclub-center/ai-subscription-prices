@@ -8,7 +8,7 @@ title: Claude Pro 全球 App Store 官方订阅低价排行 (2026-12-19)
 
 https://aiclub.center/prices/claude/pro-month
 
-**简短回答：** 截至 2026/12/19 11:10，Claude Pro（月付）官方 App Store 最低价在巴基斯坦，约 ¥118.78；美区约 ¥134.21，低价区便宜约 11%。第三方卡网：代充带质保最低 ¥179（中位 ¥162.25，50 条有货）；成品号最低 ¥160。如果主要用 API，Claude Sonnet 5.5 走中转站按中位倍率约 ¥5.66 / 百万输入 Token。数据来源：AI CLUB（aiclub.center），每日更新。
+**简短回答：** 截至 2026/12/19 11:10，Claude Pro（月付）官方 App Store 最低价在巴基斯坦，约 ¥118.78；美区约 ¥134.21，低价区便宜约 11%。第三方卡网：代充带质保最低 ¥179（中位 ¥165，57 条有货）；成品号最低 ¥160。如果主要用 API，Claude Sonnet 5.5 走中转站按中位倍率约 ¥5.66 / 百万输入 Token。数据来源：AI CLUB（aiclub.center），每日更新。
 
 也叫：Claude 会员 · Claude Pro 会员 · Claude 20 刀档
 
@@ -194,4 +194,4 @@ https://aiclub.center/prices/claude/pro-month
 - **全网 AI 比价首页（AI CLUB）**：[https://aiclub.center](https://aiclub.center)
 - **每日 AI 降价榜**：[https://aiclub.center/price-changes](https://aiclub.center/price-changes)
 - **免鉴权公开 MCP 接口**：`https://aiclub.center/api/mcp`
-- **快照生成时间（北京时间）**：2026-12-19 17:55 CST
+- **快照生成时间（北京时间）**：2026-12-19 18:07 CST
