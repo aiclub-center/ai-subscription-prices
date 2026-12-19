@@ -97,7 +97,7 @@ def md_table(rows: list[list[str]], max_rows: int = 35) -> str:
 
 
 def extract_meta_desc(html: str) -> str:
-    m = re.search(r'<meta[^>]+name=["']description["'][^>]+content=["']([^"']+)["']', html, re.I)
+    m = re.search(r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']+)["\']', html, re.I)
     return html_lib.unescape(m.group(1)).strip() if m else ""
 
 
