@@ -12,8 +12,8 @@ import re
 import urllib.request
 
 SITE = "https://aiclub.center"
-PAGES_URL = "https://lj1259549061-beep.github.io/ai-subscription-prices"
-REPO_URL = "https://github.com/lj1259549061-beep/ai-subscription-prices"
+PAGES_URL = "https://aiclub-center.github.io/ai-subscription-prices"
+REPO_URL = "https://github.com/aiclub-center/ai-subscription-prices"
 BJ = timezone(timedelta(hours=8))
 
 
