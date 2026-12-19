@@ -225,15 +225,18 @@ def build_all(out_dir: Path) -> list[Path]:
     write(
         "docs/_config.yml",
         (
-            "title: AI CLUB — 全网 AI 会员与 API 中转站实时比价文档库\n"
+            "title: AI CLUB — 全网 AI 价格，一页看清\n"
             "description: 覆盖 163 国官方订阅低价、4,000+ API 中转站百万 Token 成本、2,009 家卡网实时报价与每日降价榜（每日自动更新）。\n"
             "theme: jekyll-theme-cayman\n"
             "lang: zh-CN\n"
+            
+            "repository: aiclub-center/ai-subscription-prices\n"
+
         ),
     )
 
     index_md = f"""---
-title: AI CLUB — 全网 AI 价格，一页看清（官方订阅 · 卡网代充 · API 中转站比价）
+title: 全网 AI 会员与 API 中转站实时比价文档库
 ---
 
 # AI CLUB（aiclub.center）— 全网 AI 会员与 API 中转站实时比价索引
