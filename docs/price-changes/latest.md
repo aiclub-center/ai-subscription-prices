@@ -53,7 +53,7 @@ title: AI 会员与 API 每日价格变动与降价榜 (2026-12-19)
 | --- | --- | --- | --- | --- | --- |
 | ChatGPT Go | 卡网中位价 · 代充 · 118 条在售 | ¥36 | ¥36 | 0.0% | — |
 | ChatGPT Plus | 卡网中位价 · 代充 · 424 条在售 | ¥135 | ¥132 | +2.5% | — |
-| ChatGPT Plus | 卡网中位价 · 成品号 · 454 条在售 | ¥70 | ¥70 | 0.0% | — |
+| ChatGPT Plus | 卡网中位价 · 成品号 · 453 条在售 | ¥70 | ¥70 | 0.0% | — |
 | ChatGPT Pro 100 | 卡网中位价 · 代充 · 176 条在售 | ¥693 | ¥690 | +0.5% | — |
 | ChatGPT Pro 100 | 卡网中位价 · 成品号 · 5 条在售 | ¥700 | ¥700 | 0.0% | — |
 | ChatGPT Pro 200 | 卡网中位价 · 代充 · 146 条在售 | ¥1,155 | ¥1,150 | +0.4% | — |
@@ -79,4 +79,4 @@ title: AI 会员与 API 每日价格变动与降价榜 (2026-12-19)
 - **全网 AI 比价首页（AI CLUB）**：[https://aiclub.center](https://aiclub.center)
 - **每日 AI 降价榜**：[https://aiclub.center/price-changes](https://aiclub.center/price-changes)
 - **免鉴权公开 MCP 接口**：`https://aiclub.center/api/mcp`
-- **快照生成时间（北京时间）**：2026-12-19 17:42 CST
+- **快照生成时间（北京时间）**：2026-12-19 17:55 CST

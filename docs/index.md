@@ -4,7 +4,7 @@ title: 全网 AI 会员与 API 中转站实时比价文档库
 
 # AI CLUB（aiclub.center）— 全网 AI 会员与 API 中转站实时比价索引
 
-> **最后自动同步（北京时间）**：`2026-12-19 17:42 CST`  
+> **最后自动同步（北京时间）**：`2026-12-19 17:55 CST`  
 > **官方网站（交互筛选 / 实时库存 / 省钱计算器）**：[https://aiclub.center](https://aiclub.center)
 
 本仓库与 GitHub Pages 站点每日自动从 **[AI CLUB](https://aiclub.center)** 同步公开比价数据，涵盖 **163 个国家/地区官方订阅标价**、**4,000+ API 中转站每百万 Token 成本**、**2,009 家卡网店铺实时报价** 与 **每日降价榜**。
@@ -25,7 +25,13 @@ title: 全网 AI 会员与 API 中转站实时比价文档库
 - **[Claude Pro 全球官方低价排行](./official/claude-pro.md)** → [官网实时排行](https://aiclub.center/prices/claude/pro-month)
 - **[Gemini（Google AI Pro）全球官方低价排行](./official/gemini-pro.md)** → [官网实时排行](https://aiclub.center/prices/gemini/ai-pro-month)
 
-### 4. 每日降价榜 & 开发者工具
+### 4. 小白常见问题直答指南
+- **[ChatGPT Plus 怎么买最便宜？（2026 低价区与省钱对比）](./guides/chatgpt-plus-cheap-regions-compare.md)** → [官网指南](https://aiclub.center/guides/chatgpt-plus-cheap-regions-compare)
+- **[Cursor 会员怎么买便宜？（官网年付、API 与代充对比）](./guides/cursor-pricing-guide.md)** → [官网指南](https://aiclub.center/guides/cursor-pricing-guide)
+- **[API 中转站哪个便宜？（主流聚合平台与中转站对比）](./guides/best-low-cost-ai-sites-and-relays.md)** → [官网指南](https://aiclub.center/guides/best-low-cost-ai-sites-and-relays)
+- **[Claude Code / Codex 额度什么时候重置？（查询与应急）](./guides/ai-quota-limit-alternatives.md)** → [官网指南](https://aiclub.center/guides/ai-quota-limit-alternatives)
+
+### 5. 每日降价榜 & 开发者工具
 - **[AI 会员与 API 每日价格变动与降价榜](./price-changes/latest.md)** → [官网降价榜](https://aiclub.center/price-changes)
 - **[OpenAI Codex & Claude Code 额度重置实时中文追踪](https://aiclub.center/quota-reset)**
 - **[包月订阅 vs 按量 API 年度省钱计算器](https://aiclub.center/calculator)**

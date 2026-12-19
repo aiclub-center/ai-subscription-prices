@@ -13,7 +13,7 @@ title: ChatGPT Plus / Pro / Business 代充、成品号与拼车卡网比价 (20
 - 有货低价（已过滤<¥10）：¥60.5
 - 带质保有货低价：¥60.5
 - 市场中位价：¥133.62
-- 最近更新：2026/12/19 17:34
+- 最近更新：2026/12/19 17:51
 
 - 细分专页：[代充比价](https://aiclub.center/shops/chatgpt/topup) ｜ [成品号比价](https://aiclub.center/shops/chatgpt/account) ｜ [拼车 / 车位比价](https://aiclub.center/shops/chatgpt/shared)
 
@@ -58,4 +58,4 @@ title: ChatGPT Plus / Pro / Business 代充、成品号与拼车卡网比价 (20
 - **全网 AI 比价首页（AI CLUB）**：[https://aiclub.center](https://aiclub.center)
 - **每日 AI 降价榜**：[https://aiclub.center/price-changes](https://aiclub.center/price-changes)
 - **免鉴权公开 MCP 接口**：`https://aiclub.center/api/mcp`
-- **快照生成时间（北京时间）**：2026-12-19 17:42 CST
+- **快照生成时间（北京时间）**：2026-12-19 17:55 CST
