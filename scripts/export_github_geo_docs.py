@@ -97,7 +97,7 @@ def md_table(rows: list[list[str]], max_rows: int = 35) -> str:
 
 
 def extract_meta_desc(html: str) -> str:
-    m = re.search(r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']+)["\']', html, re.I)
+    m = re.search(r'<meta[^>]+name=["']description["'][^>]+content=["']([^"']+)["']', html, re.I)
     return html_lib.unescape(m.group(1)).strip() if m else ""
 
 
@@ -221,17 +221,35 @@ def build_all(out_dir: Path) -> list[Path]:
     pc_parts.append(footer_block("/price-changes", today_str))
     write("docs/price-changes/latest.md", "\n".join(pc_parts))
 
+    # 4.5 Beginner short-query guides (direct from live /md/guides/*.md)
+    guide_specs = [
+        ("chatgpt-plus-cheap-regions-compare", "ChatGPT Plus 怎么买最便宜？2026 官方低价区与省钱对比"),
+        ("cursor-pricing-guide", "Cursor 会员怎么买便宜？2026 官方档位、年付折扣与省钱方案"),
+        ("best-low-cost-ai-sites-and-relays", "API 中转站哪个便宜？2026 主流聚合平台与中转站实测对比"),
+        ("ai-quota-limit-alternatives", "Claude Code / Codex 额度什么时候重置？限额查询与应急方案"),
+    ]
+    for gslug, gtitle in guide_specs:
+        try:
+            g_md = fetch_text(f"/md/guides/{gslug}.md")
+        except Exception:
+            continue
+        doc = (
+            f"---\ntitle: {gtitle}\n---\n\n"
+            f"> 原文与实时数据见：[AI CLUB 选型指南]({SITE}/guides/{gslug})。\n\n"
+            f"{g_md.strip()}\n"
+            f"{footer_block(f'/guides/{gslug}', today_str)}"
+        )
+        write(f"docs/guides/{gslug}.md", doc)
+
     # 5. Jekyll / GitHub Pages config & docs/index.md landing page
     write(
         "docs/_config.yml",
         (
             "title: AI CLUB — 全网 AI 价格，一页看清\n"
             "description: 覆盖 163 国官方订阅低价、4,000+ API 中转站百万 Token 成本、2,009 家卡网实时报价与每日降价榜（每日自动更新）。\n"
+            "repository: aiclub-center/ai-subscription-prices\n"
             "theme: jekyll-theme-cayman\n"
             "lang: zh-CN\n"
-            
-            "repository: aiclub-center/ai-subscription-prices\n"
-
         ),
     )
 
@@ -262,7 +280,13 @@ title: 全网 AI 会员与 API 中转站实时比价文档库
 - **[Claude Pro 全球官方低价排行](./official/claude-pro.md)** → [官网实时排行]({SITE}/prices/claude/pro-month)
 - **[Gemini（Google AI Pro）全球官方低价排行](./official/gemini-pro.md)** → [官网实时排行]({SITE}/prices/gemini/ai-pro-month)
 
-### 4. 每日降价榜 & 开发者工具
+### 4. 小白常见问题直答指南
+- **[ChatGPT Plus 怎么买最便宜？（2026 低价区与省钱对比）](./guides/chatgpt-plus-cheap-regions-compare.md)** → [官网指南]({SITE}/guides/chatgpt-plus-cheap-regions-compare)
+- **[Cursor 会员怎么买便宜？（官网年付、API 与代充对比）](./guides/cursor-pricing-guide.md)** → [官网指南]({SITE}/guides/cursor-pricing-guide)
+- **[API 中转站哪个便宜？（主流聚合平台与中转站对比）](./guides/best-low-cost-ai-sites-and-relays.md)** → [官网指南]({SITE}/guides/best-low-cost-ai-sites-and-relays)
+- **[Claude Code / Codex 额度什么时候重置？（查询与应急）](./guides/ai-quota-limit-alternatives.md)** → [官网指南]({SITE}/guides/ai-quota-limit-alternatives)
+
+### 5. 每日降价榜 & 开发者工具
 - **[AI 会员与 API 每日价格变动与降价榜](./price-changes/latest.md)** → [官网降价榜]({SITE}/price-changes)
 - **[OpenAI Codex & Claude Code 额度重置实时中文追踪]({SITE}/quota-reset)**
 - **[包月订阅 vs 按量 API 年度省钱计算器]({SITE}/calculator)**
