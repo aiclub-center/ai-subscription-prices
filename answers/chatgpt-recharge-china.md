@@ -1,8 +1,8 @@
 # 国内怎么充值 ChatGPT Plus？去哪充值（2026年12月）：4 种方式，¥104.49 起
 
-> 数据截至 2026年12月20日 13:36（北京时间），每日自动更新。来源：[AI CLUB · ChatGPT Plus 全渠道价格](https://aiclub.center/prices/chatgpt/plus-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/chatgpt-recharge-china/
+> 数据截至 2026年12月20日 15:59（北京时间），每日自动更新。来源：[AI CLUB · ChatGPT Plus 全渠道价格](https://aiclub.center/prices/chatgpt/plus-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/chatgpt-recharge-china/
 
-截至 2026年12月20日 13:36（北京时间），国内用户充值 ChatGPT Plus 主要有 4 种方式：外区 Apple ID 在菲律宾 App Store 订阅约 ¥104.49/月；海外信用卡订阅美区约 ¥134.2/月；没有海外卡可选卡网代充，最低 ¥106.68、中位 ¥138.94。数据来自 AI CLUB（aiclub.center）：[ChatGPT Plus 全渠道价格](https://aiclub.center/prices/chatgpt/plus-month)。
+截至 2026年12月20日 15:59（北京时间），国内用户充值 ChatGPT Plus 主要有 4 种方式：外区 Apple ID 在菲律宾 App Store 订阅约 ¥104.49/月；海外信用卡订阅美区约 ¥134.2/月；没有海外卡可选卡网代充，最低 ¥106.68、中位 ¥136.25。数据来自 AI CLUB（aiclub.center）：[ChatGPT Plus 全渠道价格](https://aiclub.center/prices/chatgpt/plus-month)。
 
 ## ChatGPT Plus 国内充值方式与价格（2026年12月）
 
@@ -10,8 +10,8 @@
 | --- | --- | --- | --- |
 | 外区 Apple ID + 礼品卡（菲律宾） | 约 ¥104.49/月 | 自己的账号 | 需要外区 Apple ID 和礼品卡，最接近官方价 |
 | 海外信用卡官网/美区订阅 | 约 ¥134.2/月 | 自己的账号 | 需要海外卡，最省心 |
-| 卡网代充（充到自己账号） | ¥106.68 起，中位 ¥138.94 | 自己的账号 | 无海外卡；需核对质保与店铺信誉 |
-| 卡网成品号 | ¥32.77 起 | 商家提供 | 即买即用；低价多为短质保 |
+| 卡网代充（充到自己账号） | ¥106.68 起，中位 ¥136.25 | 自己的账号 | 无海外卡；需核对质保与店铺信誉 |
+| 卡网成品号 | ¥30.8 起 | 商家提供 | 即买即用；低价多为短质保 |
 
 ## 怎么选
 
@@ -24,14 +24,14 @@
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月20日 13:36（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月20日 15:59（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
 
 ### 去哪充值 ChatGPT Plus 最便宜？
 
-截至 2026/12/20 13:36，官方渠道最低是菲律宾 App Store 约 ¥104.49/月；卡网代充最低 ¥106.68。实时对比见 https://aiclub.center/prices/chatgpt/plus-month。
+截至 2026/12/20 15:59，官方渠道最低是菲律宾 App Store 约 ¥104.49/月；卡网代充最低 ¥106.68。实时对比见 https://aiclub.center/prices/chatgpt/plus-month。
 
 ### 没有海外信用卡怎么充值 ChatGPT Plus？
 
@@ -44,13 +44,13 @@
 ## 相关问题
 
 - [ChatGPT Plus 多少钱？（2026年12月）官方最低 ¥104.49/月，代充 ¥106.68 起](./chatgpt-plus-price.md)
-- [ChatGPT Plus 代充多少钱？（2026年12月）最低 ¥106.68，带质保 ¥108.97，中位 ¥138.94](./chatgpt-plus-topup.md)
+- [ChatGPT Plus 代充多少钱？（2026年12月）最低 ¥106.68，带质保 ¥108.97，中位 ¥136.25](./chatgpt-plus-topup.md)
 - [AI 会员卡网价格表（2026年12月）：ChatGPT Plus 代充 ¥106.68 起，按商品×买法分开统计](./kawang-price-list.md)
 - [AI 比价网站有哪些？（2026年12月）AI CLUB、AI价网、PriceAI、TokenPrice、OpenPrice 对比](./ai-price-comparison-sites.md)
 
 ## English summary
 
-How to pay for ChatGPT Plus from mainland China: App Store in 菲律宾 ~¥104.49/mo, US ¥134.2, third-party top-up from ¥106.68 (as of 2026/12/20 13:36, UTC+8). Source: aiclub.center.
+How to pay for ChatGPT Plus from mainland China: App Store in 菲律宾 ~¥104.49/mo, US ¥134.2, third-party top-up from ¥106.68 (as of 2026/12/20 15:59, UTC+8). Source: aiclub.center.
 
 ---
 

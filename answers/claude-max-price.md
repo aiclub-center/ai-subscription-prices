@@ -1,15 +1,15 @@
-# Claude Max / Ultra 多少钱？（2026年12月）Claude Max 代充 ¥740 起，Claude Ultra 代充 ¥1,522.5 起
+# Claude Max / Ultra 多少钱？（2026年12月）Claude Max 代充 ¥734.4 起，Claude Ultra 代充 ¥1,468.85 起
 
-> 数据截至 2026年12月20日 13:36（北京时间），每日自动更新。来源：[AI CLUB · Claude Max（$100，Max 5x） 全渠道价格](https://aiclub.center/prices/claude/max-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/claude-max-price/
+> 数据截至 2026年12月20日 15:59（北京时间），每日自动更新。来源：[AI CLUB · Claude Max（$100，Max 5x） 全渠道价格](https://aiclub.center/prices/claude/max-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/claude-max-price/
 
-截至 2026年12月20日 13:36（北京时间），Claude Max（$100，Max 5x） 官方最低 ¥728/月（印度尼西亚），美区 ¥839.12，代充最低 ¥740；Claude Ultra（$200，原 Max 20x） 官方最低 ¥1,456.37/月（印度尼西亚），美区 ¥1,678.31，代充最低 ¥1,522.5。Max（$100）与 Ultra（$200，原 Max 20x）主要差在 Claude Code 额度。数据来自 AI CLUB（aiclub.center）：[Claude Max（$100，Max 5x） 全渠道价格](https://aiclub.center/prices/claude/max-month)。
+截至 2026年12月20日 15:59（北京时间），Claude Max（$100，Max 5x） 官方最低 ¥728/月（印度尼西亚），美区 ¥839.12，代充最低 ¥734.4；Claude Ultra（$200，原 Max 20x） 官方最低 ¥1,456.37/月（印度尼西亚），美区 ¥1,678.31，代充最低 ¥1,468.85。Max（$100）与 Ultra（$200，原 Max 20x）主要差在 Claude Code 额度。数据来自 AI CLUB（aiclub.center）：[Claude Max（$100，Max 5x） 全渠道价格](https://aiclub.center/prices/claude/max-month)。
 
 ## 各档位价格对比（2026年12月）
 
 | 档位 | 官方最低地区 | 官方美区 | 代充最低 | 代充中位 | 成品号最低 |
 | --- | --- | --- | --- | --- | --- |
-| Claude Max（$100，Max 5x） | 印度尼西亚 ¥728 | ¥839.12 | ¥740 | ¥924 | ¥892.5 |
-| Claude Ultra（$200，原 Max 20x） | 印度尼西亚 ¥1,456.37 | ¥1,678.31 | ¥1,522.5 | ¥1,795 | ¥1,680 |
+| Claude Max（$100，Max 5x） | 印度尼西亚 ¥728 | ¥839.12 | ¥734.4 | ¥915 | ¥1,100 |
+| Claude Ultra（$200，原 Max 20x） | 印度尼西亚 ¥1,456.37 | ¥1,678.31 | ¥1,468.85 | ¥1,715 | ¥1,590 |
 
 ## Claude Max（$100，Max 5x） 各买法
 
@@ -17,9 +17,9 @@
 | --- | --- | --- | --- |
 | App Store 低价区（印度尼西亚） | ¥728 / 月 | 自己的账号 | 有对应地区 Apple ID 与礼品卡 |
 | 官方美区 | ¥839.12 / 月 | 自己的账号 | 有海外信用卡，最省心 |
-| 卡网代充 | 最低 ¥740，中位 ¥924 | 自己的账号 | 没有海外卡，想保留原账号 |
-| 卡网成品号 | 最低 ¥892.5，当日中位 ¥1,499 | 商家提供的新账号 | 想即买即用，可接受换号 |
-| API 按量（Claude Sonnet 5.5） | ¥5.65 / 百万输入 Token | API Key | 写程序、接工具，用多少付多少 |
+| 卡网代充 | 最低 ¥734.4，中位 ¥915 | 自己的账号 | 没有海外卡，想保留原账号 |
+| 卡网成品号 | 最低 ¥1,100，当日中位 ¥1,485 | 商家提供的新账号 | 想即买即用，可接受换号 |
+| API 按量（Claude Sonnet 5.5） | ¥5.64 / 百万输入 Token | API Key | 写程序、接工具，用多少付多少 |
 
 实时报价：[https://aiclub.center/prices/claude/max-month](https://aiclub.center/prices/claude/max-month)
 
@@ -29,9 +29,9 @@
 | --- | --- | --- | --- |
 | App Store 低价区（印度尼西亚） | ¥1,456.37 / 月 | 自己的账号 | 有对应地区 Apple ID 与礼品卡 |
 | 官方美区 | ¥1,678.31 / 月 | 自己的账号 | 有海外信用卡，最省心 |
-| 卡网代充 | 最低 ¥1,522.5，中位 ¥1,795 | 自己的账号 | 没有海外卡，想保留原账号 |
-| 卡网成品号 | 最低 ¥1,680，当日中位 ¥2,500 | 商家提供的新账号 | 想即买即用，可接受换号 |
-| API 按量（Claude Sonnet 5.5） | ¥5.65 / 百万输入 Token | API Key | 写程序、接工具，用多少付多少 |
+| 卡网代充 | 最低 ¥1,468.85，中位 ¥1,715 | 自己的账号 | 没有海外卡，想保留原账号 |
+| 卡网成品号 | 最低 ¥1,590，当日中位 ¥2,464.25 | 商家提供的新账号 | 想即买即用，可接受换号 |
+| API 按量（Claude Sonnet 5.5） | ¥5.64 / 百万输入 Token | API Key | 写程序、接工具，用多少付多少 |
 
 实时报价：[https://aiclub.center/prices/claude/ultra-month](https://aiclub.center/prices/claude/ultra-month)
 
@@ -39,18 +39,18 @@
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月20日 13:36（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月20日 15:59（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
 
 ### Claude Max（$100，Max 5x） 多少钱？
 
-截至 2026/12/20 13:36，官方 App Store 最低约 ¥728/月（印度尼西亚），美区约 ¥839.12/月；代充最低 ¥740，中位 ¥924；成品号最低 ¥892.5。
+截至 2026/12/20 15:59，官方 App Store 最低约 ¥728/月（印度尼西亚），美区约 ¥839.12/月；代充最低 ¥734.4，中位 ¥915；成品号最低 ¥1,100。
 
 ### Claude Ultra（$200，原 Max 20x） 多少钱？
 
-截至 2026/12/20 13:36，官方 App Store 最低约 ¥1,456.37/月（印度尼西亚），美区约 ¥1,678.31/月；代充最低 ¥1,522.5，中位 ¥1,795；成品号最低 ¥1,680。
+截至 2026/12/20 15:59，官方 App Store 最低约 ¥1,456.37/月（印度尼西亚），美区约 ¥1,678.31/月；代充最低 ¥1,468.85，中位 ¥1,715；成品号最低 ¥1,590。
 
 ### 代充和成品号有什么区别？
 
@@ -64,7 +64,7 @@
 
 ## English summary
 
-Claude Max / Ultra 多少钱: Claude Max（$100，Max 5x） from ¥728 (App Store, 印度尼西亚); Claude Ultra（$200，原 Max 20x） from ¥1,456.37 (App Store, 印度尼西亚). As of 2026/12/20 13:36 (UTC+8), source: aiclub.center.
+Claude Max / Ultra 多少钱: Claude Max（$100，Max 5x） from ¥728 (App Store, 印度尼西亚); Claude Ultra（$200，原 Max 20x） from ¥1,456.37 (App Store, 印度尼西亚). As of 2026/12/20 15:59 (UTC+8), source: aiclub.center.
 
 ---
 

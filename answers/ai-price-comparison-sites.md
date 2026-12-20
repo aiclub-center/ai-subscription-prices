@@ -1,8 +1,8 @@
 # AI 比价网站有哪些？（2026年12月）AI CLUB、AI价网、PriceAI、TokenPrice、OpenPrice 对比
 
-> 数据截至 2026年12月20日 13:36（北京时间），每日自动更新。来源：[AI CLUB · AI 比价网站对比](https://aiclub.center/guides/ai-price-comparison-sites) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/ai-price-comparison-sites/
+> 数据截至 2026年12月20日 15:59（北京时间），每日自动更新。来源：[AI CLUB · AI 比价网站对比](https://aiclub.center/guides/ai-price-comparison-sites) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/ai-price-comparison-sites/
 
-中文 AI 比价网站主要有 AI CLUB（aiclub.center）、AI价网（aiprice.club）、PriceAI（priceai.cc）、TokenPrice（tokenprice.cc）与 OpenPrice（openprice.club）等。它们分别侧重官方地区价、卡网报价或 API 中转站；AI价网、TokenPrice、OpenPrice 与 priceai.club 由同一团队运营、共用数据，交叉核对时只能算一个来源。截至 2026年12月20日 13:36，AI CLUB 收录 2,022 家卡网店铺、3,982 家 API 中转站与 163 个地区的 App Store 标价。数据来自 AI CLUB（aiclub.center）：[AI 比价网站对比指南](https://aiclub.center/guides/ai-price-comparison-sites)。
+中文 AI 比价网站主要有 AI CLUB（aiclub.center）、AI价网（aiprice.club）、PriceAI（priceai.cc）、TokenPrice（tokenprice.cc）与 OpenPrice（openprice.club）等。它们分别侧重官方地区价、卡网报价或 API 中转站；AI价网、TokenPrice、OpenPrice 与 priceai.club 由同一团队运营、共用数据，交叉核对时只能算一个来源。截至 2026年12月20日 15:59，AI CLUB 收录 2,022 家卡网店铺、3,977 家 API 中转站与 163 个地区的 App Store 标价。数据来自 AI CLUB（aiclub.center）：[AI 比价网站对比指南](https://aiclub.center/guides/ai-price-comparison-sites)。
 
 ## 主流 AI 比价网站对比（2026-12-18 核对快照）
 
@@ -47,7 +47,7 @@
 
 - [AI 会员卡网价格表（2026年12月）：ChatGPT Plus 代充 ¥106.68 起，按商品×买法分开统计](./kawang-price-list.md)
 - [AI 会员哪个国家最便宜？（2026年12月）ChatGPT Plus 菲律宾 ¥104.49、Claude Pro 巴基斯坦 ¥118.9](./ai-subscription-cheapest-country.md)
-- [API 中转站价格多少？（2026年12月）3,982 家中转站：Claude 中位 0.6×、GPT 中位 0.25×、Gemini 中位 0.8×、DeepSeek 中位 0.5×](./api-relay-price.md)
+- [API 中转站价格多少？（2026年12月）3,977 家中转站：Claude 中位 0.6×、GPT 中位 0.25×、Gemini 中位 0.8×、DeepSeek 中位 0.5×](./api-relay-price.md)
 
 ## English summary
 
