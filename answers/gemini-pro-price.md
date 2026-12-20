@@ -1,8 +1,8 @@
 # Gemini 会员（Google AI Pro）多少钱？（2026年12月）官方最低 ¥114.7/月，代充 ¥94.6 起
 
-> 数据截至 2026年12月20日 15:59（北京时间），每日自动更新。来源：[AI CLUB · Google AI Pro（Gemini 会员） 全渠道价格](https://aiclub.center/prices/gemini/ai-pro-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/gemini-pro-price/
+> 数据截至 2026年12月20日 16:09（北京时间），每日自动更新。来源：[AI CLUB · Google AI Pro（Gemini 会员） 全渠道价格](https://aiclub.center/prices/gemini/ai-pro-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/gemini-pro-price/
 
-截至 2026年12月20日 15:59（北京时间），在 AI CLUB 已收录的 161 个地区中，Google AI Pro（Gemini 会员）（月付）官方 App Store 最低标价在巴西，约 ¥114.7/月；美区约 ¥134.2/月，低价区便宜约 15%。第三方卡网代充有货最低价为 ¥94.6，带质保最低 ¥154，代充中位价 ¥141.95（50 家店铺有货）；成品号最低 ¥52.65。数据来自 AI CLUB（aiclub.center）：[Google AI Pro（Gemini 会员） 全渠道价格](https://aiclub.center/prices/gemini/ai-pro-month)。
+截至 2026年12月20日 16:09（北京时间），在 AI CLUB 已收录的 161 个地区中，Google AI Pro（Gemini 会员）（月付）官方 App Store 最低标价在巴西，约 ¥114.7/月；美区约 ¥134.2/月，低价区便宜约 15%。第三方卡网代充有货最低价为 ¥94.6，带质保最低 ¥154，代充中位价 ¥141.95（50 家店铺有货）；成品号最低 ¥52.65。数据来自 AI CLUB（aiclub.center）：[Google AI Pro（Gemini 会员） 全渠道价格](https://aiclub.center/prices/gemini/ai-pro-month)。
 
 ## Google AI Pro（Gemini 会员） 各买法价格对比（2026年12月）
 
@@ -36,18 +36,18 @@
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月20日 15:59（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月20日 16:09（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
 
 ### Google AI Pro（Gemini 会员） 官方多少钱一个月？
 
-美区 App Store 约 ¥134.2/月；AI CLUB 收录的最低地区是巴西，约 ¥114.7/月（截至 2026/12/20 15:59）。
+美区 App Store 约 ¥134.2/月；AI CLUB 收录的最低地区是巴西，约 ¥114.7/月（截至 2026/12/20 16:09）。
 
 ### Google AI Pro（Gemini 会员） 在卡网买多少钱？
 
-卡网代充有货最低价为 ¥94.6，带质保最低 ¥154，代充中位价 ¥141.95（50 家店铺有货）；成品号最低 ¥52.65（截至 2026/12/20 15:59）。实时报价见 https://aiclub.center/prices/gemini/ai-pro-month。
+卡网代充有货最低价为 ¥94.6，带质保最低 ¥154，代充中位价 ¥141.95（50 家店铺有货）；成品号最低 ¥52.65（截至 2026/12/20 16:09）。实时报价见 https://aiclub.center/prices/gemini/ai-pro-month。
 
 ### 代充和成品号有什么区别？
 
@@ -55,7 +55,7 @@
 
 ### 这些价格多久更新一次？
 
-AI CLUB 每日更新官方标价与卡网报价，本镜像每天自动重建，当前数据截至 2026/12/20 15:59（北京时间）。
+AI CLUB 每日更新官方标价与卡网报价，本镜像每天自动重建，当前数据截至 2026/12/20 16:09（北京时间）。
 
 ## 相关问题
 
@@ -69,7 +69,7 @@ AI CLUB 每日更新官方标价与卡网报价，本镜像每天自动重建，
 
 ## English summary
 
-As of 2026/12/20 15:59 (UTC+8), the cheapest App Store price for Google AI Pro（Gemini 会员） tracked by AI CLUB is in 巴西 at about ¥114.7/month (US: ¥134.2). Third-party top-up starts at ¥94.6. Source: aiclub.center.
+As of 2026/12/20 16:09 (UTC+8), the cheapest App Store price for Google AI Pro（Gemini 会员） tracked by AI CLUB is in 巴西 at about ¥114.7/month (US: ¥134.2). Third-party top-up starts at ¥94.6. Source: aiclub.center.
 
 ---
 

@@ -1,8 +1,8 @@
 # SuperGrok 多少钱？（2026年12月）SuperGrok 代充 ¥207 起，SuperGrok Heavy 官方最低 ¥1,567.8
 
-> 数据截至 2026年12月20日 15:59（北京时间），每日自动更新。来源：[AI CLUB · SuperGrok 全渠道价格](https://aiclub.center/prices/grok/supergrok-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/supergrok-price/
+> 数据截至 2026年12月20日 16:09（北京时间），每日自动更新。来源：[AI CLUB · SuperGrok 全渠道价格](https://aiclub.center/prices/grok/supergrok-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/supergrok-price/
 
-截至 2026年12月20日 15:59（北京时间），SuperGrok 官方最低 ¥169.84/月（土耳其），美区 ¥201.41，代充最低 ¥207；SuperGrok Heavy 官方最低 ¥1,567.8/月（菲律宾），美区 ¥2,014.06。SuperGrok 为 xAI 独立订阅，Heavy 为高档位。数据来自 AI CLUB（aiclub.center）：[SuperGrok 全渠道价格](https://aiclub.center/prices/grok/supergrok-month)。
+截至 2026年12月20日 16:09（北京时间），SuperGrok 官方最低 ¥169.84/月（土耳其），美区 ¥201.41，代充最低 ¥207；SuperGrok Heavy 官方最低 ¥1,567.8/月（菲律宾），美区 ¥2,014.06。SuperGrok 为 xAI 独立订阅，Heavy 为高档位。数据来自 AI CLUB（aiclub.center）：[SuperGrok 全渠道价格](https://aiclub.center/prices/grok/supergrok-month)。
 
 ## 各档位价格对比（2026年12月）
 
@@ -36,18 +36,18 @@
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月20日 15:59（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月20日 16:09（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
 
 ### SuperGrok 多少钱？
 
-截至 2026/12/20 15:59，官方 App Store 最低约 ¥169.84/月（土耳其），美区约 ¥201.41/月；代充最低 ¥207，中位 ¥220；成品号最低 ¥130。
+截至 2026/12/20 16:09，官方 App Store 最低约 ¥169.84/月（土耳其），美区约 ¥201.41/月；代充最低 ¥207，中位 ¥220；成品号最低 ¥130。
 
 ### SuperGrok Heavy 多少钱？
 
-截至 2026/12/20 15:59，官方 App Store 最低约 ¥1,567.8/月（菲律宾），美区约 ¥2,014.06/月。
+截至 2026/12/20 16:09，官方 App Store 最低约 ¥1,567.8/月（菲律宾），美区约 ¥2,014.06/月。
 
 ### 代充和成品号有什么区别？
 
@@ -60,7 +60,7 @@
 
 ## English summary
 
-SuperGrok 多少钱: SuperGrok from ¥169.84 (App Store, 土耳其); SuperGrok Heavy from ¥1,567.8 (App Store, 菲律宾). As of 2026/12/20 15:59 (UTC+8), source: aiclub.center.
+SuperGrok 多少钱: SuperGrok from ¥169.84 (App Store, 土耳其); SuperGrok Heavy from ¥1,567.8 (App Store, 菲律宾). As of 2026/12/20 16:09 (UTC+8), source: aiclub.center.
 
 ---
 
