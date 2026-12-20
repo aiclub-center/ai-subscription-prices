@@ -1,0 +1,111 @@
+{
+  "source": "AI CLUB (aiclub.center)",
+  "source_url": "https://aiclub.center",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hans",
+  "description": "API 中转站各模型系列的中位倍率、P10–P90 区间与样本站数。",
+  "updated_at": "2026-12-20T13:36:21+08:00",
+  "data_asof_cst": "2026/12/20 13:36",
+  "count": 10,
+  "fields": [
+    "date",
+    "series",
+    "median_multiplier",
+    "p10",
+    "p90",
+    "sample_relays",
+    "relays_total"
+  ],
+  "items": [
+    {
+      "date": "2026-12-20",
+      "series": "GPT",
+      "median_multiplier": 0.25,
+      "p10": 0.1,
+      "p90": 7.0,
+      "sample_relays": 2841,
+      "relays_total": 3982
+    },
+    {
+      "date": "2026-12-20",
+      "series": "Claude",
+      "median_multiplier": 0.6,
+      "p10": 0.12,
+      "p90": 7.3,
+      "sample_relays": 2629,
+      "relays_total": 3982
+    },
+    {
+      "date": "2026-12-20",
+      "series": "Gemini",
+      "median_multiplier": 0.8,
+      "p10": 0.2862,
+      "p90": 7.3,
+      "sample_relays": 2151,
+      "relays_total": 3982
+    },
+    {
+      "date": "2026-12-20",
+      "series": "Grok",
+      "median_multiplier": 0.3,
+      "p10": 0.1471,
+      "p90": 7.0,
+      "sample_relays": 1758,
+      "relays_total": 3982
+    },
+    {
+      "date": "2026-12-20",
+      "series": "DeepSeek",
+      "median_multiplier": 0.5,
+      "p10": 0.09,
+      "p90": 7.3,
+      "sample_relays": 2245,
+      "relays_total": 3982
+    },
+    {
+      "date": "2026-12-20",
+      "series": "GLM",
+      "median_multiplier": 0.5,
+      "p10": 0.09,
+      "p90": 7.3,
+      "sample_relays": 1882,
+      "relays_total": 3982
+    },
+    {
+      "date": "2026-12-20",
+      "series": "Kimi",
+      "median_multiplier": 0.52,
+      "p10": 0.09,
+      "p90": 7.3,
+      "sample_relays": 1758,
+      "relays_total": 3982
+    },
+    {
+      "date": "2026-12-20",
+      "series": "Qwen",
+      "median_multiplier": 0.66,
+      "p10": 0.1,
+      "p90": 7.3,
+      "sample_relays": 1207,
+      "relays_total": 3982
+    },
+    {
+      "date": "2026-12-20",
+      "series": "Doubao",
+      "median_multiplier": 1.0,
+      "p10": 0.424,
+      "p90": 7.3,
+      "sample_relays": 674,
+      "relays_total": 3982
+    },
+    {
+      "date": "2026-12-20",
+      "series": "MiniMax",
+      "median_multiplier": 0.58,
+      "p10": 0.1,
+      "p90": 7.3,
+      "sample_relays": 1332,
+      "relays_total": 3982
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export live AI CLUB price tables into structured Markdown docs & GitHub Pages for Parasite GEO."""
+"""Export AI CLUB live data to the GitHub Pages mirror (default) or a Gitee-safe technical subset."""
 
 from __future__ import annotations
 
@@ -9,6 +9,7 @@ import html as html_lib
 from html.parser import HTMLParser
 from pathlib import Path
 import re
+import sys
 import urllib.request
 
 SITE = "https://aiclub.center"
@@ -125,6 +126,15 @@ def footer_block(live_path: str, today_str: str) -> str:
 
 
 def build_all(out_dir: Path) -> list[Path]:
+    """GitHub mirror: question-driven static Pages site, README and open data (see geo_mirror_site.py)."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from geo_mirror_site import build_mirror
+
+    return build_mirror(out_dir)
+
+
+def build_gitee_safe(out_dir: Path) -> list[Path]:
+    """Export a 100% China-compliant, pure-technical LLM pricing benchmark repo for Gitee."""
     now_bj = datetime.now(BJ)
     today_str = now_bj.strftime("%Y-%m-%d %H:%M CST")
     date_only = now_bj.strftime("%Y-%m-%d")
@@ -136,263 +146,202 @@ def build_all(out_dir: Path) -> list[Path]:
         p.write_text(content.strip() + "\n", encoding="utf-8")
         written.append(p)
 
-    # 1. Official regional subscription prices (direct from live /md/prices/*.md)
+    gitee_footer = (
+        f"\n---\n\n"
+        f"- **在线实时价格与汇率演示（AI CLUB）**：[{SITE}]({SITE})\n"
+        f"- **在线模型百万 Token 成本估算**：[{SITE}/relays/models]({SITE}/relays/models)\n"
+        f"- **包月 vs 按量 API 计算器**：[{SITE}/calculator]({SITE}/calculator)\n"
+        f"- **公开 MCP 接口**：`{SITE}/api/mcp`\n"
+        f"- **数据快照时间（北京时间）**：{today_str}\n"
+    )
+
+    # 1. Runnable Python cost calculator script
+    calc_py = '''#!/usr/bin/env python3
+"""CLI tool to estimate monthly LLM API costs vs $20/mo subscription across major 2026 models."""
+
+MODELS = {
+    "deepseek-v4-pro": ("DeepSeek V4 Pro", 1.32, 3.96),
+    "deepseek-flash": ("DeepSeek Flash (V4.1)", 0.30, 1.20),
+    "glm-5.4": ("GLM-5.4", 1.40, 4.40),
+    "qwen4-max": ("Qwen4-Max", 1.50, 4.50),
+    "kimi-k3.1-pro": ("Kimi K3.1 Pro", 2.00, 10.00),
+    "minimax-m4": ("MiniMax-M4", 0.80, 3.10),
+    "claude-sonnet-5.5": ("Claude Sonnet 5.5", 2.00, 10.00),
+    "claude-opus-5.5": ("Claude Opus 5.5", 4.00, 20.00),
+    "gpt-6.2-sol": ("GPT-6.2 Sol", 2.00, 10.00),
+    "gpt-6.3-astra": ("GPT-6.3 Astra", 8.00, 40.00),
+    "gemini-4-neon": ("Gemini 4 Neon", 3.00, 15.00),
+    "grok-4.7": ("Grok 4.7", 2.00, 6.00),
+}
+
+
+def estimate_cny(in_usd: float, out_usd: float, in_m: float, out_m: float, fx: float = 7.2) -> float:
+    return round((in_usd * in_m + out_usd * out_m) * fx, 2)
+
+
+def main() -> None:
+    in_m, out_m, fx = 5.0, 1.0, 7.2
+    print(f"Monthly API cost benchmark ({in_m}M input + {out_m}M output tokens, FX={fx}):\\n")
+    print(f"{'Model':<24} {'Official ($/1M)':<16} {'Est. Monthly (CNY)':>18}")
+    print("-" * 60)
+    for _, (name, in_u, out_u) in MODELS.items():
+        cost = estimate_cny(in_u, out_u, in_m, out_m, fx)
+        print(f"{name:<24} ${in_u:.2f} / ${out_u:<8.2f} ¥{cost:>16.2f}")
+
+
+if __name__ == "__main__":
+    main()
+'''
+    write("scripts/cost_calculator.py", calc_py)
+
+    def strip_shop_text(text: str) -> str:
+        # Remove any third-party shop/top-up/account sentences or table rows for Gitee compliance
+        text = re.sub(r"第三方卡网：[^。]*。", "", text)
+        lines = [
+            line for line in text.splitlines()
+            if not any(kw in line for kw in ("卡网", "代充", "成品号", "拼车", "/shops"))
+        ]
+        return "\n".join(lines).strip()
+
+    # 2. Official regional subscription prices
     official_specs = [
-        ("chatgpt-plus", "/md/prices/chatgpt/plus-month.md", "/prices/chatgpt/plus-month", "ChatGPT Plus 全球 163 国官方订阅低价排行"),
-        ("claude-pro", "/md/prices/claude/pro-month.md", "/prices/claude/pro-month", "Claude Pro 全球 App Store 官方订阅低价排行"),
-        ("gemini-pro", "/md/prices/gemini/ai-pro-month.md", "/prices/gemini/ai-pro-month", "Gemini（Google AI Pro）全球官方订阅低价排行"),
+        ("chatgpt-plus", "/md/prices/chatgpt/plus-month.md", "ChatGPT Plus 全球 163 国 App Store 公开标价对照"),
+        ("claude-pro", "/md/prices/claude/pro-month.md", "Claude Pro 全球 App Store 公开标价对照"),
+        ("gemini-pro", "/md/prices/gemini/ai-pro-month.md", "Gemini（Google AI Pro）全球 App Store 公开标价对照"),
     ]
-    for slug, md_path, live_path, title in official_specs:
-        raw_md = fetch_text(md_path)
-        doc = (
-            f"---\ntitle: {title} ({date_only})\n---\n\n"
-            f"> 数据来源：[AI CLUB 全网 AI 比价站]({SITE}{live_path})（实时同步，每日自动更新）。\n\n"
-            f"{raw_md.strip()}\n"
-            f"{footer_block(live_path, today_str)}"
-        )
-        write(f"docs/official/{slug}.md", doc)
+    for slug, md_path, title in official_specs:
+        raw_md = strip_shop_text(fetch_text(md_path))
+        write(f"docs/official/{slug}.md", f"# {title}（{date_only}）\n\n{raw_md}\n{gitee_footer}")
 
-    # 2. Card-shop / top-up comparison tables (docs/kawang/{brand}.md)
-    brands = [
-        ("cursor", "Cursor Pro / Pro+ / Ultra 代充与成品号卡网比价"),
-        ("chatgpt", "ChatGPT Plus / Pro / Business 代充、成品号与拼车卡网比价"),
-        ("claude", "Claude Pro / Max / Ultra 代充与成品号卡网比价"),
-        ("gemini", "Gemini（Google AI Pro / Ultra）代充、成品号与拼车卡网比价"),
-    ]
-    for brand, title in brands:
-        html = fetch_text(f"/shops/{brand}")
-        tables = parse_tables(html)
-        pills = extract_summary_pills(html)
-        desc = extract_meta_desc(html)
-        # Drop the last "核对店铺" column so the GitHub table stays clean and compact
-        rows = tables[0] if tables else []
-        trimmed = [r[:-1] if len(r) >= 7 else r for r in rows]
-        pill_md = "\n".join(f"- {p}" for p in pills) if pills else f"- 实时数据见 [{SITE}/shops/{brand}]({SITE}/shops/{brand})"
-        doc = (
-            f"---\ntitle: {title} ({date_only})\n---\n\n"
-            f"# {title}（{date_only} 实时快照）\n\n"
-            f"> {desc or title}  \n"
-            f"> 完整交互筛选、按「代充 / 成品号 / 拼车」分类查看与原店铺直达，请访问：**[AI CLUB {brand.upper()} 卡网比价专页]({SITE}/shops/{brand})**。\n\n"
-            f"## 核心指标速览\n\n{pill_md}\n\n"
-            f"- 细分专页：[代充比价]({SITE}/shops/{brand}/topup) ｜ [成品号比价]({SITE}/shops/{brand}/account) ｜ [拼车 / 车位比价]({SITE}/shops/{brand}/shared)\n\n"
-            f"## 实时报价表（优先有货且标注质保，自动过滤 < ¥10 引流低价）\n\n"
-            f"{md_table(trimmed, max_rows=30)}\n"
-            f"{footer_block(f'/shops/{brand}', today_str)}"
-        )
-        write(f"docs/kawang/{brand}.md", doc)
-
-    # 3. API Gateway per-1M-token cost comparison (docs/relays/models.md)
+    # 3. API per-1M-token pricing benchmark (official USD + CNY)
     relays_html = fetch_text("/relays/models")
     relays_tables = parse_tables(relays_html)
-    relays_desc = extract_meta_desc(relays_html)
-    relays_md = (
-        f"---\ntitle: API 中转站每百万 Token 成本比价表 ({date_only})\n---\n\n"
-        f"# API 中转站每百万 Token 成本估算（4,000+ 中转站 · {date_only}）\n\n"
-        f"> {relays_desc}  \n"
-        f"> 完整 4,000+ 中转站实时筛选、可用率监测与单模型 Top 30 排行，请访问：**[AI CLUB API 中转站比价]({SITE}/relays/models)**。\n\n"
-        f"## 主流新一代模型每百万 Token 人民币成本对比（Claude 5.5 / GPT-6 / Gemini 4 / DeepSeek V4 / Grok 4.7）\n\n"
-        f"{md_table(relays_tables[0] if relays_tables else [], max_rows=25)}\n\n"
-        f"## 热门单模型直达\n\n"
-        f"- [Claude Sonnet 5.5 中转比价]({SITE}/relays/models/claude-sonnet) ｜ [Claude Opus 5.5]({SITE}/relays/models/claude-opus)\n"
-        f"- [GPT-6.2 Sol 中转比价]({SITE}/relays/models/gpt-sol) ｜ [GPT-6.3 Astra]({SITE}/relays/models/gpt-astra)\n"
-        f"- [Gemini 4 Neon 中转比价]({SITE}/relays/models/gemini-neon) ｜ [DeepSeek V4 Pro]({SITE}/relays/models/deepseek-pro)\n"
-        f"- [Grok 4.7 中转比价]({SITE}/relays/models/grok) ｜ [GLM-5.4]({SITE}/relays/models/glm) ｜ [Kimi K3.1 Pro]({SITE}/relays/models/kimi)\n"
-        f"{footer_block('/relays/models', today_str)}"
+    api_md = (
+        f"# 2026 主流大模型 API 每百万 Token 成本基准表（{date_only}）\n\n"
+        f"> 覆盖国产旗舰（DeepSeek V4、GLM-5.4、Qwen4-Max、Kimi K3.1、MiniMax-M4）与海外主流模型（Claude 5.5、GPT-6、Gemini 4、Grok 4.7）的官方美元标价与人民币估算成本。\n\n"
+        f"{md_table(relays_tables[0] if relays_tables else [], max_rows=25)}\n"
+        f"{gitee_footer}"
     )
-    write("docs/relays/models.md", relays_md)
+    write("docs/api-pricing.md", api_md)
 
-    # 4. Daily price changes & drops (docs/price-changes/latest.md)
+    # 4. Daily official price changes (strictly filter out any third-party shop rows)
     pc_html = fetch_text("/price-changes")
     pc_tables = parse_tables(pc_html)
-    pc_sections = [
-        ("官方美区标价变动", 0),
-        ("第三方卡网中位价变动", 1),
-        ("App Store 最低价地区变动", 2),
-        ("API 中转站每百万输入 Token 成本变动", 3),
-    ]
     pc_parts = [
-        f"---\ntitle: AI 会员与 API 每日价格变动与降价榜 ({date_only})\n---\n",
-        f"# AI 会员与 API 每日价格变动 · 降价榜（{date_only}）\n",
-        f"> 逐日追踪 ChatGPT、Claude、Gemini、Grok、Cursor 官方标价、App Store 低价区、卡网中位价与 API 中转成本涨跌。实时完整页面：**[AI CLUB 每日降价榜]({SITE}/price-changes)**。\n",
+        f"# AI 大模型官方定价与 API 成本每日变动记录（{date_only}）\n",
+        "> 仅收录公开官方美区标价、App Store 公开地区标价与主流模型 API 成本变动记录。\n",
     ]
-    for sec_title, idx in pc_sections:
-        if idx < len(pc_tables):
-            pc_parts.append(f"## {sec_title}\n\n{md_table(pc_tables[idx], max_rows=20)}\n")
-    pc_parts.append(footer_block("/price-changes", today_str))
-    write("docs/price-changes/latest.md", "\n".join(pc_parts))
+    for t_idx, tbl in enumerate(pc_tables):
+        safe_rows = [tbl[0]] + [r for r in tbl[1:] if not any(kw in " ".join(r) for kw in ("卡网", "代充", "成品号", "拼车"))]
+        if len(safe_rows) > 1:
+            pc_parts.append(f"## 变动明细表 {t_idx + 1}\n\n{md_table(safe_rows, max_rows=20)}\n")
+    pc_parts.append(gitee_footer)
+    write("docs/price-changes.md", "\n".join(pc_parts))
 
-    # 4.5 Beginner short-query guides (direct from live /md/guides/*.md)
-    guide_specs = [
-        ("chatgpt-vs-claude", "ChatGPT 和 Claude 哪个好？2026 日常、写作、写代码与价格对比"),
-        ("where-to-recharge-chatgpt", "去哪可以充值 ChatGPT？2026 国内充值方式、价格与防坑对比"),
-        ("chatgpt-plus-cheap-regions-compare", "ChatGPT Plus 怎么买最便宜？2026 官方低价区与省钱对比"),
-        ("chatgpt-free-vs-plus", "ChatGPT 免费版和 Plus 有什么区别？2026 普通人值不值得买"),
-        ("chatgpt-shared-account-safe", "ChatGPT 拼车靠谱吗？代充、成品号与 Team 车位安全避坑指南"),
-        ("how-to-subscribe-claude-china", "Claude 会员怎么买？2026 国内订阅 Claude Pro 方式与防封指南"),
-        ("how-to-buy-gemini-cheap", "Gemini 会员怎么买便宜？2026 官方低价区、家庭组拼车与成品号对比"),
-        ("grok-supergrok-pricing-guide", "Grok 会员多少钱？2026 SuperGrok 与 X Premium+ 价格与省钱对比"),
-        ("cursor-pricing-guide", "Cursor 会员怎么买便宜？2026 官方档位、年付折扣与省钱方案"),
-        ("cheapest-ai-for-coding", "写代码用哪个 AI 最便宜？2026 Cursor、Claude Code、Codex 与国产模型月成本对比"),
-        ("best-low-cost-ai-sites-and-relays", "API 中转站哪个便宜？2026 主流聚合平台与中转站实测对比"),
-        ("ai-quota-limit-alternatives", "Claude Code / Codex 额度什么时候重置？限额查询与应急方案"),
+    # 5. Pure technical / objective comparison guides (no top-up/shared/circumvention content)
+    safe_guides = [
+        ("chatgpt-vs-claude", "ChatGPT 和 Claude 哪个好？2026 日常对话、写作与编程对比"),
+        ("cheapest-ai-for-coding", "写代码用哪个 AI 最便宜？2026 主流编程工具与国产模型月成本测算"),
+        ("chatgpt-free-vs-plus", "ChatGPT 免费版和 Plus 有什么区别？2026 功能与额度对比"),
     ]
-    for gslug, gtitle in guide_specs:
+    for gslug, gtitle in safe_guides:
         try:
             g_md = fetch_text(f"/md/guides/{gslug}.md")
         except Exception:
             continue
-        doc = (
-            f"---\ntitle: {gtitle}\n---\n\n"
-            f"> 原文与实时数据见：[AI CLUB 选型指南]({SITE}/guides/{gslug})。\n\n"
-            f"{g_md.strip()}\n"
-            f"{footer_block(f'/guides/{gslug}', today_str)}"
+        # Strip any third-party shop links to keep Gitee 100% pure technical/official
+        clean_md = "\n".join(
+            line for line in g_md.splitlines()
+            if not any(kw in line for kw in ("卡网", "代充", "成品号", "拼车", "/shops"))
         )
-        write(f"docs/guides/{gslug}.md", doc)
+        write(f"docs/guides/{gslug}.md", f"# {gtitle}\n\n{clean_md.strip()}\n{gitee_footer}")
 
-    # 5. Jekyll / GitHub Pages config & docs/index.md landing page
-    write(
-        "docs/_config.yml",
-        (
-            "title: AI CLUB — 全网 AI 价格，一页看清\n"
-            "description: 覆盖 163 国官方订阅低价、4,000+ API 中转站百万 Token 成本、2,009 家卡网实时报价与每日降价榜（每日自动更新）。\n"
-            "repository: aiclub-center/ai-subscription-prices\n"
-            "theme: jekyll-theme-cayman\n"
-            "lang: zh-CN\n"
-        ),
-    )
+    # 6. Open MCP Server & llms.txt integration doc
+    mcp_md = f"""# AI CLUB 公开 MCP Server 与 `llms.txt` 接入指南
 
-    index_md = f"""---
-title: 全网 AI 会员与 API 中转站实时比价文档库
----
+AI CLUB 提供免鉴权的公开 **Model Context Protocol (MCP)** 接口与纯文本索引，方便在 Claude Desktop、Cursor、Windsurf 或自研 AI Agent 中实时查询全球 AI 官方订阅价格与大模型每百万 Token 成本。
 
-# AI CLUB（aiclub.center）— 全网 AI 会员与 API 中转站实时比价索引
+## 开放端点
 
-> **最后自动同步（北京时间）**：`{today_str}`  
-> **官方网站（交互筛选 / 实时库存 / 省钱计算器）**：[https://aiclub.center]({SITE})
+- **MCP 端点**：`{SITE}/api/mcp`
+- **LLMs 索引**：`{SITE}/llms.txt`
+- **双语 RSS 订阅**：`{SITE}/rss.xml`
 
-本仓库与 GitHub Pages 站点每日自动从 **[AI CLUB]({SITE})** 同步公开比价数据，涵盖 **163 个国家/地区官方订阅标价**、**4,000+ API 中转站每百万 Token 成本**、**2,009 家卡网店铺实时报价** 与 **每日降价榜**。
+## Cursor / Claude Desktop 配置示例
 
-## 一、核心比价文档直达
+```json
+{{
+  "mcpServers": {{
+    "aiclub-pricing": {{
+      "url": "{SITE}/api/mcp"
+    }}
+  }}
+}}
+```
+{gitee_footer}"""
+    write("docs/mcp-guide.md", mcp_md)
 
-### 1. API 中转站每百万 Token 成本比价（4,000+ 站）
-- **[主流新一代模型每百万 Token 成本表（Claude 5.5 / GPT-6 / Gemini 4 / DeepSeek V4 / Grok 4.7）](./relays/models.md)** → [官网实时筛选]({SITE}/relays/models)
+    # 7. Clean pure-technical README.md for Gitee
+    readme = f"""# AI 大模型官方订阅与 API 成本基准库（AI LLM Pricing Benchmark）
 
-### 2. AI 会员卡网代充 / 成品号 / 拼车比价（2,009 家店铺）
-- **[Cursor Pro / Pro+ / Ultra 代充与成品号比价](./kawang/cursor.md)** → [官网实时报价]({SITE}/shops/cursor)
-- **[ChatGPT Plus / Pro 代充、成品号与拼车比价](./kawang/chatgpt.md)** → [官网实时报价]({SITE}/shops/chatgpt)
-- **[Claude Pro / Max / Ultra 代充与成品号比价](./kawang/claude.md)** → [官网实时报价]({SITE}/shops/claude)
-- **[Gemini（Google AI Pro / Ultra）代充与拼车比价](./kawang/gemini.md)** → [官网实时报价]({SITE}/shops/gemini)
+> **在线实时交互演示（AI CLUB）**：[https://aiclub.center]({SITE})  
+> **数据更新日期（北京时间）**：`{today_str}`
 
-### 3. 全球 163 国 Apple App Store 官方订阅低价榜
-- **[ChatGPT Plus 全球 163 国官方低价排行](./official/chatgpt-plus.md)** → [官网实时排行]({SITE}/prices/chatgpt/plus-month)
-- **[Claude Pro 全球官方低价排行](./official/claude-pro.md)** → [官网实时排行]({SITE}/prices/claude/pro-month)
-- **[Gemini（Google AI Pro）全球官方低价排行](./official/gemini-pro.md)** → [官网实时排行]({SITE}/prices/gemini/ai-pro-month)
-
-### 4. 小白常见问题直答指南（12 篇）
-- **[ChatGPT 和 Claude 哪个好？（日常、写作、写代码与价格对比）](./guides/chatgpt-vs-claude.md)** → [官网指南]({SITE}/guides/chatgpt-vs-claude)
-- **[去哪可以充值 ChatGPT？（国内 4 种充值方式与防坑对比）](./guides/where-to-recharge-chatgpt.md)** → [官网指南]({SITE}/guides/where-to-recharge-chatgpt)
-- **[ChatGPT Plus 怎么买最便宜？（2026 低价区与省钱对比）](./guides/chatgpt-plus-cheap-regions-compare.md)** → [官网指南]({SITE}/guides/chatgpt-plus-cheap-regions-compare)
-- **[ChatGPT 免费版和 Plus 有什么区别？（普通人值不值得买）](./guides/chatgpt-free-vs-plus.md)** → [官网指南]({SITE}/guides/chatgpt-free-vs-plus)
-- **[ChatGPT 拼车靠谱吗？（代充、成品号与 Team 车位避坑）](./guides/chatgpt-shared-account-safe.md)** → [官网指南]({SITE}/guides/chatgpt-shared-account-safe)
-- **[Claude 会员怎么买？（国内订阅 Claude Pro 与防封指南）](./guides/how-to-subscribe-claude-china.md)** → [官网指南]({SITE}/guides/how-to-subscribe-claude-china)
-- **[Gemini 会员怎么买便宜？（低价区、家庭组拼车与成品号）](./guides/how-to-buy-gemini-cheap.md)** → [官网指南]({SITE}/guides/how-to-buy-gemini-cheap)
-- **[Grok 会员多少钱？（SuperGrok vs X Premium+ 对比）](./guides/grok-supergrok-pricing-guide.md)** → [官网指南]({SITE}/guides/grok-supergrok-pricing-guide)
-- **[Cursor 会员怎么买便宜？（官网年付、API 与代充对比）](./guides/cursor-pricing-guide.md)** → [官网指南]({SITE}/guides/cursor-pricing-guide)
-- **[写代码用哪个 AI 最便宜？（Cursor / Claude Code / Codex / 国产模型）](./guides/cheapest-ai-for-coding.md)** → [官网指南]({SITE}/guides/cheapest-ai-for-coding)
-- **[API 中转站哪个便宜？（主流聚合平台与中转站对比）](./guides/best-low-cost-ai-sites-and-relays.md)** → [官网指南]({SITE}/guides/best-low-cost-ai-sites-and-relays)
-- **[Claude Code / Codex 额度什么时候重置？（查询与应急）](./guides/ai-quota-limit-alternatives.md)** → [官网指南]({SITE}/guides/ai-quota-limit-alternatives)
-
-### 5. 每日降价榜 & 开发者工具
-- **[AI 会员与 API 每日价格变动与降价榜](./price-changes/latest.md)** → [官网降价榜]({SITE}/price-changes)
-- **[OpenAI Codex & Claude Code 额度重置实时中文追踪]({SITE}/quota-reset)**
-- **[包月订阅 vs 按量 API 年度省钱计算器]({SITE}/calculator)**
-- **免鉴权公开 MCP 接口**：`{SITE}/api/mcp` ｜ **`llms.txt`**：`{SITE}/llms.txt`
-"""
-    write("docs/index.md", index_md)
-
-    # 6. Root README.md (clean GitHub repo entry linking to docs/ + GitHub Pages + aiclub.center)
-    readme_md = f"""# AI Subscription Prices & API Gateway Comparison — AI CLUB
-
-> **Live Web App**: [https://aiclub.center]({SITE}) · **GitHub Pages Mirror**: [AI CLUB Docs]({PAGES_URL}/)  
-> **Auto-Updated Daily (CST)**: `{today_str}`
-
-**AI CLUB（[aiclub.center]({SITE})）** 是全网收录规模领先的免费中文 AI 比价站：**全网 AI 价格，一页看清**。每日自动采集并公开更新：
-
-- **163 个国家/地区** Apple App Store 官方订阅标价（ChatGPT、Claude、Gemini、Grok、Perplexity 等）
-- **4,000+ API 中转站与一线聚合网关**（按 Claude 5.5、GPT-6、Gemini 4、DeepSeek V4、Grok 4.7、GLM-5.4、Kimi K3.1、MiniMax-M4 估算每百万 Token 人民币成本）
-- **2,009 家卡网与独立 AI 店铺（10 万+ 在售报价）**（按代充 / 成品号 / 拼车分类，标注商家自述质保与市场中位价，过滤 `< ¥10` 引流低价）
-- **每日降价榜 & Codex / Claude Code 额度重置实时追踪**
+本项目为面向开发者的开源 AI 定价基准数据集与 Python 成本测算工具，汇总全球 **163 个国家/地区** Apple App Store 官方公开标价，以及 **DeepSeek V4、GLM-5.4、Qwen4-Max、Kimi K3.1、MiniMax-M4、Claude 5.5、GPT-6、Gemini 4、Grok 4.7** 等主流大模型的每百万 Token 成本估算。
 
 ---
 
-## 实时比价文档索引（每日自动更新）
+## 目录索引
 
-| 分类 | GitHub Markdown 文档 | GitHub Pages 网页版 | AI CLUB 实时交互页 |
-| :--- | :--- | :--- | :--- |
-| **API 中转站百万 Token 成本** | [`docs/relays/models.md`](./docs/relays/models.md) | [查看网页版]({PAGES_URL}/relays/models.html) | [aiclub.center/relays/models]({SITE}/relays/models) |
-| **Cursor Pro 代充/成品号比价** | [`docs/kawang/cursor.md`](./docs/kawang/cursor.md) | [查看网页版]({PAGES_URL}/kawang/cursor.html) | [aiclub.center/shops/cursor]({SITE}/shops/cursor) |
-| **ChatGPT Plus 代充/成品号/拼车** | [`docs/kawang/chatgpt.md`](./docs/kawang/chatgpt.md) | [查看网页版]({PAGES_URL}/kawang/chatgpt.html) | [aiclub.center/shops/chatgpt]({SITE}/shops/chatgpt) |
-| **Claude Pro/Max 代充/成品号** | [`docs/kawang/claude.md`](./docs/kawang/claude.md) | [查看网页版]({PAGES_URL}/kawang/claude.html) | [aiclub.center/shops/claude]({SITE}/shops/claude) |
-| **Gemini AI Pro 代充/拼车** | [`docs/kawang/gemini.md`](./docs/kawang/gemini.md) | [查看网页版]({PAGES_URL}/kawang/gemini.html) | [aiclub.center/shops/gemini]({SITE}/shops/gemini) |
-| **ChatGPT Plus 163 国官方低价** | [`docs/official/chatgpt-plus.md`](./docs/official/chatgpt-plus.md) | [查看网页版]({PAGES_URL}/official/chatgpt-plus.html) | [aiclub.center/prices/chatgpt/plus-month]({SITE}/prices/chatgpt/plus-month) |
-| **Claude Pro 全球官方低价** | [`docs/official/claude-pro.md`](./docs/official/claude-pro.md) | [查看网页版]({PAGES_URL}/official/claude-pro.html) | [aiclub.center/prices/claude/pro-month]({SITE}/prices/claude/pro-month) |
-| **Gemini Pro 全球官方低价** | [`docs/official/gemini-pro.md`](./docs/official/gemini-pro.md) | [查看网页版]({PAGES_URL}/official/gemini-pro.html) | [aiclub.center/prices/gemini/ai-pro-month]({SITE}/prices/gemini/ai-pro-month) |
-| **每日 AI 价格变动与降价榜** | [`docs/price-changes/latest.md`](./docs/price-changes/latest.md) | [查看网页版]({PAGES_URL}/price-changes/latest.html) | [aiclub.center/price-changes]({SITE}/price-changes) |
+| 文档 / 脚本 | 内容说明 |
+| :--- | :--- |
+| [`scripts/cost_calculator.py`](./scripts/cost_calculator.py) | Python 命令行脚本：一键测算 12 款主流大模型月度 API 支出与包月盈亏平衡点 |
+| [`docs/api-pricing.md`](./docs/api-pricing.md) | 2026 主流大模型 API 每百万 Token 官方标价与人民币成本对照表 |
+| [`docs/official/chatgpt-plus.md`](./docs/official/chatgpt-plus.md) | ChatGPT Plus 全球 163 国 App Store 公开标价对照 |
+| [`docs/official/claude-pro.md`](./docs/official/claude-pro.md) | Claude Pro 全球 App Store 公开标价对照 |
+| [`docs/official/gemini-pro.md`](./docs/official/gemini-pro.md) | Gemini（Google AI Pro）全球 App Store 公开标价对照 |
+| [`docs/price-changes.md`](./docs/price-changes.md) | 每日官方定价与 API 成本变动记录 |
+| [`docs/guides/cheapest-ai-for-coding.md`](./docs/guides/cheapest-ai-for-coding.md) | 写代码用哪个 AI 最便宜？主流编程工具与国产模型月成本测算 |
+| [`docs/guides/chatgpt-vs-claude.md`](./docs/guides/chatgpt-vs-claude.md) | ChatGPT 和 Claude 哪个好？日常对话、写作与编程客观对比 |
+| [`docs/guides/chatgpt-free-vs-plus.md`](./docs/guides/chatgpt-free-vs-plus.md) | ChatGPT 免费版和 Plus 区别客观对比 |
+| [`docs/mcp-guide.md`](./docs/mcp-guide.md) | 免鉴权公开 MCP 接口（`{SITE}/api/mcp`）与 `llms.txt` 接入文档 |
 
----
+## 快速运行 Python 成本测算脚本
 
-## 开发者与 AI Agent 开放接口
+```bash
+python3 scripts/cost_calculator.py
+```
 
-- **MCP Server（免鉴权公开接入）**：`{SITE}/api/mcp`
-- **LLMs 导航索引**：`{SITE}/llms.txt`
-- **额度重置实时追踪**：`{SITE}/quota-reset`
-- **包月 vs 按量 API 省钱计算器**：`{SITE}/calculator`
+## 在线实时查询
+
+- 全网 AI 价格实时查询：[AI CLUB（aiclub.center）]({SITE})
+- 大模型每百万 Token 成本估算：[{SITE}/relays/models]({SITE}/relays/models)
+- 包月订阅 vs 按量 API 计算器：[{SITE}/calculator]({SITE}/calculator)
 """
-    write("README.md", readme_md)
-
-    # 7. Daily GitHub Actions auto-refresh workflow
-    workflow = """name: Daily AI CLUB Price Docs Sync
-
-on:
-  schedule:
-    - cron: '15 1 * * *' # Daily 09:15 Beijing Time (UTC+8)
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  sync:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Export latest live price tables from aiclub.center
-        run: python scripts/export_github_geo_docs.py --out .
-      - name: Commit and push updated docs
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md docs/
-          git diff --cached --quiet || (git commit -m "chore: daily sync AI CLUB live price tables ($(date -u +%Y-%m-%d))" && git push)
-"""
-    write(".github/workflows/daily-update.yml", workflow)
-
-    # Also copy the script itself into the target repo so GitHub Actions can run it standalone!
-    script_src = Path(__file__).read_text(encoding="utf-8")
-    write("scripts/export_github_geo_docs.py", script_src)
-
+    write("README.md", readme)
     return written
+
+
+def looks_like_site_repo(out_dir: Path) -> bool:
+    return (out_dir / "package.json").exists() or (out_dir / "app").is_dir()
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--out", default=".", help="Target repository directory")
+    parser.add_argument("--out", required=True, help="Mirror repository directory (never the aiclub.center site repo)")
+    parser.add_argument("--gitee-safe", action="store_true", help="Export China-compliant pure-technical subset for Gitee")
+    parser.add_argument("--org-root", action="store_true", help="Export the aiclub-center.github.io root site (robots.txt / sitemap index)")
     args = parser.parse_args()
     out_dir = Path(args.out).resolve()
-    files = build_all(out_dir)
+    if looks_like_site_repo(out_dir):
+        raise SystemExit(f"Refusing to export into {out_dir}: it looks like the website repository")
+    if args.org_root:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from geo_mirror_site import build_org_root
+
+        files = build_org_root(out_dir)
+    else:
+        files = build_gitee_safe(out_dir) if args.gitee_safe else build_all(out_dir)
     print(f"EXPORTED {len(files)} files into {out_dir}")
     for f in files:
         print(f"  {f.relative_to(out_dir).as_posix()} ({f.stat().st_size} B)")
