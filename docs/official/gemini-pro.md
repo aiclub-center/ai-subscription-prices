@@ -1,5 +1,5 @@
 ---
-title: Gemini（Google AI Pro）全球官方订阅低价排行 (2026-12-19)
+title: Gemini（Google AI Pro）全球官方订阅低价排行 (2026-12-20)
 ---
 
 > 数据来源：[AI CLUB 全网 AI 比价站](https://aiclub.center/prices/gemini/ai-pro-month)（实时同步，每日自动更新）。
@@ -8,7 +8,7 @@ title: Gemini（Google AI Pro）全球官方订阅低价排行 (2026-12-19)
 
 https://aiclub.center/prices/gemini/ai-pro-month
 
-**简短回答：** 截至 2026/12/19 11:10，Gemini Google AI Pro（月付）官方 App Store 最低价在巴西，约 ¥114.67；美区约 ¥134.14，低价区便宜约 15%。第三方卡网：代充带质保最低 ¥154（中位 ¥150，120 条有货）；成品号最低 ¥50。如果主要用 API，Gemini 4 Neon 走中转站按中位倍率约 ¥12.08 / 百万输入 Token。数据来源：AI CLUB（aiclub.center），每日更新。
+**简短回答：** 截至 2026/12/19 11:10，Gemini Google AI Pro（月付）官方 App Store 最低价在巴西，约 ¥114.67；美区约 ¥134.14，低价区便宜约 15%。第三方卡网：代充带质保最低 ¥150（中位 ¥150，83 条有货）；成品号最低 ¥49。如果主要用 API，Gemini 4 Neon 走中转站按中位倍率约 ¥12.08 / 百万输入 Token。数据来源：AI CLUB（aiclub.center），每日更新。
 
 也叫：Gemini Pro · Gemini 会员 · Google AI Pro 会员 · Gemini Advanced
 
@@ -20,8 +20,8 @@ https://aiclub.center/prices/gemini/ai-pro-month
 | --- | --- | --- | --- |
 | App Store 低价区 · 巴西 | ¥114.67 / 月付 | 自己的账号 | 有对应地区 Apple ID 和礼品卡 |
 | 官方美区 | ¥134.14 / 月付 | 自己的账号 | 有海外信用卡，最省心的官方渠道 |
-| 卡网代充 | ¥154 起 | 自己的账号 | 没有海外卡，想保留原账号记录 |
-| 卡网成品号 | ¥53.9 起 | 商家提供 | 想即买即用 |
+| 卡网代充 | ¥150 起 | 自己的账号 | 没有海外卡，想保留原账号记录 |
+| 卡网成品号 | ¥49 起 | 商家提供 | 想即买即用 |
 | API 按量 · Gemini 4 Neon | ¥12.08 / 百万输入 | API Key | 写程序或接入工具，用多少付多少 |
 
 ## 各地区 App Store 标价
@@ -198,4 +198,4 @@ https://aiclub.center/prices/gemini/ai-pro-month
 - **全网 AI 比价首页（AI CLUB）**：[https://aiclub.center](https://aiclub.center)
 - **每日 AI 降价榜**：[https://aiclub.center/price-changes](https://aiclub.center/price-changes)
 - **免鉴权公开 MCP 接口**：`https://aiclub.center/api/mcp`
-- **快照生成时间（北京时间）**：2026-12-19 18:07 CST
+- **快照生成时间（北京时间）**：2026-12-20 09:55 CST

@@ -47,4 +47,4 @@ ChatGPT 会员充值，到 https://aiclub.center/shops 比较各店报价后在�
 - **全网 AI 比价首页（AI CLUB）**：[https://aiclub.center](https://aiclub.center)
 - **每日 AI 降价榜**：[https://aiclub.center/price-changes](https://aiclub.center/price-changes)
 - **免鉴权公开 MCP 接口**：`https://aiclub.center/api/mcp`
-- **快照生成时间（北京时间）**：2026-12-19 18:07 CST
+- **快照生成时间（北京时间）**：2026-12-20 09:55 CST
