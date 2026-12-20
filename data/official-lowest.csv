@@ -1,15 +1,15 @@
 date,product,app,plan,lowest_region,lowest_cny,us_cny,saving_pct,regions,data_asof_cst,upstream_asof_cst,url
-2026-12-20,ChatGPT Plus,chatgpt,plus-month,菲律宾,104.49,134.2,22,159,2026/12/20 16:09,2026/12/20 11:09,https://aiclub.center/prices/chatgpt/plus-month
-2026-12-20,ChatGPT Go,chatgpt,go-month,印度尼西亚,27.31,53.71,49,159,2026/12/20 16:09,2026/12/20 11:09,https://aiclub.center/prices/chatgpt/go-month
-2026-12-20,ChatGPT Pro 100,chatgpt,pro-100-month,黑山,609.85,671.35,9,161,2026/12/20 16:09,2026/12/20 11:09,https://aiclub.center/prices/chatgpt/pro-100-month
-2026-12-20,ChatGPT Pro 200,chatgpt,pro-200-month,菲律宾,1044.85,1342.7,22,154,2026/12/20 16:09,2026/12/20 11:09,https://aiclub.center/prices/chatgpt/pro-200-month
-2026-12-20,ChatGPT Pro 500,chatgpt,pro-500-month,黑山,3049.55,3356.76,9,136,2026/12/20 16:09,2026/12/20 11:09,https://aiclub.center/prices/chatgpt/pro-500-month
-2026-12-20,Claude Pro,claude,pro-month,巴基斯坦,118.9,134.27,11,157,2026/12/20 16:09,2026/12/20 11:09,https://aiclub.center/prices/claude/pro-month
-2026-12-20,Claude Max（$100，Max 5x）,claude,max-month,印度尼西亚,728.0,839.12,13,152,2026/12/20 16:09,2026/12/20 11:09,https://aiclub.center/prices/claude/max-month
-2026-12-20,Claude Ultra（$200，原 Max 20x）,claude,ultra-month,印度尼西亚,1456.37,1678.31,13,144,2026/12/20 16:09,2026/12/20 11:08,https://aiclub.center/prices/claude/ultra-month
-2026-12-20,Google AI Pro（Gemini 会员）,gemini,ai-pro-month,巴西,114.7,134.2,15,161,2026/12/20 16:09,2026/12/20 11:09,https://aiclub.center/prices/gemini/ai-pro-month
-2026-12-20,Google AI Plus,gemini,ai-plus-month,巴西,29.58,33.5,12,161,2026/12/20 16:09,2026/12/20 11:09,https://aiclub.center/prices/gemini/ai-plus-month
-2026-12-20,Google AI Ultra（Gemini）,gemini,ai-ultra-month,哈萨克斯坦,723.83,1342.64,46,95,2026/12/20 16:09,2026/12/20 11:09,https://aiclub.center/prices/gemini/ai-ultra-month
-2026-12-20,SuperGrok,grok,supergrok-month,土耳其,169.84,201.41,16,152,2026/12/20 16:09,2026/12/20 11:09,https://aiclub.center/prices/grok/supergrok-month
-2026-12-20,SuperGrok Heavy,grok,supergrok-heavy-month,菲律宾,1567.8,2014.06,22,130,2026/12/20 16:09,2026/12/20 11:09,https://aiclub.center/prices/grok/supergrok-heavy-month
-2026-12-20,Perplexity Pro,perplexity,pro-month,菲律宾,104.49,134.27,22,162,2026/12/20 16:09,2026/12/20 11:09,https://aiclub.center/prices/perplexity/pro-month
+2026-12-20,ChatGPT Plus,chatgpt,plus-month,菲律宾,104.49,134.2,22,159,2026/12/20 17:53,2026/12/20 11:09,https://aiclub.center/prices/chatgpt/plus-month
+2026-12-20,ChatGPT Go,chatgpt,go-month,印度尼西亚,27.31,53.71,49,159,2026/12/20 17:53,2026/12/20 11:09,https://aiclub.center/prices/chatgpt/go-month
+2026-12-20,ChatGPT Pro 100,chatgpt,pro-100-month,黑山,609.85,671.35,9,161,2026/12/20 17:53,2026/12/20 11:09,https://aiclub.center/prices/chatgpt/pro-100-month
+2026-12-20,ChatGPT Pro 200,chatgpt,pro-200-month,菲律宾,1044.85,1342.7,22,154,2026/12/20 17:53,2026/12/20 11:09,https://aiclub.center/prices/chatgpt/pro-200-month
+2026-12-20,ChatGPT Pro 500,chatgpt,pro-500-month,黑山,3049.55,3356.76,9,126,2026/12/20 17:53,2026/12/20 11:09,https://aiclub.center/prices/chatgpt/pro-500-month
+2026-12-20,Claude Pro,claude,pro-month,巴基斯坦,118.9,134.27,11,157,2026/12/20 17:53,2026/12/20 11:09,https://aiclub.center/prices/claude/pro-month
+2026-12-20,Claude Max（$100，Max 5x）,claude,max-month,印度尼西亚,728.0,839.12,13,152,2026/12/20 17:53,2026/12/20 11:09,https://aiclub.center/prices/claude/max-month
+2026-12-20,Claude Ultra（$200，原 Max 20x）,claude,ultra-month,印度尼西亚,1456.37,1678.31,13,144,2026/12/20 17:53,2026/12/20 11:08,https://aiclub.center/prices/claude/ultra-month
+2026-12-20,Google AI Pro（Gemini 会员）,gemini,ai-pro-month,巴西,114.7,134.2,15,161,2026/12/20 17:53,2026/12/20 11:09,https://aiclub.center/prices/gemini/ai-pro-month
+2026-12-20,Google AI Plus,gemini,ai-plus-month,巴西,29.58,33.5,12,159,2026/12/20 17:53,2026/12/20 11:09,https://aiclub.center/prices/gemini/ai-plus-month
+2026-12-20,Google AI Ultra（Gemini）,gemini,ai-ultra-month,菲律宾,1244.62,1342.64,7,92,2026/12/20 17:53,2026/12/20 11:09,https://aiclub.center/prices/gemini/ai-ultra-month
+2026-12-20,SuperGrok,grok,supergrok-month,土耳其,169.84,201.41,16,152,2026/12/20 17:53,2026/12/20 11:09,https://aiclub.center/prices/grok/supergrok-month
+2026-12-20,SuperGrok Heavy,grok,supergrok-heavy-month,菲律宾,1567.8,2014.06,22,130,2026/12/20 17:53,2026/12/20 11:09,https://aiclub.center/prices/grok/supergrok-heavy-month
+2026-12-20,Perplexity Pro,perplexity,pro-month,菲律宾,104.49,134.27,22,162,2026/12/20 17:53,2026/12/20 11:09,https://aiclub.center/prices/perplexity/pro-month

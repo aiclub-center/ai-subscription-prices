@@ -4,8 +4,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hans",
   "description": "主流大模型官方美元单价与按中转倍率估算的每百万 Token 人民币成本。",
-  "updated_at": "2026-12-20T16:09:16+08:00",
-  "data_asof_cst": "2026/12/20 16:09",
+  "updated_at": "2026-12-20T17:53:23+08:00",
+  "data_asof_cst": "2026/12/20 17:53",
   "count": 18,
   "fields": [
     "date",

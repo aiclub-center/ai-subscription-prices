@@ -4,8 +4,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hans",
   "description": "API 中转站各模型系列的中位倍率、P10–P90 区间与样本站数。",
-  "updated_at": "2026-12-20T16:09:16+08:00",
-  "data_asof_cst": "2026/12/20 16:09",
+  "updated_at": "2026-12-20T17:53:23+08:00",
+  "data_asof_cst": "2026/12/20 17:53",
   "count": 10,
   "fields": [
     "date",
