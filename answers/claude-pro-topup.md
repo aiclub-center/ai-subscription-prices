@@ -1,20 +1,20 @@
-# Claude Pro 代充多少钱？（2026年12月）最低 ¥142，带质保 ¥179，中位 ¥175
+# Claude Pro 代充多少钱？（2026年12月）最低 ¥142，带质保 ¥194.35，中位 ¥175.3
 
-> 数据截至 2026年12月21日 18:18（北京时间），每日自动更新。来源：[AI CLUB · Claude Pro 代充报价](https://aiclub.center/shops/claude-pro/topup) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/claude-pro-topup/
+> 数据截至 2026年12月22日 10:14（北京时间），每日自动更新。来源：[AI CLUB · Claude Pro 代充报价](https://aiclub.center/shops/claude-pro/topup) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/claude-pro-topup/
 
-截至 2026年12月21日 18:18（北京时间），AI CLUB 收录的 Claude Pro 卡网**代充**（充到自己的账号）84 家店铺有货，有货最低价 ¥142，带质保最低 ¥179，中位价 ¥175。作为对照，官方 App Store 最低在巴基斯坦约 ¥118.8/月，美区约 ¥134.17/月。数据来自 AI CLUB（aiclub.center）：[Claude Pro 代充报价](https://aiclub.center/shops/claude-pro/topup)。
+截至 2026年12月22日 10:14（北京时间），AI CLUB 收录的 Claude Pro 卡网**代充**（充到自己的账号）35 家店铺有货，有货最低价 ¥142，带质保最低 ¥194.35，中位价 ¥175.3。作为对照，官方 App Store 最低在巴基斯坦约 ¥118.8/月，美区约 ¥134.17/月。数据来自 AI CLUB（aiclub.center）：[Claude Pro 代充报价](https://aiclub.center/shops/claude-pro/topup)。
 
 ## Claude Pro 代充价格速览（2026年12月）
 
 | 指标 | 数值 |
 | --- | --- |
 | 代充最低 | ¥142 |
-| 代充带质保最低 | ¥179 |
-| 代充中位价 | ¥175 |
-| 有货数量 | 84 家店铺有货 |
+| 代充带质保最低 | ¥194.35 |
+| 代充中位价 | ¥175.3 |
+| 有货数量 | 35 家店铺有货 |
 | 官方最低地区 | 巴基斯坦 ¥118.8/月 |
 | 官方美区 | ¥134.17/月 |
-| 数据截至 | 2026/12/21 18:18（北京时间） |
+| 数据截至 | 2026/12/22 10:14（北京时间） |
 
 ## 代充前要核对什么
 
@@ -29,26 +29,26 @@
 | --- | --- | --- | --- |
 | App Store 低价区（巴基斯坦） | ¥118.8 / 月 | 自己的账号 | 有对应地区 Apple ID 与礼品卡 |
 | 官方美区 | ¥134.17 / 月 | 自己的账号 | 有海外信用卡，最省心 |
-| 卡网代充 | 最低 ¥142，带质保最低 ¥179，中位 ¥175 | 自己的账号 | 没有海外卡，想保留原账号 |
-| 卡网成品号 | 最低 ¥152，当日中位 ¥324 | 商家提供的新账号 | 想即买即用，可接受换号 |
-| API 按量（Claude Sonnet 5.5） | ¥5.89 / 百万输入 Token | API Key | 写程序、接工具，用多少付多少 |
+| 卡网代充 | 最低 ¥142，带质保最低 ¥194.35，中位 ¥175.3 | 自己的账号 | 没有海外卡，想保留原账号 |
+| 卡网成品号 | 最低 ¥237，当日中位 ¥328 | 商家提供的新账号 | 想即买即用，可接受换号 |
+| API 按量（Claude Sonnet 5.5） | ¥5.88 / 百万输入 Token | API Key | 写程序、接工具，用多少付多少 |
 
 ## 数据说明
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月21日 18:18（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月22日 10:14（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
 
 ### Claude Pro 代充最便宜多少钱？
 
-截至 2026/12/21 18:18，AI CLUB 收录的代充有货最低价为 ¥142，带质保最低 ¥179，中位价 ¥175（84 家店铺有货）。
+截至 2026/12/22 10:14，AI CLUB 收录的代充有货最低价为 ¥142，带质保最低 ¥194.35，中位价 ¥175.3（35 家店铺有货）。
 
 ### Claude Pro 代充比官方便宜吗？
 
-代充中位价 ¥175，官方美区约 ¥134.17/月、最低地区约 ¥118.8/月。差价主要是代付服务费与风险溢价，需结合质保判断。
+代充中位价 ¥175.3，官方美区约 ¥134.17/月、最低地区约 ¥118.8/月。差价主要是代付服务费与风险溢价，需结合质保判断。
 
 ### 代充和成品号有什么区别？
 
@@ -56,12 +56,12 @@
 
 ### 这些价格多久更新一次？
 
-AI CLUB 每日更新官方标价与卡网报价，本镜像每天自动重建，当前数据截至 2026/12/21 18:18（北京时间）。
+AI CLUB 每日更新官方标价与卡网报价，本镜像每天自动重建，当前数据截至 2026/12/22 10:14（北京时间）。
 
 ## 相关问题
 
 - [Claude Pro 多少钱？（2026年12月）官方最低 ¥118.8/月，代充 ¥142 起](./claude-pro-price.md)
-- [Claude Pro 成品号多少钱？（2026年12月）最低 ¥152，当日中位 ¥324](./claude-pro-account.md)
+- [Claude Pro 成品号多少钱？（2026年12月）最低 ¥237，当日中位 ¥328](./claude-pro-account.md)
 - [Claude Pro 哪个国家最便宜？（2026年12月）巴基斯坦约 ¥118.8/月，比美区低 11%](./claude-pro-cheapest-country.md)
 - [国内怎么充值 Claude Pro？去哪充值（2026年12月）：4 种方式，¥118.8 起](./claude-recharge-china.md)
 - [AI 会员卡网价格表（2026年12月）：ChatGPT Plus 代充 ¥63.6 起，按商品×买法分开统计](./kawang-price-list.md)
@@ -69,7 +69,7 @@ AI CLUB 每日更新官方标价与卡网报价，本镜像每天自动重建，
 
 ## English summary
 
-Claude Pro top-up (charged to your own account): lowest ¥142, median ¥175 (84 shops in stock) as of 2026/12/21 18:18 (UTC+8). Source: aiclub.center.
+Claude Pro top-up (charged to your own account): lowest ¥142, median ¥175.3 (35 shops in stock) as of 2026/12/22 10:14 (UTC+8). Source: aiclub.center.
 
 ---
 

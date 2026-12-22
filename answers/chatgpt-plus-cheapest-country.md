@@ -1,8 +1,8 @@
 # ChatGPT Plus 哪个国家最便宜？（2026年12月）菲律宾约 ¥104.46/月，比美区低 22%
 
-> 数据截至 2026年12月21日 18:18（北京时间），每日自动更新。来源：[AI CLUB · ChatGPT Plus 各地区价格](https://aiclub.center/prices/chatgpt/plus-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-cheapest-country/
+> 数据截至 2026年12月22日 10:14（北京时间），每日自动更新。来源：[AI CLUB · ChatGPT Plus 各地区价格](https://aiclub.center/prices/chatgpt/plus-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-cheapest-country/
 
-截至 2026年12月21日 18:18（北京时间），AI CLUB 已收录的 159 个地区中，ChatGPT Plus（月付）App Store 标价最低的是**菲律宾**，约 ¥104.46/月，比美区（约 ¥134.1/月）便宜约 22%。数据来自 AI CLUB（aiclub.center）：[ChatGPT Plus 各地区价格排行](https://aiclub.center/prices/chatgpt/plus-month)。
+截至 2026年12月22日 10:14（北京时间），AI CLUB 已收录的 159 个地区中，ChatGPT Plus（月付）App Store 标价最低的是**菲律宾**，约 ¥104.46/月，比美区（约 ¥134.1/月）便宜约 22%。数据来自 AI CLUB（aiclub.center）：[ChatGPT Plus 各地区价格排行](https://aiclub.center/prices/chatgpt/plus-month)。
 
 ## ChatGPT Plus App Store 各地区价格排行前 20（2026年12月）
 
@@ -39,14 +39,14 @@
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月21日 18:18（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月22日 10:14（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
 
 ### ChatGPT Plus 哪个国家最便宜？
 
-截至 2026/12/21 18:18，AI CLUB 收录的最低地区是菲律宾，约 ¥104.46/月；美区约 ¥134.1/月。
+截至 2026/12/22 10:14，AI CLUB 收录的最低地区是菲律宾，约 ¥104.46/月；美区约 ¥134.1/月。
 
 ### ChatGPT Plus 低价区能比美区省多少？
 
@@ -59,13 +59,13 @@ ChatGPT Plus 当前有 159 个地区的有效标价，AI CLUB 的 App Store 采�
 ## 相关问题
 
 - [ChatGPT Plus 多少钱？（2026年12月）官方最低 ¥104.46/月，代充 ¥63.6 起](./chatgpt-plus-price.md)
-- [ChatGPT Plus 代充多少钱？（2026年12月）最低 ¥63.6，带质保 ¥108，中位 ¥130.8](./chatgpt-plus-topup.md)
+- [ChatGPT Plus 代充多少钱？（2026年12月）最低 ¥63.6，带质保 ¥108.97，中位 ¥132.1](./chatgpt-plus-topup.md)
 - [AI 会员哪个国家最便宜？（2026年12月）ChatGPT Plus 菲律宾 ¥104.46、Claude Pro 巴基斯坦 ¥118.8](./ai-subscription-cheapest-country.md)
 - [AI 会员卡网价格表（2026年12月）：ChatGPT Plus 代充 ¥63.6 起，按商品×买法分开统计](./kawang-price-list.md)
 
 ## English summary
 
-Cheapest App Store region for ChatGPT Plus: 菲律宾, about ¥104.46/month vs US ¥134.1 (22% lower), as of 2026/12/21 18:18 (UTC+8). Source: aiclub.center.
+Cheapest App Store region for ChatGPT Plus: 菲律宾, about ¥104.46/month vs US ¥134.1 (22% lower), as of 2026/12/22 10:14 (UTC+8). Source: aiclub.center.
 
 ---
 
