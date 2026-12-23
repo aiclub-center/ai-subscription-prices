@@ -1,6 +1,6 @@
 # 大模型 API 每百万 Token 多少钱？（2026年12月）中转中位：Claude Sonnet 5.5 ¥0.9、GPT-6.2 Sol ¥0.48、Gemini 4 Neon ¥1.8、DeepSeek V4 Pro ¥0.46
 
-> 数据截至 2026年12月23日 10:12（北京时间），每日自动更新。来源：[AI CLUB · 每百万 Token 成本](https://aiclub.center/relays/models) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/api-token-price/
+> 数据截至 2026年12月23日 18:08（北京时间），每日自动更新。来源：[AI CLUB · 每百万 Token 成本](https://aiclub.center/relays/models) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/api-token-price/
 
 截至 2026-12-23，按 AI CLUB 的中转站中位倍率估算，每百万输入 Token 人民币成本：Claude Sonnet 5.5 ¥0.9、GPT-6.2 Sol ¥0.48、Gemini 4 Neon ¥1.8、DeepSeek V4 Pro ¥0.46。估算 = 官方美元单价 × 系列倍率 × 参考汇率，实际费用以具体模型和渠道账单为准。数据来自 AI CLUB（aiclub.center）：[每百万 Token 成本估算](https://aiclub.center/relays/models)。
 
@@ -20,18 +20,18 @@
 | Gemini 4 Carbon | Gemini | $4 / $20 | ¥2.4 / ¥12 | ¥0.88 / ¥4.4 |
 | Gemini 4 Hydrogen | Gemini | $1.5 / $7.5 | ¥0.9 / ¥4.5 | ¥0.33 / ¥1.65 |
 | DeepSeek V4 Pro | DeepSeek | $1.32 / $3.96 | ¥0.46 / ¥1.39 | ¥0.11 / ¥0.32 |
-| DeepSeek Flash (V4.1) | DeepSeek | $0.3 / $1.2 | ¥0.1 / ¥0.42 | ¥0.02 / ¥0.1 |
+| DeepSeek Flash (V4.1) | DeepSeek | $0.3 / $1.2 | ¥0.11 / ¥0.42 | ¥0.02 / ¥0.1 |
 | Grok 4.7 | Grok | $2 / $6 | ¥0.5 / ¥1.5 | ¥0.22 / ¥0.66 |
 | Qwen4-Max | Qwen | $1.5 / $4.5 | ¥0.6 / ¥1.8 | ¥0.12 / ¥0.36 |
 | GLM-5.4 | GLM | $1.4 / $4.4 | ¥0.49 / ¥1.54 | ¥0.11 / ¥0.35 |
-| Kimi K3.1 Pro | Kimi | $2 / $10 | ¥0.76 / ¥3.8 | ¥0.16 / ¥0.8 |
+| Kimi K3.1 Pro | Kimi | $2 / $10 | ¥0.78 / ¥3.9 | ¥0.16 / ¥0.8 |
 | MiniMax-M4 | MiniMax | $0.8 / $3.1 | ¥0.32 / ¥1.24 | ¥0.06 / ¥0.25 |
 
 ## 数据说明
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月23日 10:12（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月23日 18:08（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
@@ -55,8 +55,8 @@
 ## 相关问题
 
 - [API 中转站价格多少？（2026年12月）3,976 家中转站：Claude 中位 0.6×、GPT 中位 0.29×、Gemini 中位 0.65×、DeepSeek 中位 0.4×](./api-relay-price.md)
-- [Cursor 会员多少钱？代充 / 成品号价格（2026年12月）：Cursor Ultra ¥1,130 起](./cursor-price.md)
-- [AI 会员卡网价格表（2026年12月）：ChatGPT Plus 代充 ¥107.3 起，按商品×买法分开统计](./kawang-price-list.md)
+- [Cursor 会员多少钱？代充 / 成品号价格（2026年12月）：Cursor Pro ¥170 起](./cursor-price.md)
+- [AI 会员卡网价格表（2026年12月）：ChatGPT Plus 代充 ¥60.6 起，按商品×买法分开统计](./kawang-price-list.md)
 
 ## English summary
 
