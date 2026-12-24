@@ -4,8 +4,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hans",
   "description": "API 中转站各模型系列的中位倍率、P10–P90 区间与样本站数。",
-  "updated_at": "2026-12-24T10:14:57+08:00",
-  "data_asof_cst": "2026/12/24 10:14",
+  "updated_at": "2026-12-24T18:08:19+08:00",
+  "data_asof_cst": "2026/12/24 18:08",
   "count": 10,
   "fields": [
     "date",
@@ -20,11 +20,11 @@
     {
       "date": "2026-12-24",
       "series": "GPT",
-      "median_multiplier": 0.2917,
+      "median_multiplier": 0.292,
       "p10": 0.08,
       "p90": 7.0,
-      "sample_relays": 1938,
-      "relays_total": 3454
+      "sample_relays": 1936,
+      "relays_total": 3455
     },
     {
       "date": "2026-12-24",
@@ -32,8 +32,8 @@
       "median_multiplier": 0.6,
       "p10": 0.1,
       "p90": 7.3,
-      "sample_relays": 1985,
-      "relays_total": 3454
+      "sample_relays": 1983,
+      "relays_total": 3455
     },
     {
       "date": "2026-12-24",
@@ -42,16 +42,16 @@
       "p10": 0.22,
       "p90": 7.0,
       "sample_relays": 1501,
-      "relays_total": 3454
+      "relays_total": 3455
     },
     {
       "date": "2026-12-24",
       "series": "Grok",
       "median_multiplier": 0.3,
       "p10": 0.1029,
-      "p90": 5.6,
-      "sample_relays": 1010,
-      "relays_total": 3454
+      "p90": 5.84,
+      "sample_relays": 1009,
+      "relays_total": 3455
     },
     {
       "date": "2026-12-24",
@@ -59,35 +59,35 @@
       "median_multiplier": 0.4,
       "p10": 0.08,
       "p90": 4.0,
-      "sample_relays": 1400,
-      "relays_total": 3454
+      "sample_relays": 1403,
+      "relays_total": 3455
     },
     {
       "date": "2026-12-24",
       "series": "GLM",
-      "median_multiplier": 0.35,
+      "median_multiplier": 0.36,
       "p10": 0.0704,
-      "p90": 3.0243,
-      "sample_relays": 1311,
-      "relays_total": 3454
+      "p90": 3.125,
+      "sample_relays": 1312,
+      "relays_total": 3455
     },
     {
       "date": "2026-12-24",
       "series": "Kimi",
       "median_multiplier": 0.4,
-      "p10": 0.0603,
+      "p10": 0.06,
       "p90": 3.65,
-      "sample_relays": 1173,
-      "relays_total": 3454
+      "sample_relays": 1175,
+      "relays_total": 3455
     },
     {
       "date": "2026-12-24",
       "series": "Qwen",
-      "median_multiplier": 0.4107,
-      "p10": 0.0625,
+      "median_multiplier": 0.4,
+      "p10": 0.0608,
       "p90": 3.65,
-      "sample_relays": 823,
-      "relays_total": 3454
+      "sample_relays": 822,
+      "relays_total": 3455
     },
     {
       "date": "2026-12-24",
@@ -96,16 +96,16 @@
       "p10": 0.2,
       "p90": 7.3,
       "sample_relays": 294,
-      "relays_total": 3454
+      "relays_total": 3455
     },
     {
       "date": "2026-12-24",
       "series": "MiniMax",
       "median_multiplier": 0.45,
       "p10": 0.068,
-      "p90": 5.4342,
-      "sample_relays": 843,
-      "relays_total": 3454
+      "p90": 5.5619,
+      "sample_relays": 842,
+      "relays_total": 3455
     }
   ]
 }
