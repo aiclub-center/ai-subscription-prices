@@ -1,14 +1,14 @@
-# ChatGPT Go 多少钱？（2026年12月）ChatGPT Go 代充 ¥30.25 起
+# ChatGPT Go 多少钱？（2026年12月）ChatGPT Go 代充 ¥27.5 起
 
-> 数据截至 2026年12月23日 18:08（北京时间），每日自动更新。来源：[AI CLUB · ChatGPT Go 全渠道价格](https://aiclub.center/prices/chatgpt/go-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/chatgpt-go-price/
+> 数据截至 2026年12月24日 10:14（北京时间），每日自动更新。来源：[AI CLUB · ChatGPT Go 全渠道价格](https://aiclub.center/prices/chatgpt/go-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/chatgpt-go-price/
 
-截至 2026年12月23日 18:08（北京时间），ChatGPT Go 官方最低 ¥27.32/月（印度尼西亚），美区 ¥53.7，代充最低 ¥30.25。Go 是比 Plus 便宜的入门档。数据来自 AI CLUB（aiclub.center）：[ChatGPT Go 全渠道价格](https://aiclub.center/prices/chatgpt/go-month)。
+截至 2026年12月24日 10:14（北京时间），ChatGPT Go 官方最低 ¥27.32/月（印度尼西亚），美区 ¥53.7，代充最低 ¥27.5。Go 是比 Plus 便宜的入门档。数据来自 AI CLUB（aiclub.center）：[ChatGPT Go 全渠道价格](https://aiclub.center/prices/chatgpt/go-month)。
 
 ## 各档位价格对比（2026年12月）
 
 | 档位 | 官方最低地区 | 官方美区 | 代充最低 | 代充中位 | 成品号最低 |
 | --- | --- | --- | --- | --- | --- |
-| ChatGPT Go | 印度尼西亚 ¥27.32 | ¥53.7 | ¥30.25 | ¥39.6 | — |
+| ChatGPT Go | 印度尼西亚 ¥27.32 | ¥53.7 | ¥27.5 | ¥37.5 | — |
 
 ## ChatGPT Go 各买法
 
@@ -16,7 +16,7 @@
 | --- | --- | --- | --- |
 | App Store 低价区（印度尼西亚） | ¥27.32 / 月 | 自己的账号 | 有对应地区 Apple ID 与礼品卡 |
 | 官方美区 | ¥53.7 / 月 | 自己的账号 | 有海外信用卡，最省心 |
-| 卡网代充 | 最低 ¥30.25，带质保最低 ¥31.88，中位 ¥39.6 | 自己的账号 | 没有海外卡，想保留原账号 |
+| 卡网代充 | 最低 ¥27.5，带质保最低 ¥31.88，中位 ¥37.5 | 自己的账号 | 没有海外卡，想保留原账号 |
 | API 按量（GPT-6.2 Sol） | ¥0.48 / 百万输入 Token | API Key | 写程序、接工具，用多少付多少 |
 
 实时报价：[https://aiclub.center/prices/chatgpt/go-month](https://aiclub.center/prices/chatgpt/go-month)
@@ -25,14 +25,14 @@
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月23日 18:08（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月24日 10:14（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
 
 ### ChatGPT Go 多少钱？
 
-截至 2026/12/23 18:08，官方 App Store 最低约 ¥27.32/月（印度尼西亚），美区约 ¥53.7/月；代充最低 ¥30.25，中位 ¥39.6。
+截至 2026/12/24 10:14，官方 App Store 最低约 ¥27.32/月（印度尼西亚），美区约 ¥53.7/月；代充最低 ¥27.5，中位 ¥37.5。
 
 ### 代充和成品号有什么区别？
 
@@ -41,11 +41,11 @@
 ## 相关问题
 
 - [ChatGPT Plus 多少钱？（2026年12月）官方最低 ¥104.33/月，代充 ¥60.6 起](./chatgpt-plus-price.md)
-- [ChatGPT Pro 多少钱？（2026年12月）ChatGPT Pro 100 代充 ¥587.94 起，ChatGPT Pro 200 代充 ¥973 起](./chatgpt-pro-price.md)
+- [ChatGPT Pro 多少钱？（2026年12月）ChatGPT Pro 100 代充 ¥599 起，ChatGPT Pro 200 代充 ¥1,000 起](./chatgpt-pro-price.md)
 
 ## English summary
 
-ChatGPT Go 多少钱: ChatGPT Go from ¥27.32 (App Store, 印度尼西亚). As of 2026/12/23 18:08 (UTC+8), source: aiclub.center.
+ChatGPT Go 多少钱: ChatGPT Go from ¥27.32 (App Store, 印度尼西亚). As of 2026/12/24 10:14 (UTC+8), source: aiclub.center.
 
 ---
 
