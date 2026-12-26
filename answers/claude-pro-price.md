@@ -1,33 +1,33 @@
-# Claude Pro 多少钱？（2026年12月）官方最低 ¥118.52/月，代充 ¥143 起
+# Claude Pro 多少钱？（2026年12月）官方最低 ¥118.56/月，代充 ¥143 起
 
-> 数据截至 2026年12月26日 10:07（北京时间），每日自动更新。来源：[AI CLUB · Claude Pro 全渠道价格](https://aiclub.center/prices/claude/pro-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/claude-pro-price/
+> 数据截至 2026年12月26日 17:55（北京时间），每日自动更新。来源：[AI CLUB · Claude Pro 全渠道价格](https://aiclub.center/prices/claude/pro-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/claude-pro-price/
 
-截至 2026年12月26日 10:07（北京时间），在 AI CLUB 已收录的 157 个地区中，Claude Pro（月付）官方 App Store 最低标价在巴基斯坦，约 ¥118.52/月；美区约 ¥133.77/月，低价区便宜约 11%。第三方卡网代充有货最低价为 ¥143，代充中位价 ¥174.75（37 家店铺有货）；成品号最低 ¥217。数据来自 AI CLUB（aiclub.center）：[Claude Pro 全渠道价格](https://aiclub.center/prices/claude/pro-month)。
+截至 2026年12月26日 17:55（北京时间），在 AI CLUB 已收录的 157 个地区中，Claude Pro（月付）官方 App Store 最低标价在巴基斯坦，约 ¥118.56/月；美区约 ¥133.77/月，低价区便宜约 11%。第三方卡网代充有货最低价为 ¥143，带质保最低 ¥143.37，代充中位价 ¥170.4（32 家店铺有货）；成品号最低 ¥231。数据来自 AI CLUB（aiclub.center）：[Claude Pro 全渠道价格](https://aiclub.center/prices/claude/pro-month)。
 
 ## Claude Pro 各买法价格对比（2026年12月）
 
 | 买法 | 价格（人民币） | 账号归属 | 适合谁 |
 | --- | --- | --- | --- |
-| App Store 低价区（巴基斯坦） | ¥118.52 / 月 | 自己的账号 | 有对应地区 Apple ID 与礼品卡 |
+| App Store 低价区（巴基斯坦） | ¥118.56 / 月 | 自己的账号 | 有对应地区 Apple ID 与礼品卡 |
 | 官方美区 | ¥133.77 / 月 | 自己的账号 | 有海外信用卡，最省心 |
-| 卡网代充 | 最低 ¥143，中位 ¥174.75 | 自己的账号 | 没有海外卡，想保留原账号 |
-| 卡网成品号 | 最低 ¥217，当日中位 ¥325 | 商家提供的新账号 | 想即买即用，可接受换号 |
+| 卡网代充 | 最低 ¥143，带质保最低 ¥143.37，中位 ¥170.4 | 自己的账号 | 没有海外卡，想保留原账号 |
+| 卡网成品号 | 最低 ¥231，当日中位 ¥325 | 商家提供的新账号 | 想即买即用，可接受换号 |
 | API 按量（Claude Sonnet 5.5） | ¥1 / 百万输入 Token | API Key | 写程序、接工具，用多少付多少 |
 
 ## Claude Pro 官方低价地区前 10
 
 | 排名 | 地区 | App Store 标价 | 折合人民币 |
 | --- | --- | --- | --- |
-| 1 | 巴基斯坦 | Rs 4,900.00 | ¥118.52 |
-| 2 | 日本 | ¥3,000 | ¥123.91 |
-| 3 | 埃及 | EGP 999.99 | ¥124.13 |
-| 4 | 印度尼西亚 | Rp 349ribu | ¥126.67 |
+| 1 | 巴基斯坦 | Rs 4,900.00 | ¥118.56 |
+| 2 | 日本 | ¥3,000 | ¥123.94 |
+| 3 | 埃及 | EGP 999.99 | ¥124.14 |
+| 4 | 印度尼西亚 | Rp 349ribu | ¥126.65 |
 | 5 | 卡塔尔 | QAR 69.99 | ¥128.61 |
-| 6 | 土耳其 | ₺999,99 | ¥129.59 |
-| 7 | 加拿大 | $28.00 | ¥130.51 |
-| 8 | 澳大利亚 | $30.00 | ¥130.77 |
-| 9 | 罗马尼亚 | 99,99 lei | ¥133.74 |
-| 10 | 美国 | $20.00 | ¥133.77 |
+| 6 | 土耳其 | ₺999,99 | ¥129.53 |
+| 7 | 加拿大 | $28.00 | ¥130.52 |
+| 8 | 澳大利亚 | $30.00 | ¥130.84 |
+| 9 | 美国 | $20.00 | ¥133.77 |
+| 10 | 北马其顿 | USD 20.00 | ¥133.77 |
 
 全部地区排名见 [Claude Pro 哪个国家最便宜](https://aiclub-center.github.io/ai-subscription-prices/claude-pro-cheapest-country/)。
 
@@ -35,18 +35,18 @@
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月26日 10:07（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月26日 17:55（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
 
 ### Claude Pro 官方多少钱一个月？
 
-美区 App Store 约 ¥133.77/月；AI CLUB 收录的最低地区是巴基斯坦，约 ¥118.52/月（截至 2026/12/26 10:07）。
+美区 App Store 约 ¥133.77/月；AI CLUB 收录的最低地区是巴基斯坦，约 ¥118.56/月（截至 2026/12/26 17:55）。
 
 ### Claude Pro 在卡网买多少钱？
 
-卡网代充有货最低价为 ¥143，代充中位价 ¥174.75（37 家店铺有货）；成品号最低 ¥217（截至 2026/12/26 10:07）。实时报价见 https://aiclub.center/prices/claude/pro-month。
+卡网代充有货最低价为 ¥143，带质保最低 ¥143.37，代充中位价 ¥170.4（32 家店铺有货）；成品号最低 ¥231（截至 2026/12/26 17:55）。实时报价见 https://aiclub.center/prices/claude/pro-month。
 
 ### 代充和成品号有什么区别？
 
@@ -54,20 +54,20 @@
 
 ### 这些价格多久更新一次？
 
-AI CLUB 每日更新官方标价与卡网报价，本镜像每天自动重建，当前数据截至 2026/12/26 10:07（北京时间）。
+AI CLUB 每日更新官方标价与卡网报价，本镜像每天自动重建，当前数据截至 2026/12/26 17:55（北京时间）。
 
 ## 相关问题
 
-- [Claude Pro 代充多少钱？（2026年12月）最低 ¥143，中位 ¥174.75](./claude-pro-topup.md)
-- [Claude Pro 成品号多少钱？（2026年12月）最低 ¥217，当日中位 ¥325](./claude-pro-account.md)
-- [Claude Pro 哪个国家最便宜？（2026年12月）巴基斯坦约 ¥118.52/月，比美区低 11%](./claude-pro-cheapest-country.md)
-- [国内怎么充值 Claude Pro？去哪充值（2026年12月）：4 种方式，¥118.52 起](./claude-recharge-china.md)
-- [AI 会员卡网价格表（2026年12月）：ChatGPT Plus 代充 ¥60.6 起，按商品×买法分开统计](./kawang-price-list.md)
-- [AI 会员哪个国家最便宜？（2026年12月）ChatGPT Plus 菲律宾 ¥104.22、Claude Pro 巴基斯坦 ¥118.52](./ai-subscription-cheapest-country.md)
+- [Claude Pro 代充多少钱？（2026年12月）最低 ¥143，带质保 ¥143.37，中位 ¥170.4](./claude-pro-topup.md)
+- [Claude Pro 成品号多少钱？（2026年12月）最低 ¥231，当日中位 ¥325](./claude-pro-account.md)
+- [Claude Pro 哪个国家最便宜？（2026年12月）巴基斯坦约 ¥118.56/月，比美区低 11%](./claude-pro-cheapest-country.md)
+- [国内怎么充值 Claude Pro？去哪充值（2026年12月）：4 种方式，¥118.56 起](./claude-recharge-china.md)
+- [AI 会员卡网价格表（2026年12月）：ChatGPT Plus 代充 ¥58.18 起，按商品×买法分开统计](./kawang-price-list.md)
+- [AI 会员哪个国家最便宜？（2026年12月）ChatGPT Plus 菲律宾 ¥104.23、Claude Pro 巴基斯坦 ¥118.56](./ai-subscription-cheapest-country.md)
 
 ## English summary
 
-As of 2026/12/26 10:07 (UTC+8), the cheapest App Store price for Claude Pro tracked by AI CLUB is in 巴基斯坦 at about ¥118.52/month (US: ¥133.77). Third-party top-up starts at ¥143. Source: aiclub.center.
+As of 2026/12/26 17:55 (UTC+8), the cheapest App Store price for Claude Pro tracked by AI CLUB is in 巴基斯坦 at about ¥118.56/month (US: ¥133.77). Third-party top-up starts at ¥143. Source: aiclub.center.
 
 ---
 
