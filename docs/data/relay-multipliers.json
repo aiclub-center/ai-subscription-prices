@@ -4,8 +4,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hans",
   "description": "API 中转站各模型系列的中位倍率、P10–P90 区间与样本站数。",
-  "updated_at": "2026-12-27T10:07:35+08:00",
-  "data_asof_cst": "2026/12/27 10:07",
+  "updated_at": "2026-12-27T17:57:21+08:00",
+  "data_asof_cst": "2026/12/27 17:57",
   "count": 10,
   "fields": [
     "date",
@@ -21,9 +21,9 @@
       "date": "2026-12-27",
       "series": "GPT",
       "median_multiplier": 0.3,
-      "p10": 0.0831,
+      "p10": 0.0836,
       "p90": 7.0,
-      "sample_relays": 1933,
+      "sample_relays": 1930,
       "relays_total": 3456
     },
     {
@@ -32,16 +32,16 @@
       "median_multiplier": 0.6,
       "p10": 0.1,
       "p90": 7.3,
-      "sample_relays": 1980,
+      "sample_relays": 1978,
       "relays_total": 3456
     },
     {
       "date": "2026-12-27",
       "series": "Gemini",
       "median_multiplier": 0.65,
-      "p10": 0.225,
+      "p10": 0.2212,
       "p90": 7.0,
-      "sample_relays": 1505,
+      "sample_relays": 1508,
       "relays_total": 3456
     },
     {
@@ -50,7 +50,7 @@
       "median_multiplier": 0.3,
       "p10": 0.105,
       "p90": 5.11,
-      "sample_relays": 1005,
+      "sample_relays": 1006,
       "relays_total": 3456
     },
     {
@@ -59,7 +59,7 @@
       "median_multiplier": 0.4,
       "p10": 0.08,
       "p90": 4.0,
-      "sample_relays": 1400,
+      "sample_relays": 1399,
       "relays_total": 3456
     },
     {
@@ -67,26 +67,26 @@
       "series": "GLM",
       "median_multiplier": 0.36,
       "p10": 0.07,
-      "p90": 3.0243,
+      "p90": 3.125,
       "sample_relays": 1309,
       "relays_total": 3456
     },
     {
       "date": "2026-12-27",
       "series": "Kimi",
-      "median_multiplier": 0.3826,
-      "p10": 0.0619,
-      "p90": 3.577,
-      "sample_relays": 1175,
+      "median_multiplier": 0.3939,
+      "p10": 0.0622,
+      "p90": 3.65,
+      "sample_relays": 1176,
       "relays_total": 3456
     },
     {
       "date": "2026-12-27",
       "series": "Qwen",
-      "median_multiplier": 0.4,
-      "p10": 0.06,
+      "median_multiplier": 0.4125,
+      "p10": 0.0616,
       "p90": 3.75,
-      "sample_relays": 817,
+      "sample_relays": 818,
       "relays_total": 3456
     },
     {
@@ -95,16 +95,16 @@
       "median_multiplier": 1.0,
       "p10": 0.2,
       "p90": 7.3,
-      "sample_relays": 294,
+      "sample_relays": 295,
       "relays_total": 3456
     },
     {
       "date": "2026-12-27",
       "series": "MiniMax",
-      "median_multiplier": 0.4381,
-      "p10": 0.07,
+      "median_multiplier": 0.45,
+      "p10": 0.072,
       "p90": 5.0,
-      "sample_relays": 839,
+      "sample_relays": 840,
       "relays_total": 3456
     }
   ]
