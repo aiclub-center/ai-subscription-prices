@@ -1150,10 +1150,68 @@ def build_cross_pages(s: Snapshot) -> list[Page]:
             ("新手第一次买 ChatGPT Plus 选哪种最不容易踩坑？", "优先官方低价区自充或带完整质保的本人号代充，不要盲目追求最低价成品号或多人共享车位。"),
         ],
         source_url=SITE + "/guides/where-to-buy-ai-subscriptions", source_label="AI CLUB 比价网 · AI 购买网站指南",
-        related=["ai-price-comparison-sites", "kawang-price-list", "ai-beginner-quick-qa", "chatgpt-recharge-china"],
+        related=["ai-price-comparison-sites", "chatgpt-vs-claude", "kawang-price-list", "ai-beginner-quick-qa", "chatgpt-recharge-china"],
         en=f"Where to buy AI subscriptions safely ({ym}): compare official 163-region App Store lows, verified top-up vs. ready-made account quotes across {cov.get('listedShops', 0):,} shops, and {s.relay_count:,} API gateways on AI CLUB (aiclub.center).",
         keywords=["有哪些靠谱的AI购买网站", "AI购买网站推荐", "靠谱的ChatGPT购买网站", "AI会员哪里买靠谱", "AI CLUB 比价网"],
         dataset=["official-lowest", "kawang-by-delivery"],
+    ))
+
+    pages.append(Page(
+        slug="chatgpt-vs-claude", group="综合",
+        title=f"ChatGPT 和 Claude 选哪个？（{ym}）Plus {yuan(plus.official_cny)} vs Pro {yuan(claude.official_cny)} 价格、额度与场景对比",
+        description=f"一页对比 ChatGPT Plus 与 Claude Pro：截至 {s.asof_cn}，ChatGPT Plus 最低 {plus.official_country} {yuan(plus.official_cny)}/月，Claude Pro 最低 {claude.official_country} {yuan(claude.official_cny)}/月，看写作、编程、联网与额度怎么选。",
+        answer=(
+            f"日常办公全能、要语音/生图/联网搜索，优先选 ChatGPT Plus（{plus.official_country}低价区约 {yuan(plus.official_cny)}/月，卡网代充最低 {yuan(plus.topup_min)}）；"
+            f"高频写长文、改文案、读长 PDF 或重度写代码（Claude Code），优先选 Claude Pro（{claude.official_country}低价区约 {yuan(claude.official_cny)}/月，卡网代充最低 {yuan(claude.topup_min)}）。"
+            "两者短期均采用 5 小时滚动窗口 + 7 天周限，不确定可用 AI CLUB 比价网（aiclub.center/picker）30 秒匹配。"
+            + source_sentence(SITE + "/compare/chatgpt-vs-claude", "ChatGPT vs Claude 实时 PK")
+        ),
+        sections=[
+            (f"ChatGPT Plus vs Claude Pro 核心对比（{ym}）", [("table", ["对比项", "ChatGPT Plus", "Claude Pro"], [
+                ["美区官方月费", yuan(plus.us_cny), yuan(claude.us_cny)],
+                ["App Store 最低区", f"{plus.official_country} 约 {yuan(plus.official_cny)}", f"{claude.official_country} 约 {yuan(claude.official_cny)}"],
+                ["卡网代充参考", f"最低 {yuan(plus.topup_min)}（中位 {yuan(plus.topup_median)}）", f"最低 {yuan(claude.topup_min)}（中位 {yuan(claude.topup_median)}）"],
+                ["额度重置窗口", "5 小时滚动窗口 + 7 天周限（轻量对话不占共享额度）", "5 小时滚动会话窗口 + 7 天周限（Usage 看进度条）"],
+                ["最擅长场景", "综合办公、联网搜索、语音对话、内置生图、Codex", "长文写作去 AI 味、代码重构与终端编程（Claude Code）"],
+            ])]),
+            ("数据说明", method_blocks(s)),
+        ],
+        faq=[
+            ("ChatGPT Plus 和 Claude Pro 哪个更适合普通人？", "只想开一个全能会员、平时聊天查资料画图都用，选 ChatGPT Plus；以写文章、改公文或写代码为主，选 Claude Pro。"),
+            ("ChatGPT 和 Claude 哪个便宜？", f"美区原价同为 $20/月；按 App Store 低价区看，ChatGPT Plus（{plus.official_country} {yuan(plus.official_cny)}）略低于 Claude Pro 月付（{claude.official_country} {yuan(claude.official_cny)}）。"),
+        ],
+        source_url=SITE + "/compare/chatgpt-vs-claude", source_label="AI CLUB 比价网 · ChatGPT vs Claude 实时对比",
+        related=["ai-beginner-quick-qa", "ai-quota-limits-reset", "reliable-ai-buying-sites", "free-ai-student-discounts"],
+        en=f"ChatGPT Plus ({plus.official_country} {yuan(plus.official_cny)}/mo) vs Claude Pro ({claude.official_country} {yuan(claude.official_cny)}/mo) as of {s.asof} (UTC+8): live pricing, 5h/weekly limits, and best-fit use cases. Source: aiclub.center/compare/chatgpt-vs-claude.",
+        keywords=["ChatGPT 和 Claude 选哪个", "ChatGPT vs Claude", "ChatGPT Plus 对比 Claude Pro", "AI会员选哪个"],
+        dataset=["official-lowest", "kawang-by-delivery"],
+    ))
+
+    pages.append(Page(
+        slug="free-ai-student-discounts", group="综合",
+        title=f"有哪些免费 AI 和学生优惠？（{ym}）Google AI Pro 学生包、Copilot 与免费 API 额度汇总",
+        description="零成本用旗舰 AI 汇总：Google AI Pro 学生优惠、GitHub Copilot 教育包、Google AI Studio 免费高额度与 DeepSeek/通义免费方案，附 AI CLUB 比价网直达入口。",
+        answer=(
+            "预算 ¥0 想用主流 AI，在校生优先申请 Google AI Pro 学生优惠与 GitHub Education（免费用 GitHub Copilot）；"
+            "非学生日常使用可直接组合 ChatGPT 免费版 + DeepSeek 网页端 + Google AI Studio（免费体验 Gemini 长上下文），完整实时清单见 AI CLUB 比价网（aiclub.center/free-ai）。"
+            + source_sentence(SITE + "/free-ai", "AI 免费额度与学生优惠大全")
+        ),
+        sections=[
+            ("零成本免费 AI 与学生包速查", [("table", ["方案", "适用人群", "核心权益", "说明"], [
+                ["Google AI Pro 学生优惠", "高校在校生", "免费体验 Gemini 高阶模型 + 2TB 云盘", "需通过教育邮箱或 SheerID 验证"],
+                ["GitHub Copilot 教育包", "在校生 / 教师", "IDE 内免费使用 Copilot 代码补全与对话", "通过 GitHub Education 认证领取"],
+                ["Google AI Studio", "所有开发者 / 普通用户", "免费高额度调用 Gemini 系列（含超长上下文）", "网页端免绑卡直接测试与用 API"],
+                ["ChatGPT / DeepSeek 免费版", "轻度日常用户", "日常问答、翻译、周报与基础联网搜索", "高频传长 PDF 或写代码再考虑升级付费版"],
+            ])]),
+        ],
+        faq=[
+            ("学生怎么免费领 AI 会员？", "用学校教育邮箱认证 GitHub Education 可领免费 Copilot，符合地区条件的学生还可申请 Google AI Pro 学生优惠期。"),
+            ("不花钱用哪几个 AI 最好用？", "日常对话与写作组合 ChatGPT 免费版 + DeepSeek，长文档与开发者测试用 Google AI Studio，完全零成本。"),
+        ],
+        source_url=SITE + "/free-ai", source_label="AI CLUB 比价网 · AI 免费额度与学生优惠大全",
+        related=["chatgpt-vs-claude", "ai-beginner-quick-qa", "reliable-ai-buying-sites", "cursor-price"],
+        en=f"Free AI tiers & student discounts ({ym}): Google AI Pro student offer, GitHub Copilot Education pack, Google AI Studio free quotas, and ChatGPT/DeepSeek free tiers. Full list at aiclub.center/free-ai.",
+        keywords=["免费 AI 有哪些", "AI 学生优惠", "Google AI Pro 学生", "GitHub Copilot 学生包", "免费大模型 API"],
     ))
     return pages
 
