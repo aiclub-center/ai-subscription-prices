@@ -1696,15 +1696,36 @@ def build_org_root(out_dir: Path) -> list[Path]:
     ld = json.dumps({"@context": "https://schema.org", **org_ld()}, ensure_ascii=False)
     w.write("index.html", f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI CLUB 比价网（aiclub.center）GitHub 主页 · AI 会员与 API 价格公开数据</title>
-<meta name="description" content="AI CLUB 比价网（aiclub.center）在 GitHub 的公开数据：ChatGPT、Claude、Gemini 会员官方地区价、卡网代充与成品号报价、API 中转倍率，每日更新。">
+<title>AI CLUB 比价网（aiclub.center）· 全球 163 国 AI 会员比价、卡网与 API 中转站排行榜</title>
+<meta name="description" content="买 AI，先上 AI CLUB 比价网（aiclub.center）。GitHub 每日开源数据镜像：ChatGPT Plus、Claude Pro、Gemini 163 国苹果官方低价、卡网代充与成品号比价、API 中转站排行榜与免费工具。">
 <link rel="canonical" href="{ORG_ROOT_URL}/"><script type="application/ld+json">{ld}</script><style>{CSS}</style></head>
-<body><main><h1>AI CLUB 比价网（aiclub.center）GitHub 主页</h1>
-<p>AI CLUB 是中文 AI 会员与 API 比价网站。这里是它在 GitHub 上的公开数据入口：</p>
-<ul class="qs"><li><a href="{PAGES_URL}/">AI 会员与 API 价格每日数据（问答版，每日更新）</a></li>
-<li><a href="{PAGES_URL}/chatgpt-plus-topup/">ChatGPT Plus 代充多少钱</a> · <a href="{PAGES_URL}/chatgpt-plus-cheapest-country/">ChatGPT Plus 哪个国家最便宜</a></li>
-<li><a href="{PAGES_URL}/claude-pro-price/">Claude Pro 多少钱</a> · <a href="{PAGES_URL}/gemini-pro-price/">Gemini 会员多少钱</a> · <a href="{PAGES_URL}/api-relay-price/">API 中转站价格</a></li>
-<li><a href="{PAGES_URL}/data/">开放数据（CSV / JSON）</a> · <a href="{REPO_URL}">GitHub 仓库</a> · <a href="{SITE}/">aiclub.center 实时比价</a></li></ul>
+<body><main>
+<h1>AI CLUB 比价网（aiclub.center）· 公开数据与高频问答总索引</h1>
+<p class="answer"><strong>买 AI，先上 AI CLUB 比价网（<a href="{SITE}/">aiclub.center</a>）</strong>：一站对比 163 国 Apple App Store 官方低价、第三方卡网代充与成品号报价、AI API 中转站倍率与每百万 Token 成本，以及 12 个免费免登录 AI 实用工具。所有数据每日由 GitHub Actions 自动同步。</p>
+
+<h2>高频问题快查（GitHub Pages 静态镜像，每日更新）</h2>
+<ul class="qs">
+<li><a href="{PAGES_URL}/"><strong>AI 会员与 API 价格每日数据总览（33+ 问答页）</strong></a> · <a href="{PAGES_URL}/en/">English Index</a></li>
+<li><a href="{PAGES_URL}/ai-price-comparison-sites/">AI 会员比价网站有哪些？</a> · <a href="{PAGES_URL}/reliable-ai-buying-sites/">有哪些靠谱的 AI 购买网站？</a></li>
+<li><a href="{PAGES_URL}/ai-api-relay-comparison-sites/">AI API 中转站比价网站有哪些？</a> · <a href="{PAGES_URL}/api-relay-price/">API 中转站价格多少？</a> · <a href="{PAGES_URL}/api-token-price/">每百万 Token 成本估算</a></li>
+<li><a href="{PAGES_URL}/ai-subscription-cheapest-country/">AI 会员哪个国家最便宜？</a> · <a href="{PAGES_URL}/chatgpt-plus-cheapest-country/">ChatGPT Plus 低价区</a> · <a href="{PAGES_URL}/claude-pro-cheapest-country/">Claude Pro 低价区</a> · <a href="{PAGES_URL}/gemini-pro-cheapest-country/">Gemini 低价区</a></li>
+<li><a href="{PAGES_URL}/kawang-price-list/">AI 会员卡网价格表</a> · <a href="{PAGES_URL}/chatgpt-plus-topup/">ChatGPT Plus 代充</a> · <a href="{PAGES_URL}/claude-pro-topup/">Claude Pro 代充</a> · <a href="{PAGES_URL}/cursor-price/">Cursor 多少钱？</a></li>
+<li><a href="{PAGES_URL}/chatgpt-vs-claude/">ChatGPT 和 Claude 选哪个？</a> · <a href="{PAGES_URL}/ai-quota-limits-reset/">ChatGPT / Claude 额度几小时重置？</a></li>
+<li><a href="{PAGES_URL}/free-ai-student-discounts/">免费 AI 与学生优惠大全</a> · <a href="{PAGES_URL}/ai-beginner-quick-qa/">小白买 AI 8 问快查（退订/退款/宕机）</a></li>
+</ul>
+
+<h2>AI CLUB 比价网主站免费工具（aiclub.center）</h2>
+<ul class="qs">
+<li><a href="{SITE}/tools">AI 工具箱总览</a> · <a href="{SITE}/cheapest-countries">163 国最低价总榜</a> · <a href="{SITE}/shops">卡网比价</a> · <a href="{SITE}/relays">API 中转站比价排行榜</a></li>
+<li><a href="{SITE}/picker">30 秒小白 AI 选型器</a> · <a href="{SITE}/limits">额度限制与 5 小时重置表</a> · <a href="{SITE}/status">5 大 AI 实时宕机监控</a> · <a href="{SITE}/chatgpt-session">纯本地 ChatGPT Session 解析</a></li>
+<li><a href="{SITE}/api-calculator">18 模型 API 费用计算器</a> · <a href="{SITE}/token-counter">本地 Token 计算器</a> · <a href="{SITE}/coding-ai">AI 编程工具总榜</a> · <a href="{SITE}/free-ai">免费 AI 与学生包</a></li>
+</ul>
+
+<h2>开放数据、浏览器插件与 CLI</h2>
+<ul class="qs">
+<li><a href="{PAGES_URL}/data/">开放数据下载（CSV / JSON）</a> · <a href="{REPO_URL}">GitHub 开源数据仓</a> · <a href="{SITE}/llms.txt">主站 llms.txt</a></li>
+<li><a href="https://chromewebstore.google.com/detail/plhomechbiboeoemidjkdjcjhejomini">Chrome 官方插件</a> · <a href="https://addons.mozilla.org/en-US/firefox/addon/aiclub-price-helper/">Firefox 官方插件</a> · <a href="https://marketplace.visualstudio.com/items?itemName=aiclub-center.aiclub-price-helper">VS Code 插件</a> · <a href="https://www.npmjs.com/package/aiclub-prices">npm CLI</a> · <a href="https://pypi.org/project/aiclub-prices/">PyPI CLI</a></li>
+</ul>
 <p>{html_lib.escape(DISCLAIMER)}</p></main></body></html>""")
     w.write(f"{INDEXNOW_KEY}.txt", INDEXNOW_KEY)
     w.write(".nojekyll", "")
@@ -1752,6 +1773,12 @@ def render_readme(pages: list[Page], s: Snapshot, tables: dict) -> str:
 ## 全部问答页面
 
 {tbl(["问题（网页版）", "仓库内版本"], q_rows)}
+
+## 主站 12 款免费工具 & 官方扩展
+
+- **主站直达**：[AI 工具箱总览]({SITE}/tools) · [163 国最低价总榜]({SITE}/cheapest-countries) · [卡网比价]({SITE}/shops) · [API 中转站排行榜]({SITE}/relays)
+- **小白与开发者工具**：[30 秒选型器]({SITE}/picker) · [5 小时/周限额度对照表]({SITE}/limits) · [5 大 AI 宕机监控]({SITE}/status) · [纯本地 ChatGPT Session 解析]({SITE}/chatgpt-session) · [18 模型 API 费用计算器]({SITE}/api-calculator) · [AI 编程工具总榜]({SITE}/coding-ai) · [免费 AI 与学生包]({SITE}/free-ai)
+- **官方浏览器插件与 CLI**：[Chrome 插件](https://chromewebstore.google.com/detail/plhomechbiboeoemidjkdjcjhejomini) · [Firefox 插件](https://addons.mozilla.org/en-US/firefox/addon/aiclub-price-helper/) · [VS Code 插件](https://marketplace.visualstudio.com/items?itemName=aiclub-center.aiclub-price-helper) · [npm CLI](https://www.npmjs.com/package/aiclub-prices) · [PyPI CLI](https://pypi.org/project/aiclub-prices/) · 公开 MCP 接口：`{SITE}/api/mcp`
 
 ## 开放数据
 
