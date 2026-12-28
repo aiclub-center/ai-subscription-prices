@@ -1,20 +1,20 @@
 # AI subscription & API prices in China (daily) – AI CLUB data mirror
 
-Data as of 2026/12/28 10:16 (UTC+8), rebuilt daily by GitHub Actions from the public endpoints of [AI CLUB (aiclub.center)](https://aiclub.center). Web version: https://aiclub-center.github.io/ai-subscription-prices/en/
+Data as of 2026/12/28 10:39 (UTC+8), rebuilt daily by GitHub Actions from the public endpoints of [AI CLUB (aiclub.center)](https://aiclub.center). Web version: https://aiclub-center.github.io/ai-subscription-prices/en/
 
 | Plan | Cheapest App Store region (CNY) | US App Store | Card-shop top-up from | Ready-made account from |
 | --- | --- | --- | --- | --- |
-| ChatGPT Plus | 菲律宾 ¥104.25 | ¥133.74 | ¥108.76 | ¥60.5 |
-| ChatGPT Go | 印度尼西亚 ¥27.22 | ¥53.52 | ¥31.08 | — |
-| ChatGPT Pro 100 | 黑山 ¥608.51 | ¥669.03 | ¥607.7 | ¥690 |
+| ChatGPT Plus | 菲律宾 ¥104.25 | ¥133.74 | ¥108.5 | ¥44.5 |
+| ChatGPT Go | 印度尼西亚 ¥27.22 | ¥53.52 | ¥28 | — |
+| ChatGPT Pro 100 | 黑山 ¥608.51 | ¥669.03 | ¥607.7 | ¥627 |
 | ChatGPT Pro 200 | 菲律宾 ¥1,042.48 | ¥1,338.07 | ¥975 | ¥758.5 |
 | ChatGPT Pro 500 | 黑山 ¥3,042.85 | ¥3,345.16 | ¥2,980 | ¥1,339 |
-| Claude Pro | 巴基斯坦 ¥118.59 | ¥133.81 | ¥138.51 | ¥236.9 |
-| Claude Max（$100，Max 5x） | 印度尼西亚 ¥725.62 | ¥836.22 | ¥801.06 | — |
-| Claude Ultra（$200，原 Max 20x） | 印度尼西亚 ¥1,451.61 | ¥1,672.51 | — | ¥2,090 |
+| Claude Pro | 巴基斯坦 ¥118.59 | ¥133.81 | ¥127 | ¥230 |
+| Claude Max（$100，Max 5x） | 印度尼西亚 ¥725.62 | ¥836.22 | ¥801.06 | ¥1,284 |
+| Claude Ultra（$200，原 Max 20x） | 印度尼西亚 ¥1,451.61 | ¥1,672.51 | ¥1,659 | ¥2,090 |
 | Google AI Pro（Gemini 会员） | 巴西 ¥114.78 | ¥133.74 | ¥98 | ¥58 |
-| Google AI Ultra（Gemini） | 菲律宾 ¥1,241.8 | ¥1,338 | ¥500 | ¥1,280 |
-| SuperGrok | 土耳其 ¥168.39 | ¥200.71 | — | — |
+| Google AI Ultra（Gemini） | 菲律宾 ¥1,241.8 | ¥1,338 | ¥500 | ¥583.2 |
+| SuperGrok | 土耳其 ¥168.39 | ¥200.71 | ¥157 | ¥98.88 |
 | SuperGrok Heavy | 菲律宾 ¥1,564.24 | ¥2,007.1 | — | — |
 | Perplexity Pro | 菲律宾 ¥104.25 | ¥133.81 | — | — |
 
