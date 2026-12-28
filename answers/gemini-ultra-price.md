@@ -1,8 +1,8 @@
 # Google AI Ultra / Plus 多少钱？（2026年12月）Google AI Ultra 代充 ¥500 起
 
-> 数据截至 2026年12月28日 10:43（北京时间），每日自动更新。来源：[AI CLUB · Google AI Ultra（Gemini） 全渠道价格](https://aiclub.center/prices/gemini/ai-ultra-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/gemini-ultra-price/
+> 数据截至 2026年12月28日 10:46（北京时间），每日自动更新。来源：[AI CLUB · Google AI Ultra（Gemini） 全渠道价格](https://aiclub.center/prices/gemini/ai-ultra-month) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/gemini-ultra-price/
 
-截至 2026年12月28日 10:43（北京时间），Google AI Ultra（Gemini） 官方最低 ¥1,241.8/月（菲律宾），美区 ¥1,338，代充最低 ¥500。Ultra 为 Gemini 最高档，Plus 为入门档。数据来自 AI CLUB 比价网（aiclub.center）：[Google AI Ultra（Gemini） 全渠道价格](https://aiclub.center/prices/gemini/ai-ultra-month)。
+截至 2026年12月28日 10:46（北京时间），Google AI Ultra（Gemini） 官方最低 ¥1,241.8/月（菲律宾），美区 ¥1,338，代充最低 ¥500。Ultra 为 Gemini 最高档，Plus 为入门档。数据来自 AI CLUB 比价网（aiclub.center）：[Google AI Ultra（Gemini） 全渠道价格](https://aiclub.center/prices/gemini/ai-ultra-month)。
 
 ## 各档位价格对比（2026年12月）
 
@@ -26,14 +26,14 @@
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月28日 10:43（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月28日 10:46（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
 
 ### Google AI Ultra（Gemini） 多少钱？
 
-截至 2026/12/28 10:43，官方 App Store 最低约 ¥1,241.8/月（菲律宾），美区约 ¥1,338/月；代充最低 ¥500，中位 ¥680；成品号最低 ¥583.2。
+截至 2026/12/28 10:46，官方 App Store 最低约 ¥1,241.8/月（菲律宾），美区约 ¥1,338/月；代充最低 ¥500，中位 ¥680；成品号最低 ¥583.2。
 
 ### 代充和成品号有什么区别？
 
@@ -46,7 +46,7 @@
 
 ## English summary
 
-Google AI Ultra / Plus 多少钱: Google AI Ultra（Gemini） from ¥1,241.8 (App Store, 菲律宾). As of 2026/12/28 10:43 (UTC+8), source: aiclub.center.
+Google AI Ultra / Plus 多少钱: Google AI Ultra（Gemini） from ¥1,241.8 (App Store, 菲律宾). As of 2026/12/28 10:46 (UTC+8), source: aiclub.center.
 
 ---
 

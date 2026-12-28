@@ -1,6 +1,6 @@
 # ChatGPT 和 Claude 额度限制分别是几小时重置？（2026年12月）5 小时窗口与周限额对照
 
-> 数据截至 2026年12月28日 10:43（北京时间），每日自动更新。来源：[AI CLUB 比价网 · 主流 AI 额度限制与重置表](https://aiclub.center/limits) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/ai-quota-limits-reset/
+> 数据截至 2026年12月28日 10:46（北京时间），每日自动更新。来源：[AI CLUB 比价网 · 主流 AI 额度限制与重置表](https://aiclub.center/limits) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/ai-quota-limits-reset/
 
 目前 ChatGPT Plus（主力/思考模型）和 Claude Pro 的短期额度窗口均为每 5 小时滚动重置，并叠加 7 天（168 小时）每周总用量上限；ChatGPT 日常轻量对话（Instant）通常不占用共享额度，Claude 可在 claude.ai/settings/usage 实时查看两条进度条。数据来自 AI CLUB 比价网（aiclub.center）：[主流 AI 额度限制与重置周期对照表](https://aiclub.center/limits)。
 
