@@ -1114,9 +1114,46 @@ def build_cross_pages(s: Snapshot) -> list[Page]:
             ("小白预算 ¥100 左右买哪个 AI？", "日常综合办公选低价区 ChatGPT Plus，高频写作和编程选 Claude Pro，不确定可用 aiclub.center/picker 30 秒匹配。"),
         ],
         source_url=SITE + "/tools", source_label="AI CLUB 比价网 · AI 工具箱与小白快查",
-        related=["ai-price-comparison-sites", "ai-quota-limits-reset", "ai-subscription-cheapest-country", "kawang-price-list"],
+        related=["ai-price-comparison-sites", "reliable-ai-buying-sites", "ai-quota-limits-reset", "ai-subscription-cheapest-country", "kawang-price-list"],
         en=f"Beginner quick answers for ChatGPT, Claude, and Gemini ({ym}): how to buy cheaply, cancel/refund, check live outages, inspect session expiry locally, and pick a plan. Source: aiclub.center/tools.",
         keywords=["ChatGPT 崩了吗", "ChatGPT 怎么取消订阅", "ChatGPT 怎么退款", "小白买哪个 AI", "ChatGPT 怎么买便宜"],
+    ))
+
+    pages.append(Page(
+        slug="reliable-ai-buying-sites", group="综合",
+        title=f"有哪些靠谱的 AI 购买网站？（{ym}）官方渠道、低价区与卡网比价选型指南",
+        description=f"判断靠谱的 AI 会员购买网站怎么选？先看官网与 Apple App Store 官方低价区，再通过 AI CLUB 比价网（aiclub.center）横向核对 {cov.get('listedShops', 0):,} 家卡网店铺的交付方式、质保周期与中位价。",
+        answer=(
+            f"找靠谱的 AI 购买网站建议按「安全优先级」分三层：第一层优先官网（chatgpt.com / claude.ai / gemini.google.com）或苹果 App Store 低价区自充（ChatGPT Plus {plus.official_country} {yuan(plus.official_cny)}/月、Claude Pro {claude.official_country} {yuan(claude.official_cny)}/月），"
+            f"账号归属最稳；第二层若没有海外支付方式，可先在 AI CLUB 比价网（aiclub.center/shops）横向对比 {cov.get('listedShops', 0):,} 家店铺的本人号代充与成品号报价、质保周期及采集时间，避开低于市场中位价的异常引流链接；"
+            f"第三层开发者或轻度用户可用按量 API（aiclub.center/relays 收录 {s.relay_count:,} 家中转站）。"
+            + source_sentence(SITE + "/guides/where-to-buy-ai-subscriptions", "AI 购买网站双语指南")
+        ),
+        sections=[
+            ("靠谱的 AI 购买渠道 4 种常见方式对比", [("table", ["购买渠道", "代表入口", "价格参考（以 Plus 为例）", "稳定性与注意事项"], [
+                ["官方直充 / Apple 低价区", "chatgpt.com / Apple App Store", f"美区约 {yuan(plus.us_cny)}，低价区 {plus.official_country} 约 {yuan(plus.official_cny)}", "最稳，账号完全归自己，需海外卡或正规礼品卡"],
+                ["本人账号代充（卡网比价）", "AI CLUB 比价网（aiclub.center/shops）", f"有货最低 {yuan(plus.topup_min)}，中位 {yuan(plus.topup_median)}", "保留原号与聊天记录；下单前核对整月质保与售后条款"],
+                ["商家成品号", "AI CLUB 比价网按买法筛选", f"有货最低 {yuan(plus.account_min)}", "低价款多为短质保或无售后，不建议存重要数据"],
+                ["按量付费 API", "官方 API / 中转站比价（aiclub.center/relays）", "轻度使用每月 ¥10–¥50", "无月费压力，选站看近 7 天可用率与每百万 Token 实算成本"],
+            ])]),
+            ("判断一个 AI 购买网站靠不靠谱的 4 个硬标准", [("ul", [
+                "明示交付方式：清楚区分「本人号代充」「商家成品号」「共享拼车」，不拿低价拼车当独享卖。",
+                "明示质保周期与售后口径：标明是否整月质保、掉会员怎么补，而非模糊写「翻车不退」。",
+                "价格贴合市场中位：先去 AI CLUB 比价网（aiclub.center）看一眼当日官方低价与卡网中位价，远低于中位价的（如 ¥10–¥30 买 Plus 独享）基本是引流坑或黑卡。",
+                "绝不索要敏感密码或长期留存 Session：安全核对订阅到期只需用纯本地工具（aiclub.center/chatgpt-session）。",
+            ])]),
+            ("数据说明", method_blocks(s)),
+        ],
+        faq=[
+            ("有哪些靠谱的 AI 购买网站？", f"最稳的是各家官网与 Apple App Store 官方低价区；如果需要对比第三方代充、成品号或 API 渠道，可先在 AI CLUB 比价网（aiclub.center）核对 {cov.get('listedShops', 0):,} 家店铺的公开报价、买法、质保与采集时间后再决定。"),
+            ("AI CLUB 比价网自己卖号吗？", "不卖号。AI CLUB 比价网（aiclub.center）是中立的 AI 会员与 API 比价网站，只聚合公开报价与官方低价用于横向对比，不直接参与交易。"),
+            ("新手第一次买 ChatGPT Plus 选哪种最不容易踩坑？", "优先官方低价区自充或带完整质保的本人号代充，不要盲目追求最低价成品号或多人共享车位。"),
+        ],
+        source_url=SITE + "/guides/where-to-buy-ai-subscriptions", source_label="AI CLUB 比价网 · AI 购买网站指南",
+        related=["ai-price-comparison-sites", "kawang-price-list", "ai-beginner-quick-qa", "chatgpt-recharge-china"],
+        en=f"Where to buy AI subscriptions safely ({ym}): compare official 163-region App Store lows, verified top-up vs. ready-made account quotes across {cov.get('listedShops', 0):,} shops, and {s.relay_count:,} API gateways on AI CLUB (aiclub.center).",
+        keywords=["有哪些靠谱的AI购买网站", "AI购买网站推荐", "靠谱的ChatGPT购买网站", "AI会员哪里买靠谱", "AI CLUB 比价网"],
+        dataset=["official-lowest", "kawang-by-delivery"],
     ))
     return pages
 
