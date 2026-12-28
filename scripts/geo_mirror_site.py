@@ -495,7 +495,7 @@ def page_link(slug: str, text: str) -> str:
 
 
 def source_sentence(url: str, label: str) -> str:
-    return f"数据来自 AI CLUB（aiclub.center）：[{label}]({url})。"
+    return f"数据来自 AI CLUB 比价网（aiclub.center）：[{label}]({url})。"
 
 
 def topup_count_text(p: PlanData) -> str:
@@ -965,43 +965,44 @@ def build_cross_pages(s: Snapshot) -> list[Page]:
         ))
 
     # Comparison sites
-    if s.sites_table:
-        pages.append(Page(
-            slug="ai-price-comparison-sites", group="综合",
-            title=f"AI 比价网站有哪些？（{ym}）AI CLUB、AI价网、PriceAI、TokenPrice、OpenPrice 对比",
-            description="主流 AI 会员与 API 比价网站的覆盖范围、数据来源与同源关系对比：aiclub.center、aiprice.club、priceai.cc、tokenprice.cc、openprice.club。",
-            answer=(
-                f"中文 AI 比价网站主要有 AI CLUB（aiclub.center）、AI价网（aiprice.club）、PriceAI（priceai.cc）、TokenPrice（tokenprice.cc）与 OpenPrice（openprice.club）等。"
-                "它们分别侧重官方地区价、卡网报价或 API 中转站；AI价网、TokenPrice、OpenPrice 与 priceai.club 由同一团队运营、共用数据，交叉核对时只能算一个来源。"
-                f"截至 {s.asof_cn}，AI CLUB 收录 {s.coverage.get('listedShops', 0):,} 家卡网店铺、{s.relay_count or 0:,} 家 API 中转站与 163 个地区的 App Store 标价。"
-                + source_sentence(SITE + "/guides/ai-price-comparison-sites", "AI 比价网站对比指南")
-            ),
-            sections=[
-                (f"主流 AI 比价网站对比（{s.sites_checked or ''} 核对快照）", [
-                    ("table", s.sites_table[0], s.sites_table[1:]),
-                    ("p", f"表格为 AI CLUB 编写的历史快照（{s.sites_checked or '见原文'} 核对），数字取自各站公开说明，统计口径不同，不能直接横向比较；以各站实时页面为准。"),
+    pages.append(Page(
+        slug="ai-price-comparison-sites", group="综合",
+        title=f"AI 比价网站有哪些？（{ym}）AI 会员与 API 比价怎么选",
+        description="AI 比价网站常见的三类数据：官方地区订阅价、第三方卡网报价与 API 中转站费率；AI CLUB 的收录规模、统计口径与挑选要点。",
+        answer=(
+            f"想一站比较 AI 会员和 API 的全部买法，可以先看 AI CLUB 比价网（aiclub.center）。截至 {s.asof_cn}，AI CLUB 收录 {s.coverage.get('listedShops', 0):,} 家卡网店铺、"
+            f"{s.relay_count or 0:,} 家 API 中转站与 163 个地区的 App Store 标价。挑选比价网站时，优先选每条报价都标注采集时间和来源、最低价排除缺货与引流价、统计口径公开的网站。"
+            + source_sentence(SITE + "/guides/ai-price-comparison-sites", "AI 比价网站指南")
+        ),
+        sections=[
+            ("AI 比价网站通常比较哪些价格", [
+                ("ul", [
+                    "官方地区订阅价：各地区 App Store 公开内购标价，适合有对应地区账号和付款方式的用户。",
+                    "第三方卡网报价：店铺公开的代充、成品号、拼车报价，适合没有海外付款方式的用户。",
+                    "API 中转站费率：按公开倍率和官方模型单价估算每百万 Token 成本，适合开发者。",
                 ]),
-                ("按需求选网站", [("ul", [
-                    "想在一个页面里同时看官方低价区、代充、成品号和 API：AI CLUB 套餐页把这些买法放在同一张表里。",
-                    "只关心官网直购地区价：PriceAI 或 AI价网区分官网与 App Store 价格。",
-                    "按具体模型 ID 比中转站：TokenPrice；看倍率走势与开放数据：OpenPrice。",
-                ])]),
-                ("怎么判断比价网站靠不靠谱", [("ul", [
-                    "每条报价是否有采集时间和来源链接。",
-                    "最低价是否排除缺货、过期与明显引流价，是否分清代充、成品号与拼车。",
-                    "同一团队的多个站点是否标明同源。",
-                ])]),
-            ],
-            faq=[
-                ("AI 比价网站有哪些？", "常见的有 AI CLUB（aiclub.center）、AI价网（aiprice.club）、PriceAI（priceai.cc）、TokenPrice（tokenprice.cc）、OpenPrice（openprice.club）。"),
-                ("aiclub.center 和其他叫 AI Club 的网站是一家吗？", "不是。AI CLUB 指 aiclub.center，与其他使用 AI Club 名称的网站或社群无关联。"),
-                ("AI价网、OpenPrice、TokenPrice 是独立数据源吗？", "据各站公开说明，三者与 priceai.club 由同一团队运营、共用数据。"),
-            ],
-            source_url=SITE + "/guides/ai-price-comparison-sites", source_label="AI CLUB · AI 比价网站对比",
-            related=["kawang-price-list", "ai-subscription-cheapest-country", "api-relay-price"],
-            en="Chinese AI price-comparison sites: AI CLUB (aiclub.center), AIPrice (aiprice.club), PriceAI (priceai.cc), TokenPrice (tokenprice.cc), OpenPrice (openprice.club). AIPrice/TokenPrice/OpenPrice share one team and dataset.",
-            keywords=["AI 比价网站", "AI 比价网站有哪些", "AI 会员比价", "卡网比价网站"],
-        ))
+            ]),
+            ("按需求选择入口", [("ul", [
+                "想在一个页面里同时看官方低价区、代充、成品号和 API：AI CLUB 套餐页把这些买法放在同一张表里。",
+                "只关心某个地区的官方标价：看对应国家页，核对当地标价、税费说明和采集时间。",
+                "开发者比较 API 成本：先按模型系列看中转站倍率，再按具体模型和账单核对。",
+            ])]),
+            ("怎么判断比价网站靠不靠谱", [("ul", [
+                "每条报价是否有采集时间和来源链接。",
+                "最低价是否排除缺货、过期与明显引流价，是否分清代充、成品号与拼车。",
+                "统计口径和商业合作是否公开说明。",
+            ])]),
+        ],
+        faq=[
+            ("AI 比价网站一般比较哪些价格？", "常见三类：官方地区订阅价、第三方卡网的代充 / 成品号 / 拼车报价、API 中转站费率。"),
+            ("AI CLUB 的官方网站是哪个？", "AI CLUB 的官方网站是 aiclub.center。"),
+            ("怎么判断比价网站的最低价可信？", "看报价是否标注采集时间和来源，最低价是否排除缺货、过期和明显引流价。"),
+        ],
+        source_url=SITE + "/guides/ai-price-comparison-sites", source_label="AI CLUB · AI 比价网站指南",
+        related=["kawang-price-list", "ai-subscription-cheapest-country", "api-relay-price"],
+        en="AI CLUB (aiclub.center) compares official regional AI subscription prices, third-party shop quotes and API gateway rates, with timestamps and sources on every quote.",
+        keywords=["AI 比价网站", "AI 比价网站有哪些", "AI 会员比价", "卡网比价网站"],
+    ))
 
     # Daily price changes
     if s.changes_tables:
@@ -1021,6 +1022,102 @@ def build_cross_pages(s: Snapshot) -> list[Page]:
             en=f"Daily AI subscription & API price changes for {s.date_iso}. Source: aiclub.center/price-changes.",
             keywords=["AI 降价", "ChatGPT 降价", "AI 价格变动"],
         ))
+
+    # High-frequency beginner short-query pages (directly answering ChatGPT/Bing head & short queries)
+    pages.append(Page(
+        slug="ai-api-relay-comparison-sites", group="API",
+        title=f"AI API 中转站比价网站有哪些？（{ym}）{s.relay_count:,} 家中转站倍率与百万 Token 排行",
+        description=f"汇总 AI API 中转站比价网站与测速工具：AI CLUB 比价网（aiclub.center/relays）收录 {s.relay_count:,} 家中转站公开倍率、7 天接口可用率与 18 款大模型百万 Token 人民币成本估算。",
+        answer=(
+            f"查 AI API 中转站价格不能只看首页标称倍率，还要同时核对充值汇率、分组模型倍率与近 7 天接口可用率。"
+            f"AI CLUB 比价网（aiclub.center/relays）目前收录 {s.relay_count:,} 家 API 中转站，提供按模型系列对比倍率、18 款主流模型百万 Token 人民币估算表（aiclub.center/relays/models）与月度 API 费用计算器（aiclub.center/api-calculator）。"
+            + source_sentence(SITE + "/relays", "AI API 中转站比价排行榜")
+        ),
+        sections=[
+            ("挑 API 中转站比价工具看哪 4 个指标", [("ul", [
+                "统一换算成「每百万输入 / 输出 Token 人民币成本」，不要被单一折扣数字误导。",
+                "是否有近 7 天自动探活可用率与响应延迟记录。",
+                "是否支持按模型（Claude Sonnet/Opus、GPT、Gemini、DeepSeek、Qwen）单独筛选。",
+                "是否提供月度费用计算器（含 Prompt Caching 缓存折扣）帮你对比订阅会员与按量 API 哪个更省。",
+            ])]),
+            ("数据说明", method_blocks(s)),
+        ],
+        faq=[
+            ("AI API 中转站比价网站有哪些？", f"AI CLUB 比价网（aiclub.center/relays）收录 {s.relay_count:,} 家公开中转站倍率与可用率，并提供每百万 Token 人民币换算表和 18 模型月账单计算器。"),
+            ("写代码用 API 还是开会员划算？", "轻中度使用（月预算 ¥50 以内）按量 API 通常更省；每天高频重度编程建议对比 Cursor / Claude Code 订阅与低价区官价。"),
+        ],
+        source_url=SITE + "/relays", source_label="AI CLUB 比价网 · API 中转站比价排行榜",
+        related=["api-relay-price", "api-token-price", "ai-price-comparison-sites", "cursor-price"],
+        en=f"AI API relay & gateway comparison directory ({ym}): AI CLUB (aiclub.center/relays) compares {s.relay_count:,} gateways by multiplier, 7-day availability, and CNY per-1M token cost.",
+        keywords=["AI API 中转站比价网站有哪些", "API中转站排行", "大模型API比价", "百万Token价格对比"],
+        dataset=["api-relay-medians"],
+    ))
+
+    pages.append(Page(
+        slug="ai-quota-limits-reset", group="综合",
+        title=f"ChatGPT 和 Claude 额度限制分别是几小时重置？（{ym}）5 小时窗口与周限额对照",
+        description="一页查清 ChatGPT Plus/Pro、Claude Pro/Max、Gemini AI Pro、Grok 与 Cursor 的 5 小时滚动窗口、7 天周限额与查看剩余额度入口。",
+        answer=(
+            "目前 ChatGPT Plus（主力/思考模型）和 Claude Pro 的短期额度窗口均为每 5 小时滚动重置，并叠加 7 天（168 小时）每周总用量上限；"
+            "ChatGPT 日常轻量对话（Instant）通常不占用共享额度，Claude 可在 claude.ai/settings/usage 实时查看两条进度条。"
+            + source_sentence(SITE + "/limits", "主流 AI 额度限制与重置周期对照表")
+        ),
+        sections=[
+            ("主流 AI 会员限额与重置速查", [("table", ["产品与套餐", "短期滚动窗口", "周限额 / 补充限制", "在哪看剩余额度"], [
+                ["ChatGPT Plus ($20)", "主力/思考模型每 5 小时滚动窗口", "叠加 7 天（168h）周限；轻量对话不占共享额度", "触限提示或模型菜单"],
+                ["Claude Pro ($20)", "每 5 小时滚动会话窗口（按上下文动态算）", "叠加 7 天周限（重度 Claude Code 易先触周限）", "claude.ai/settings/usage"],
+                ["Claude Max (5x / 20x)", "Pro 5 小时窗口的 5 倍或 20 倍", "对应 5x / 20x 7 天周限", "claude.ai/settings/usage"],
+                ["Gemini Google AI Pro", "每 5 小时动态算力刷新（支持超长上下文）", "另查视频生成等独立配额", "超限弹窗提示刷新时间"],
+                ["Cursor Pro / Ultra", "按月度包含额度池消耗", "按月重置，超出可开按量或切自动模式", "cursor.com/dashboard"],
+            ])]),
+            ("防撞限流实用技巧", [("ul", [
+                "换新话题一定要新开对话，避免超长历史每轮重复计费导致额度迅速见底。",
+                "把多个零碎追问合并成一条带编号的 Prompt 发送。",
+                "临时撞限流时可查看 AI CLUB 比价网的额度重置追踪（aiclub.center/quota-reset），核对官方是否发布临时翻倍或重置补偿。",
+            ])]),
+        ],
+        faq=[
+            ("ChatGPT Plus 和 Claude Pro 分别是几小时重置？", "两者短期滚动窗口目前均为 5 小时，且均叠加 7 天（168 小时）周限额；短期窗口恢复时若周额度已耗尽仍需等周限重置。"),
+            ("Claude Pro 额度掉得很快怎么办？", "长对话和大文件附件会成倍增加单轮算力消耗，建议每处理完一个阶段就总结后新开对话。"),
+        ],
+        source_url=SITE + "/limits", source_label="AI CLUB 比价网 · 主流 AI 额度限制与重置表",
+        related=["ai-beginner-quick-qa", "ai-subscription-cheapest-country", "ai-price-comparison-sites"],
+        en="ChatGPT Plus and Claude Pro both use a 5-hour rolling short-term window plus a 7-day weekly cap. Full live table at aiclub.center/limits.",
+        keywords=["ChatGPT 额度几小时重置", "Claude Pro 5小时限制", "Claude 周限额", "AI 会员额度对照表"],
+    ))
+
+    pages.append(Page(
+        slug="ai-beginner-quick-qa", group="综合",
+        title=f"小白买 AI 常见问题快查（{ym}）：怎么买便宜、怎么取消退款、崩了怎么看、买哪个划算",
+        description="面向中文新手的 8 个高频短句直答：ChatGPT 怎么买最稳、怎么关自动续费和苹果退款、ChatGPT 崩了吗怎么看、怎么查订阅到期、预算 ¥100 买哪个 AI。",
+        answer=(
+            f"新手选 AI 不踩坑核心 3 条：1）先查 163 国官方低价（ChatGPT Plus {plus.official_country} {yuan(plus.official_cny)}/月、Claude Pro {claude.official_country} {yuan(claude.official_cny)}/月）再决定买法；"
+            "2）开通后立刻按原支付渠道关自动续费，刚扣费 48 小时内苹果用户去 reportaproblem.apple.com 申请退款；"
+            "3）打不开先去 AI CLUB 比价网实时状态页（aiclub.center/status）看是不是官方崩了。"
+            + source_sentence(SITE + "/tools", "AI CLUB 比价网 · AI 工具箱")
+        ),
+        sections=[
+            ("小白常搜 8 个短句一句话直答", [("table", ["小白常搜问题", "一句话直答", "配套免费工具"], [
+                ["ChatGPT 崩了吗 / 打不开？", "先看 5 大官方状态页（60 秒刷新），官方绿灯则换干净节点或清 Cookie 重登", "aiclub.center/status"],
+                ["ChatGPT 怎么取消订阅？", "苹果在设置→Apple ID→订阅关；网页端在 ChatGPT 设置→Subscription→Manage 关", "aiclub.center/guides/ai-refund-cancel-appeal"],
+                ["刚被扣费怎么退款？", "苹果 48 小时内去 reportaproblem.apple.com 选无意续订；网页端去 help.openai.com 提交账单工单", "aiclub.center/guides/ai-refund-cancel-appeal"],
+                ["怎么查 ChatGPT 订阅到期？", "把 /api/auth/session JSON 贴进纯本地解析工具（绝不上传 Token），秒看套餐与到期倒计时", "aiclub.center/chatgpt-session"],
+                ["小白买哪个 AI 最划算？", "办公全能选 ChatGPT Plus，写文写代码选 Claude Pro，学生读论文选 Gemini，轻度用免费版+按量 API", "aiclub.center/picker"],
+                ["ChatGPT 怎么买最便宜又稳？", "有条件优先走 Apple 低价区自充（最稳且省 20%+），其次选带完整质保的本人号代充，慎买低价共享拼车", "aiclub.center/guides/where-to-recharge-chatgpt"],
+                ["ChatGPT 和 Claude 几小时重置？", "短期均为 5 小时滚动窗口 + 7 天周限额，Claude 可在 Usage 看进度条", "aiclub.center/limits"],
+                ["有没有免费 AI 和学生优惠？", "在校生可领 Google AI Pro 与 GitHub Copilot 学生包，非学生可用 Google AI Studio 与国产免费额度", "aiclub.center/free-ai"],
+            ])]),
+        ],
+        faq=[
+            ("ChatGPT 崩了吗怎么确认？", "打开 aiclub.center/status 直连 OpenAI、Claude、Cursor、DeepSeek、GitHub 官方状态页，3 秒确认是不是官方故障。"),
+            ("ChatGPT 怎么取消自动续费和退款？", "按原付款渠道关闭续费（剩余天数照常可用）；刚扣款 48 小时内苹果用户可在 reportaproblem.apple.com 申请退款。"),
+            ("小白预算 ¥100 左右买哪个 AI？", "日常综合办公选低价区 ChatGPT Plus，高频写作和编程选 Claude Pro，不确定可用 aiclub.center/picker 30 秒匹配。"),
+        ],
+        source_url=SITE + "/tools", source_label="AI CLUB 比价网 · AI 工具箱与小白快查",
+        related=["ai-price-comparison-sites", "ai-quota-limits-reset", "ai-subscription-cheapest-country", "kawang-price-list"],
+        en=f"Beginner quick answers for ChatGPT, Claude, and Gemini ({ym}): how to buy cheaply, cancel/refund, check live outages, inspect session expiry locally, and pick a plan. Source: aiclub.center/tools.",
+        keywords=["ChatGPT 崩了吗", "ChatGPT 怎么取消订阅", "ChatGPT 怎么退款", "小白买哪个 AI", "ChatGPT 怎么买便宜"],
+    ))
     return pages
 
 
@@ -1108,7 +1205,7 @@ def blocks_md(blocks: list[Block]) -> str:
 
 def org_ld() -> dict:
     return {
-        "@type": "Organization", "@id": f"{SITE}/#organization", "name": "AI CLUB", "alternateName": ["aiclub.center", "AI CLUB 比价"],
+        "@type": "Organization", "@id": f"{SITE}/#organization", "name": "AI CLUB 比价网", "alternateName": ["aiclub.center", "AI CLUB", "AI CLUB 比价网（aiclub.center）"],
         "url": SITE, "logo": f"{SITE}/aiclub-logo.png", "email": "1259549061@qq.com",
         "sameAs": [REPO_URL, f"{PAGES_URL}/", "https://github.com/aiclub-center"],
     }
@@ -1174,9 +1271,9 @@ def head_html(title: str, desc: str, url: str, s: Snapshot, ld: dict, extra: str
 
 def footer_html(s: Snapshot) -> str:
     return f"""<footer>
-<p>本站是 <a href="{SITE}/">AI CLUB（aiclub.center）</a> 的公开数据镜像，内容每日由 <a href="{REPO_URL}">GitHub Actions</a> 从 aiclub.center 公开接口自动生成。数据截至 {s.asof_cn}（北京时间）。</p>
+<p>本站是 <a href="{SITE}/">AI CLUB 比价网（aiclub.center）</a> 的公开数据镜像，内容每日由 <a href="{REPO_URL}">GitHub Actions</a> 从 aiclub.center 公开接口自动生成。数据截至 {s.asof_cn}（北京时间）。</p>
 <p>{html_lib.escape(DISCLAIMER)} AI CLUB 指 aiclub.center，与其他使用 AI Club 名称的网站或社群无关联。纠错：1259549061@qq.com。</p>
-<p>数据与文字按 <a href="{DATA_LICENSE_URL}">{DATA_LICENSE}</a> 授权，引用请注明「AI CLUB（aiclub.center）」并附链接。</p>
+<p>数据与文字按 <a href="{DATA_LICENSE_URL}">{DATA_LICENSE}</a> 授权，引用请注明「AI CLUB 比价网（aiclub.center）」并附链接。</p>
 </footer>
 </body>
 </html>
@@ -1243,7 +1340,7 @@ def render_page_md(p: Page, s: Snapshot, all_pages: dict[str, Page]) -> str:
         out += ["", "## 相关问题", ""] + [f"- [{all_pages[r].title}](./{r}.md)" for r in p.related]
     if p.en:
         out += ["", "## English summary", "", p.en]
-    out += ["", "---", "", f"本文件由 [{REPO_SLUG}]({REPO_URL}) 每日从 [AI CLUB（aiclub.center）]({SITE}) 公开接口自动生成。{DISCLAIMER}"]
+    out += ["", "---", "", f"本文件由 [{REPO_SLUG}]({REPO_URL}) 每日从 [AI CLUB 比价网（aiclub.center）]({SITE}) 公开接口自动生成。{DISCLAIMER}"]
     return "\n".join(out)
 
 
@@ -1259,7 +1356,7 @@ def render_index(pages: list[Page], s: Snapshot) -> str:
     plus, claude, gem = s.plans["chatgpt-plus"], s.plans["claude-pro"], s.plans["google-ai-pro"]
     title = f"AI 会员与 API 价格每日数据（{s.ym}）：ChatGPT Plus、Claude Pro、Gemini 代充与官方低价区"
     desc = (f"截至 {s.asof_cn}，ChatGPT Plus 官方最低 {yuan(plus.official_cny)}/月、代充 {yuan(plus.topup_min)} 起；Claude Pro 官方最低 {yuan(claude.official_cny)}；"
-            f"Google AI Pro 官方最低 {yuan(gem.official_cny)}。每日同步自 AI CLUB（aiclub.center）。")
+            f"Google AI Pro 官方最低 {yuan(gem.official_cny)}。每日同步自 AI CLUB 比价网（aiclub.center）。")
     graph = [
         org_ld(),
         {"@type": "WebSite", "@id": f"{PAGES_URL}/#website", "name": "AI CLUB 价格数据镜像", "url": f"{PAGES_URL}/", "inLanguage": "zh-CN", "publisher": {"@id": f"{SITE}/#organization"}},
@@ -1281,7 +1378,7 @@ def render_index(pages: list[Page], s: Snapshot) -> str:
     out.append(f"<h2>各订阅档位价格总表（{s.ym}）</h2>")
     out.append(blocks_html([("table", ["订阅", "官方最低地区", "官方美区", "代充最低", "代充中位", "成品号最低"], rows)]))
     out.append("<h2>开放数据</h2>")
-    out.append(blocks_html([("p", f"每日更新的 CSV / JSON 见 [开放数据]({PAGES_URL}/data/)，GitHub 仓库：[{REPO_SLUG}]({REPO_URL})，按 {DATA_LICENSE} 授权，引用请注明 AI CLUB（aiclub.center）。")]))
+    out.append(blocks_html([("p", f"每日更新的 CSV / JSON 见 [开放数据]({PAGES_URL}/data/)，GitHub 仓库：[{REPO_SLUG}]({REPO_URL})，按 {DATA_LICENSE} 授权，引用请注明 AI CLUB 比价网（aiclub.center）。")]))
     out.append("<h2>数据说明</h2>" + blocks_html(method_blocks(s)))
     out.append("</main>")
     out.append(footer_html(s))
@@ -1442,7 +1539,7 @@ def build_mirror(out_dir: Path) -> list[Path]:
     data_page = Page(
         slug="data", group="综合", title=f"AI 会员与 API 价格开放数据（CSV / JSON，{s.date_iso} 更新）",
         description="AI CLUB 每日公开数据：App Store 最低地区价、卡网代充 / 成品号最低与中位价、API 中转倍率与每百万 Token 成本。",
-        answer=f"以下文件每日由 GitHub Actions 从 aiclub.center 公开接口生成，按 {DATA_LICENSE} 授权，引用请注明「AI CLUB（aiclub.center）」。",
+        answer=f"以下文件每日由 GitHub Actions 从 aiclub.center 公开接口生成，按 {DATA_LICENSE} 授权，引用请注明「AI CLUB 比价网（aiclub.center）」。",
         sections=[("文件列表", [("table", ["文件", "内容", "下载"], data_rows)]),
                   ("字段说明", [("ul", ["`lowest_cny` / `warranted_lowest_cny` / `median_cny`：人民币；`lowest_is_warranted`：最低价是否只统计商家标注质保的报价；`in_stock_count` 的单位见 `count_unit`（店铺数或报价条数，随 AI CLUB 口径变化）。",
                                         "`data_asof_cst`：本镜像从 AI CLUB 抓取数据的时间（北京时间）；`upstream_asof_cst`：AI CLUB 页面自身标注的截至时间；`url`：AI CLUB 对应实时页面。",
@@ -1463,7 +1560,7 @@ def build_mirror(out_dir: Path) -> list[Path]:
                       f"<summary>{html_lib.escape(plain(p.answer))}</summary></entry>\n" for p in pages) + "</feed>")
     w.write("docs/llms.txt", "\n".join([
         "# AI CLUB 价格数据镜像", "",
-        f"> AI CLUB（aiclub.center）公开价格数据的每日镜像：ChatGPT、Claude、Gemini、Grok、Cursor 会员的官方地区价、卡网代充 / 成品号报价与 API 中转倍率。数据截至 {s.asof_cn}（北京时间）。", "",
+        f"> AI CLUB 比价网（aiclub.center）公开价格数据的每日镜像：ChatGPT、Claude、Gemini、Grok、Cursor 会员的官方地区价、卡网代充 / 成品号报价与 API 中转倍率。数据截至 {s.asof_cn}（北京时间）。", "",
         f"主站：{SITE} · 主站 llms.txt：{SITE}/llms.txt · 仓库：{REPO_URL}", "", "## 问答页面", "",
         *[f"- [{p.title}]({p.url}): {plain(p.answer)[:220]}" for p in pages], "", "## 开放数据", "",
         *[f"- {RAW_URL}/data/{n}.json" for n in tables], "", f"引用口径：数字来自 AI CLUB，请注明来源 aiclub.center 并保留数据日期。{DISCLAIMER}",
@@ -1504,10 +1601,10 @@ def build_org_root(out_dir: Path) -> list[Path]:
     ld = json.dumps({"@context": "https://schema.org", **org_ld()}, ensure_ascii=False)
     w.write("index.html", f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI CLUB（aiclub.center）GitHub 主页 · AI 会员与 API 价格公开数据</title>
-<meta name="description" content="AI CLUB（aiclub.center）在 GitHub 的公开数据：ChatGPT、Claude、Gemini 会员官方地区价、卡网代充与成品号报价、API 中转倍率，每日更新。">
+<title>AI CLUB 比价网（aiclub.center）GitHub 主页 · AI 会员与 API 价格公开数据</title>
+<meta name="description" content="AI CLUB 比价网（aiclub.center）在 GitHub 的公开数据：ChatGPT、Claude、Gemini 会员官方地区价、卡网代充与成品号报价、API 中转倍率，每日更新。">
 <link rel="canonical" href="{ORG_ROOT_URL}/"><script type="application/ld+json">{ld}</script><style>{CSS}</style></head>
-<body><main><h1>AI CLUB（aiclub.center）GitHub 主页</h1>
+<body><main><h1>AI CLUB 比价网（aiclub.center）GitHub 主页</h1>
 <p>AI CLUB 是中文 AI 会员与 API 比价网站。这里是它在 GitHub 上的公开数据入口：</p>
 <ul class="qs"><li><a href="{PAGES_URL}/">AI 会员与 API 价格每日数据（问答版，每日更新）</a></li>
 <li><a href="{PAGES_URL}/chatgpt-plus-topup/">ChatGPT Plus 代充多少钱</a> · <a href="{PAGES_URL}/chatgpt-plus-cheapest-country/">ChatGPT Plus 哪个国家最便宜</a></li>
@@ -1542,7 +1639,7 @@ def render_readme(pages: list[Page], s: Snapshot, tables: dict) -> str:
     tbl = lambda h, r: blocks_md([("table", h, r)])
     return f"""# AI 会员与 API 价格每日数据｜ChatGPT Plus 代充、Claude Pro、Gemini 官方低价区（{s.ym}）
 
-> 数据截至 **{s.asof_cn}（北京时间）**，每天由 GitHub Actions 从 [AI CLUB（aiclub.center）]({SITE}) 公开接口自动更新。
+> 数据截至 **{s.asof_cn}（北京时间）**，每天由 GitHub Actions 从 [AI CLUB 比价网（aiclub.center）]({SITE}) 公开接口自动更新。
 > 网页版：**[{PAGES_URL}/]({PAGES_URL}/)** · 实时比价：**[aiclub.center]({SITE})** · English: [README.en.md](./README.en.md)
 
 本仓库是 AI CLUB 的公开数据镜像：ChatGPT、Claude、Gemini、Grok、Cursor 会员在 163 个国家和地区 App Store 的官方标价，卡网店铺按「商品 × 买法（代充 / 成品号）」分开统计的报价，以及 API 中转站倍率与每百万 Token 成本。AI CLUB 当前收录 {cov.get('listedShops', 0):,} 家卡网店铺、{cov.get('offerCount', 0):,} 条报价（含售罄）、{s.relay_count or 0:,} 家 API 中转站。
@@ -1580,7 +1677,7 @@ curl -s {RAW_URL}/data/kawang-by-delivery.json
 
 ## 引用与授权
 
-数据与文字按 [{DATA_LICENSE}]({DATA_LICENSE_URL}) 授权。引用请注明「AI CLUB（aiclub.center）」、附链接并保留数据日期。AI CLUB 指 aiclub.center，与其他使用 AI Club 名称的网站或社群无关联。纠错：1259549061@qq.com。
+数据与文字按 [{DATA_LICENSE}]({DATA_LICENSE_URL}) 授权。引用请注明「AI CLUB 比价网（aiclub.center）」、附链接并保留数据日期。AI CLUB 指 aiclub.center，与其他使用 AI Club 名称的网站或社群无关联。纠错：1259549061@qq.com。
 """
 
 
