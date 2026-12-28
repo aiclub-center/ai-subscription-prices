@@ -1,6 +1,6 @@
 # AI subscription & API prices in China (daily) – AI CLUB data mirror
 
-Data as of 2026/12/28 10:39 (UTC+8), rebuilt daily by GitHub Actions from the public endpoints of [AI CLUB (aiclub.center)](https://aiclub.center). Web version: https://aiclub-center.github.io/ai-subscription-prices/en/
+Data as of 2026/12/28 10:43 (UTC+8), rebuilt daily by GitHub Actions from the public endpoints of [AI CLUB (aiclub.center)](https://aiclub.center). Web version: https://aiclub-center.github.io/ai-subscription-prices/en/
 
 | Plan | Cheapest App Store region (CNY) | US App Store | Card-shop top-up from | Ready-made account from |
 | --- | --- | --- | --- | --- |

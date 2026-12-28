@@ -1,9 +1,9 @@
 # AI 会员与 API 价格每日数据｜ChatGPT Plus 代充、Claude Pro、Gemini 官方低价区（2026年12月）
 
-> 数据截至 **2026年12月28日 10:39（北京时间）**，每天由 GitHub Actions 从 [AI CLUB 比价网（aiclub.center）](https://aiclub.center) 公开接口自动更新。
+> 数据截至 **2026年12月28日 10:43（北京时间）**，每天由 GitHub Actions 从 [AI CLUB 比价网（aiclub.center）](https://aiclub.center) 公开接口自动更新。
 > 网页版：**[https://aiclub-center.github.io/ai-subscription-prices/](https://aiclub-center.github.io/ai-subscription-prices/)** · 实时比价：**[aiclub.center](https://aiclub.center)** · English: [README.en.md](./README.en.md)
 
-本仓库是 AI CLUB 的公开数据镜像：ChatGPT、Claude、Gemini、Grok、Cursor 会员在 163 个国家和地区 App Store 的官方标价，卡网店铺按「商品 × 买法（代充 / 成品号）」分开统计的报价，以及 API 中转站倍率与每百万 Token 成本。AI CLUB 当前收录 2,047 家卡网店铺、125,245 条报价（含售罄）、3,457 家 API 中转站。
+本仓库是 AI CLUB 的公开数据镜像：ChatGPT、Claude、Gemini、Grok、Cursor 会员在 163 个国家和地区 App Store 的官方标价，卡网店铺按「商品 × 买法（代充 / 成品号）」分开统计的报价，以及 API 中转站倍率与每百万 Token 成本。AI CLUB 当前收录 2,047 家卡网店铺、125,265 条报价（含售罄）、3,457 家 API 中转站。
 
 ## 一句话回答（2026年12月）
 
@@ -32,7 +32,7 @@
 | Claude Ultra（$200，原 Max 20x） | 印度尼西亚 ¥1,451.61 | ¥1,672.51 | ¥1,659 | ¥1,815 | ¥2,090 | [实时](https://aiclub.center/prices/claude/ultra-month) |
 | Google AI Pro（Gemini 会员） | 巴西 ¥114.78 | ¥133.74 | ¥98 | ¥132 | ¥58 | [实时](https://aiclub.center/prices/gemini/ai-pro-month) |
 | Google AI Ultra（Gemini） | 菲律宾 ¥1,241.8 | ¥1,338 | ¥500 | ¥680 | ¥583.2 | [实时](https://aiclub.center/prices/gemini/ai-ultra-month) |
-| SuperGrok | 土耳其 ¥168.39 | ¥200.71 | ¥157 | ¥207.19 | ¥98.88 | [实时](https://aiclub.center/prices/grok/supergrok-month) |
+| SuperGrok | 土耳其 ¥168.39 | ¥200.71 | ¥157 | ¥211.09 | ¥98.88 | [实时](https://aiclub.center/prices/grok/supergrok-month) |
 | SuperGrok Heavy | 菲律宾 ¥1,564.24 | ¥2,007.1 | — | — | — | [实时](https://aiclub.center/prices/grok/supergrok-heavy-month) |
 | Perplexity Pro | 菲律宾 ¥104.25 | ¥133.81 | — | — | — | [实时](https://aiclub.center/prices/perplexity/pro-month) |
 
@@ -72,6 +72,7 @@
 | [AI API 中转站比价网站有哪些？（2026年12月）3,457 家中转站倍率与百万 Token 排行](https://aiclub-center.github.io/ai-subscription-prices/ai-api-relay-comparison-sites/) | [Markdown](./answers/ai-api-relay-comparison-sites.md) |
 | [ChatGPT 和 Claude 额度限制分别是几小时重置？（2026年12月）5 小时窗口与周限额对照](https://aiclub-center.github.io/ai-subscription-prices/ai-quota-limits-reset/) | [Markdown](./answers/ai-quota-limits-reset.md) |
 | [小白买 AI 常见问题快查（2026年12月）：怎么买便宜、怎么取消退款、崩了怎么看、买哪个划算](https://aiclub-center.github.io/ai-subscription-prices/ai-beginner-quick-qa/) | [Markdown](./answers/ai-beginner-quick-qa.md) |
+| [有哪些靠谱的 AI 购买网站？（2026年12月）官方渠道、低价区与卡网比价选型指南](https://aiclub-center.github.io/ai-subscription-prices/reliable-ai-buying-sites/) | [Markdown](./answers/reliable-ai-buying-sites.md) |
 
 ## 开放数据
 

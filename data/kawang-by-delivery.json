@@ -4,8 +4,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hans",
   "description": "各 AI 会员商品按买法（代充 / 成品号）分开统计的卡网有货最低价、中位价与有货报价数。",
-  "updated_at": "2026-12-28T10:39:31+08:00",
-  "data_asof_cst": "2026/12/28 10:39",
+  "updated_at": "2026-12-28T10:43:50+08:00",
+  "data_asof_cst": "2026/12/28 10:43",
   "count": 22,
   "fields": [
     "date",
@@ -31,7 +31,7 @@
       "median_cny": 125.54,
       "in_stock_count": 95,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/chatgpt-plus/topup"
     },
     {
@@ -44,7 +44,7 @@
       "median_cny": 80.0,
       "in_stock_count": 75,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/chatgpt-plus/account"
     },
     {
@@ -57,7 +57,7 @@
       "median_cny": 37.25,
       "in_stock_count": 32,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/chatgpt-go/topup"
     },
     {
@@ -70,7 +70,7 @@
       "median_cny": 660.0,
       "in_stock_count": 49,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/chatgpt-pro-100/topup"
     },
     {
@@ -83,7 +83,7 @@
       "median_cny": 690.0,
       "in_stock_count": 7,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/chatgpt-pro-100/account"
     },
     {
@@ -96,7 +96,7 @@
       "median_cny": 1092.42,
       "in_stock_count": 48,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/chatgpt-pro-200/topup"
     },
     {
@@ -109,7 +109,7 @@
       "median_cny": 1196.0,
       "in_stock_count": 5,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/chatgpt-pro-200/account"
     },
     {
@@ -122,7 +122,7 @@
       "median_cny": 3300.0,
       "in_stock_count": 33,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/chatgpt-pro-500/topup"
     },
     {
@@ -135,7 +135,7 @@
       "median_cny": 1430.0,
       "in_stock_count": 3,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/chatgpt-pro-500/account"
     },
     {
@@ -148,7 +148,7 @@
       "median_cny": 171.4,
       "in_stock_count": 34,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/claude-pro/topup"
     },
     {
@@ -161,7 +161,7 @@
       "median_cny": 267.0,
       "in_stock_count": 25,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/claude-pro/account"
     },
     {
@@ -174,7 +174,7 @@
       "median_cny": 941.5,
       "in_stock_count": 22,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/claude-max-5x/topup"
     },
     {
@@ -187,7 +187,7 @@
       "median_cny": 2213.5,
       "in_stock_count": 11,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/claude-max-5x/account"
     },
     {
@@ -200,7 +200,7 @@
       "median_cny": 1815.0,
       "in_stock_count": 13,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/claude-max-20x/topup"
     },
     {
@@ -213,7 +213,7 @@
       "median_cny": 2091.0,
       "in_stock_count": 3,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/claude-max-20x/account"
     },
     {
@@ -224,9 +224,9 @@
       "lowest_is_warranted": false,
       "warranted_lowest_cny": null,
       "median_cny": 132.0,
-      "in_stock_count": 68,
+      "in_stock_count": 73,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/google-ai-pro/topup"
     },
     {
@@ -237,9 +237,9 @@
       "lowest_is_warranted": null,
       "warranted_lowest_cny": null,
       "median_cny": 112.7,
-      "in_stock_count": 79,
+      "in_stock_count": 80,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/google-ai-pro/account"
     },
     {
@@ -250,9 +250,9 @@
       "lowest_is_warranted": false,
       "warranted_lowest_cny": 600.0,
       "median_cny": 680.0,
-      "in_stock_count": 101,
+      "in_stock_count": 105,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/google-ai-ultra/topup"
     },
     {
@@ -262,10 +262,10 @@
       "lowest_cny": 583.2,
       "lowest_is_warranted": null,
       "warranted_lowest_cny": null,
-      "median_cny": 1280.0,
-      "in_stock_count": 37,
+      "median_cny": 1143.25,
+      "in_stock_count": 38,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/google-ai-ultra/account"
     },
     {
@@ -275,10 +275,10 @@
       "lowest_cny": 157.0,
       "lowest_is_warranted": false,
       "warranted_lowest_cny": 215.0,
-      "median_cny": 207.19,
-      "in_stock_count": 21,
+      "median_cny": 211.09,
+      "in_stock_count": 22,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/grok-super/topup"
     },
     {
@@ -288,10 +288,10 @@
       "lowest_cny": 98.88,
       "lowest_is_warranted": null,
       "warranted_lowest_cny": null,
-      "median_cny": 111.24,
-      "in_stock_count": 16,
+      "median_cny": 108.77,
+      "in_stock_count": 17,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/grok-super/account"
     },
     {
@@ -301,10 +301,10 @@
       "lowest_cny": 879.0,
       "lowest_is_warranted": false,
       "warranted_lowest_cny": 879.0,
-      "median_cny": 1205.42,
-      "in_stock_count": 33,
+      "median_cny": 1201.61,
+      "in_stock_count": 34,
       "count_unit": "家店铺有货",
-      "data_asof_cst": "2026/12/28 10:39",
+      "data_asof_cst": "2026/12/28 10:43",
       "url": "https://aiclub.center/shops/cursor"
     }
   ]
