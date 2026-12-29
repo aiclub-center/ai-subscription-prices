@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatGPT Session & JWT Offline Local Parser — AI CLUB (aiclub.center)</title>
+<style>
+  body{font-family:system-ui,-apple-system,sans-serif;max-width:820px;margin:28px auto;padding:0 16px;color:#0f172a;background:#f8fafc;line-height:1.6}
+  .card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px;margin-bottom:16px}
+  textarea{width:100%;min-height:130px;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-family:ui-monospace,monospace;font-size:13px;box-sizing:border-box}
+  button{background:#0f766e;color:#fff;border:0;border-radius:8px;padding:8px 16px;font-weight:600;cursor:pointer;margin-right:8px}
+  button.sec{background:#e2e8f0;color:#0f172a}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  td,th{text-align:left;padding:7px 8px;border-bottom:1px solid #f1f5f9}
+  code{background:#f1f5f9;padding:2px 5px;border-radius:4px}
+  .note{font-size:13px;color:#475569}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>ChatGPT Session &amp; JWT 本地离线解析器（零网络请求）</h1>
+  <p class="note">本单文件 HTML 工具开源自 <a href="https://aiclub.center/chatgpt-session">AI CLUB 比价网（aiclub.center）</a>，<strong>100% 离线运行、零外发请求</strong>（可下载后断网双击打开），离开页面自动清空内存。</p>
+  <textarea id="raw" placeholder="粘贴 chatgpt.com/api/auth/session 返回的 JSON，或直接粘贴 JWT accessToken (eyJ...)"></textarea>
+  <div style="margin-top:10px">
+    <button onclick="parseNow()">本地解析</button>
+    <button class="sec" onclick="clearAll()">立即清空</button>
+  </div>
+</div>
+<div id="out" class="card" style="display:none"></div>
+<script>
+function b64url(s){s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';return decodeURIComponent(escape(atob(s)))}
+function decodeJwt(t){if(!t||t.split('.').length<2)return null;try{return JSON.parse(b64url(t.split('.')[1]))}catch{return null}}
+function fmtTime(v){if(!v)return '—';const d=typeof v==='number'?new Date(v*1000):new Date(v);return isNaN(d)?String(v):d.toLocaleString('zh-CN')}
+function clearAll(){document.getElementById('raw').value='';document.getElementById('out').style.display='none';document.getElementById('out').innerHTML=''}
+window.addEventListener('pagehide',clearAll);
+function parseNow(){
+  const text=document.getElementById('raw').value.trim();
+  if(!text)return;
+  let obj=null,jwt=null;
+  if(text.startsWith('{')){try{obj=JSON.parse(text);if(obj.accessToken)jwt=decodeJwt(obj.accessToken)}catch{}}
+  else if(text.split('.').length>=2){jwt=decodeJwt(text)}
+  if(!obj&&!jwt){alert('未识别到有效的 Session JSON 或 JWT');return}
+  const auth=jwt&&jwt['https://api.openai.com/auth']||{};
+  const prof=jwt&&jwt['https://api.openai.com/profile']||{};
+  const rows=[
+    ['套餐类型 (chatgpt_plan_type)', auth.chatgpt_plan_type||'—'],
+    ['订阅状态 / 周期结束', auth.chatgpt_subscription_active_until?fmtTime(auth.chatgpt_subscription_active_until):'—'],
+    ['用户邮箱', (obj&&obj.user&&obj.user.email)||prof.email||'—'],
+    ['登录方式 (authProvider)', (obj&&obj.authProvider)||'—'],
+    ['Account ID', auth.chatgpt_account_id||'—'],
+    ['User ID', auth.chatgpt_user_id||(obj&&obj.user&&obj.user.id)||'—'],
+    ['Session 过期时间', obj&&obj.expires?fmtTime(obj.expires):'—'],
+    ['JWT Token 过期时间 (exp)', jwt&&jwt.exp?fmtTime(jwt.exp):'—'],
+  ];
+  const el=document.getElementById('out');
+  el.style.display='block';
+  el.innerHTML='<h2>本地解析结果</h2><table>'+rows.map(([k,v])=>`<tr><th>${k}</th><td><code>${String(v).replace(/</g,'&lt;')}</code></td></tr>`).join('')+'</table>';
+}
+</script>
+</body>
+</html>
