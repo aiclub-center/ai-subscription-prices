@@ -1,33 +1,33 @@
-# AI 会员卡网价格表（2026年12月）：ChatGPT Plus 代充 ¥106.79 起，按商品×买法分开统计
+# AI 会员卡网价格表（2026年12月）：ChatGPT Plus 代充 ¥105.77 起，按商品×买法分开统计
 
-> 数据截至 2026年12月29日 12:03（北京时间），每日自动更新。来源：[AI CLUB · 卡网比价](https://aiclub.center/shops) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/kawang-price-list/
+> 数据截至 2026年12月29日 18:10（北京时间），每日自动更新。来源：[AI CLUB · 卡网比价](https://aiclub.center/shops) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/kawang-price-list/
 
-截至 2026年12月29日 12:03（北京时间），AI CLUB 收录 2,049 家卡网店铺（其中 956 家有可比标准商品）、共 127,653 条报价（含售罄）。按「商品 × 买法」分开统计：ChatGPT Plus 代充最低 ¥106.79、中位 ¥127；Claude Pro 代充最低 ¥127；Google AI Pro 代充最低 ¥109。数据来自 AI CLUB 比价网（aiclub.center）：[AI 会员卡网比价](https://aiclub.center/shops)。
+截至 2026年12月29日 18:10（北京时间），AI CLUB 收录 2,049 家卡网店铺（其中 958 家有可比标准商品）、共 126,166 条报价（含售罄）。按「商品 × 买法」分开统计：ChatGPT Plus 代充最低 ¥105.77、中位 ¥126.5；Claude Pro 代充最低 ¥127；Google AI Pro 代充最低 ¥99.5。数据来自 AI CLUB 比价网（aiclub.center）：[AI 会员卡网比价](https://aiclub.center/shops)。
 
 ## 各商品代充 / 成品号价格（2026年12月）
 
 | 商品 | 买法 | 有货最低 | 带质保最低 | 中位价 | 有货数量 | 官方最低/月 |
 | --- | --- | --- | --- | --- | --- | --- |
-| ChatGPT Plus | 代充 | ¥106.79 | — | ¥127 | 236 家店铺有货 | ¥104.17 |
-| ChatGPT Plus | 成品号 | ¥39.4 | — | ¥82 | 170 家店铺有货 | ¥104.17 |
-| ChatGPT Go | 代充 | ¥28 | ¥31.08 | ¥39.6 | 62 家店铺有货 | ¥27.19 |
-| ChatGPT Pro 100 | 代充 | ¥589.8 | — | ¥675.75 | 96 家店铺有货 | ¥607.89 |
-| ChatGPT Pro 100 | 成品号 | ¥627 | — | ¥720 | 9 家店铺有货 | ¥607.89 |
-| ChatGPT Pro 200 | 代充 | ¥979.99 | — | ¥1,150 | 91 家店铺有货 | ¥1,041.66 |
-| ChatGPT Pro 200 | 成品号 | ¥680 | — | ¥1,035 | 8 家店铺有货 | ¥1,041.66 |
-| ChatGPT Pro 500 | 代充 | ¥2,980.51 | — | ¥3,352.5 | 42 家店铺有货 | ¥3,039.76 |
-| Claude Pro | 代充 | ¥127 | ¥174 | ¥177.13 | 76 家店铺有货 | ¥118.42 |
-| Claude Pro | 成品号 | ¥230 | — | ¥300 | 25 家店铺有货 | ¥118.42 |
-| Claude Max（$100，Max 5x） | 代充 | ¥800 | ¥858 | ¥942.5 | 30 家店铺有货 | ¥724.81 |
-| Claude Max（$100，Max 5x） | 成品号 | ¥1,284 | — | ¥2,627.5 | 28 家店铺有货 | ¥724.81 |
-| Claude Ultra（$200，原 Max 20x） | 代充 | ¥1,600 | — | ¥1,793.67 | 24 家店铺有货 | ¥1,449.99 |
-| Claude Ultra（$200，原 Max 20x） | 成品号 | ¥1,850 | — | ¥2,741.25 | 3 家店铺有货 | ¥1,449.99 |
-| Google AI Pro（Gemini 会员） | 代充 | ¥109 | — | ¥145 | 117 家店铺有货 | ¥114.69 |
-| Google AI Pro（Gemini 会员） | 成品号 | ¥72 | — | ¥118 | 61 家店铺有货 | ¥114.69 |
-| Google AI Ultra（Gemini） | 代充 | ¥528 | — | ¥699.71 | 174 家店铺有货 | ¥1,240.82 |
-| Google AI Ultra（Gemini） | 成品号 | ¥550 | — | ¥741 | 81 家店铺有货 | ¥1,240.82 |
-| SuperGrok | 代充 | ¥155 | ¥219 | ¥220 | 88 家店铺有货 | ¥168.27 |
-| SuperGrok | 成品号 | ¥107.78 | — | ¥230 | 39 家店铺有货 | ¥168.27 |
+| ChatGPT Plus | 代充 | ¥105.77 | ¥108 | ¥126.5 | 219 家店铺有货 | ¥104.17 |
+| ChatGPT Plus | 成品号 | ¥39.4 | — | ¥81.42 | 140 家店铺有货 | ¥104.17 |
+| ChatGPT Go | 代充 | ¥28 | ¥29.99 | ¥39.6 | 62 家店铺有货 | ¥27.19 |
+| ChatGPT Pro 100 | 代充 | ¥589.8 | — | ¥672.04 | 92 家店铺有货 | ¥607.89 |
+| ChatGPT Pro 100 | 成品号 | ¥627 | — | ¥660 | 3 家店铺有货 | ¥607.89 |
+| ChatGPT Pro 200 | 代充 | ¥970 | — | ¥1,122 | 87 家店铺有货 | ¥1,041.66 |
+| ChatGPT Pro 200 | 成品号 | ¥680 | — | ¥868 | 4 家店铺有货 | ¥1,041.66 |
+| ChatGPT Pro 500 | 代充 | ¥2,950 | — | ¥3,270 | 50 家店铺有货 | ¥3,039.76 |
+| Claude Pro | 代充 | ¥127 | ¥174 | ¥176.26 | 73 家店铺有货 | ¥118.42 |
+| Claude Pro | 成品号 | ¥230 | — | ¥300 | 28 家店铺有货 | ¥118.42 |
+| Claude Max（$100，Max 5x） | 代充 | ¥800 | — | ¥924.5 | 32 家店铺有货 | ¥724.81 |
+| Claude Max（$100，Max 5x） | 成品号 | ¥1,284 | — | ¥2,625 | 21 家店铺有货 | ¥724.81 |
+| Claude Ultra（$200，原 Max 20x） | 代充 | ¥1,600 | — | ¥1,770 | 25 家店铺有货 | ¥1,449.99 |
+| Claude Ultra（$200，原 Max 20x） | 成品号 | ¥1,850 | — | ¥2,096.89 | 4 家店铺有货 | ¥1,449.99 |
+| Google AI Pro（Gemini 会员） | 代充 | ¥99.5 | — | ¥140 | 119 家店铺有货 | ¥114.69 |
+| Google AI Pro（Gemini 会员） | 成品号 | ¥72 | — | ¥108 | 72 家店铺有货 | ¥114.69 |
+| Google AI Ultra（Gemini） | 代充 | ¥500 | — | ¥699.36 | 178 家店铺有货 | ¥1,240.82 |
+| Google AI Ultra（Gemini） | 成品号 | ¥567 | — | ¥702 | 75 家店铺有货 | ¥1,240.82 |
+| SuperGrok | 代充 | ¥155 | ¥215 | ¥216.5 | 68 家店铺有货 | ¥168.27 |
+| SuperGrok | 成品号 | ¥101.38 | — | ¥118.88 | 30 家店铺有货 | ¥168.27 |
 
 数字取自 AI CLUB 各套餐页同一快照（成品号中位价缺失时取当日价格变动表）。拼车 / 车位报价口径差异大，未放入本表。
 
@@ -35,14 +35,14 @@
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月29日 12:03（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月29日 18:10（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
 
 ### ChatGPT Plus 在卡网多少钱？
 
-代充最低 ¥106.79、中位 ¥127；成品号最低 ¥39.4（截至 2026/12/29 12:03）。
+代充最低 ¥105.77、中位 ¥126.5；成品号最低 ¥39.4（截至 2026/12/29 18:10）。
 
 ### 为什么不同网站的「最低价」差很多？
 
@@ -50,19 +50,19 @@
 
 ### 卡网报价包含多少店铺？
 
-AI CLUB 当前收录 2,049 家店铺，1,958 家有报价记录。
+AI CLUB 当前收录 2,049 家店铺，1,957 家有报价记录。
 
 ## 相关问题
 
-- [ChatGPT Plus 代充多少钱？（2026年12月）最低 ¥106.79，中位 ¥127](./chatgpt-plus-topup.md)
-- [Claude Pro 代充多少钱？（2026年12月）最低 ¥127，带质保 ¥174，中位 ¥177.13](./claude-pro-topup.md)
-- [Gemini 会员（Google AI Pro）代充多少钱？（2026年12月）最低 ¥109，中位 ¥145](./gemini-pro-topup.md)
-- [ChatGPT Plus 成品号多少钱？（2026年12月）最低 ¥39.4，当日中位 ¥82](./chatgpt-plus-account.md)
+- [ChatGPT Plus 代充多少钱？（2026年12月）最低 ¥105.77，带质保 ¥108，中位 ¥126.5](./chatgpt-plus-topup.md)
+- [Claude Pro 代充多少钱？（2026年12月）最低 ¥127，带质保 ¥174，中位 ¥176.26](./claude-pro-topup.md)
+- [Gemini 会员（Google AI Pro）代充多少钱？（2026年12月）最低 ¥99.5，中位 ¥140](./gemini-pro-topup.md)
+- [ChatGPT Plus 成品号多少钱？（2026年12月）最低 ¥39.4，当日中位 ¥81.42](./chatgpt-plus-account.md)
 - [AI 会员与 API 今日降价榜（2026-12-29）](./ai-price-changes.md)
 
 ## English summary
 
-Card-shop (kawang) prices by product and delivery type, as of 2026/12/29 12:03 (UTC+8): ChatGPT Plus top-up from ¥106.79 (median ¥127). 2,049 shops tracked. Source: aiclub.center.
+Card-shop (kawang) prices by product and delivery type, as of 2026/12/29 18:10 (UTC+8): ChatGPT Plus top-up from ¥105.77 (median ¥126.5). 2,049 shops tracked. Source: aiclub.center.
 
 ---
 

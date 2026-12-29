@@ -4,8 +4,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hans",
   "description": "主流大模型官方美元单价与按中转倍率估算的每百万 Token 人民币成本。",
-  "updated_at": "2026-12-29T12:03:13+08:00",
-  "data_asof_cst": "2026/12/29 12:03",
+  "updated_at": "2026-12-29T18:10:53+08:00",
+  "data_asof_cst": "2026/12/29 18:10",
   "count": 18,
   "fields": [
     "date",
@@ -84,13 +84,13 @@
       "series": "GPT",
       "official_usd_in": 2.0,
       "official_usd_out": 10.0,
-      "multiplier_low": 0.081633,
+      "multiplier_low": 0.08,
       "multiplier_median": 0.4,
       "cny_in_median": 0.8,
       "cny_out_median": 4.0,
-      "cny_in_low": 0.1633,
-      "cny_out_low": 0.8163,
-      "sample_relays": 877
+      "cny_in_low": 0.16,
+      "cny_out_low": 0.8,
+      "sample_relays": 874
     },
     {
       "date": "2026-12-29",
@@ -98,13 +98,13 @@
       "series": "GPT",
       "official_usd_in": 8.0,
       "official_usd_out": 40.0,
-      "multiplier_low": 0.081633,
+      "multiplier_low": 0.08,
       "multiplier_median": 0.4,
       "cny_in_median": 3.2,
       "cny_out_median": 16.0,
-      "cny_in_low": 0.6531,
-      "cny_out_low": 3.2653,
-      "sample_relays": 877
+      "cny_in_low": 0.64,
+      "cny_out_low": 3.2,
+      "sample_relays": 874
     },
     {
       "date": "2026-12-29",
@@ -112,13 +112,13 @@
       "series": "GPT",
       "official_usd_in": 1.0,
       "official_usd_out": 5.0,
-      "multiplier_low": 0.081633,
+      "multiplier_low": 0.08,
       "multiplier_median": 0.4,
       "cny_in_median": 0.4,
       "cny_out_median": 2.0,
-      "cny_in_low": 0.0816,
-      "cny_out_low": 0.4082,
-      "sample_relays": 877
+      "cny_in_low": 0.08,
+      "cny_out_low": 0.4,
+      "sample_relays": 874
     },
     {
       "date": "2026-12-29",
@@ -126,13 +126,13 @@
       "series": "GPT",
       "official_usd_in": 0.1,
       "official_usd_out": 0.5,
-      "multiplier_low": 0.081633,
+      "multiplier_low": 0.08,
       "multiplier_median": 0.4,
       "cny_in_median": 0.04,
       "cny_out_median": 0.2,
-      "cny_in_low": 0.0082,
-      "cny_out_low": 0.0408,
-      "sample_relays": 877
+      "cny_in_low": 0.008,
+      "cny_out_low": 0.04,
+      "sample_relays": 874
     },
     {
       "date": "2026-12-29",
@@ -146,7 +146,7 @@
       "cny_out_median": 9.0,
       "cny_in_low": 0.6,
       "cny_out_low": 3.0,
-      "sample_relays": 805
+      "sample_relays": 803
     },
     {
       "date": "2026-12-29",
@@ -160,7 +160,7 @@
       "cny_out_median": 12.0,
       "cny_in_low": 0.8,
       "cny_out_low": 4.0,
-      "sample_relays": 805
+      "sample_relays": 803
     },
     {
       "date": "2026-12-29",
@@ -174,7 +174,7 @@
       "cny_out_median": 4.5,
       "cny_in_low": 0.3,
       "cny_out_low": 1.5,
-      "sample_relays": 805
+      "sample_relays": 803
     },
     {
       "date": "2026-12-29",
@@ -182,13 +182,13 @@
       "series": "DeepSeek",
       "official_usd_in": 1.32,
       "official_usd_out": 3.96,
-      "multiplier_low": 0.11,
-      "multiplier_median": 0.557778,
-      "cny_in_median": 0.7363,
-      "cny_out_median": 2.2088,
-      "cny_in_low": 0.1452,
-      "cny_out_low": 0.4356,
-      "sample_relays": 670
+      "multiplier_low": 0.1056,
+      "multiplier_median": 0.546429,
+      "cny_in_median": 0.7213,
+      "cny_out_median": 2.1639,
+      "cny_in_low": 0.1394,
+      "cny_out_low": 0.4182,
+      "sample_relays": 671
     },
     {
       "date": "2026-12-29",
@@ -196,13 +196,13 @@
       "series": "DeepSeek",
       "official_usd_in": 0.3,
       "official_usd_out": 1.2,
-      "multiplier_low": 0.11,
-      "multiplier_median": 0.557778,
-      "cny_in_median": 0.1673,
-      "cny_out_median": 0.6693,
-      "cny_in_low": 0.033,
-      "cny_out_low": 0.132,
-      "sample_relays": 670
+      "multiplier_low": 0.1056,
+      "multiplier_median": 0.546429,
+      "cny_in_median": 0.1639,
+      "cny_out_median": 0.6557,
+      "cny_in_low": 0.0317,
+      "cny_out_low": 0.1267,
+      "sample_relays": 671
     },
     {
       "date": "2026-12-29",
@@ -211,12 +211,12 @@
       "official_usd_in": 2.0,
       "official_usd_out": 6.0,
       "multiplier_low": 0.1,
-      "multiplier_median": 0.37,
-      "cny_in_median": 0.74,
-      "cny_out_median": 2.22,
+      "multiplier_median": 0.365,
+      "cny_in_median": 0.73,
+      "cny_out_median": 2.19,
       "cny_in_low": 0.2,
       "cny_out_low": 0.6,
-      "sample_relays": 459
+      "sample_relays": 461
     },
     {
       "date": "2026-12-29",
@@ -224,13 +224,13 @@
       "series": "Qwen",
       "official_usd_in": 1.5,
       "official_usd_out": 4.5,
-      "multiplier_low": 0.085,
-      "multiplier_median": 0.493333,
-      "cny_in_median": 0.74,
-      "cny_out_median": 2.22,
-      "cny_in_low": 0.1275,
-      "cny_out_low": 0.3825,
-      "sample_relays": 478
+      "multiplier_low": 0.083333,
+      "multiplier_median": 0.5,
+      "cny_in_median": 0.75,
+      "cny_out_median": 2.25,
+      "cny_in_low": 0.125,
+      "cny_out_low": 0.375,
+      "sample_relays": 479
     },
     {
       "date": "2026-12-29",
@@ -238,13 +238,13 @@
       "series": "GLM",
       "official_usd_in": 1.4,
       "official_usd_out": 4.4,
-      "multiplier_low": 0.0875,
+      "multiplier_low": 0.08925,
       "multiplier_median": 0.4,
       "cny_in_median": 0.56,
       "cny_out_median": 1.76,
-      "cny_in_low": 0.1225,
-      "cny_out_low": 0.385,
-      "sample_relays": 693
+      "cny_in_low": 0.1249,
+      "cny_out_low": 0.3927,
+      "sample_relays": 695
     },
     {
       "date": "2026-12-29",
@@ -252,13 +252,13 @@
       "series": "Kimi",
       "official_usd_in": 2.0,
       "official_usd_out": 10.0,
-      "multiplier_low": 0.097985,
-      "multiplier_median": 0.5,
-      "cny_in_median": 1.0,
-      "cny_out_median": 5.0,
-      "cny_in_low": 0.196,
-      "cny_out_low": 0.9798,
-      "sample_relays": 619
+      "multiplier_low": 0.0975,
+      "multiplier_median": 0.493589,
+      "cny_in_median": 0.9872,
+      "cny_out_median": 4.9359,
+      "cny_in_low": 0.195,
+      "cny_out_low": 0.975,
+      "sample_relays": 617
     },
     {
       "date": "2026-12-29",
@@ -267,12 +267,12 @@
       "official_usd_in": 0.8,
       "official_usd_out": 3.1,
       "multiplier_low": 0.08,
-      "multiplier_median": 0.5,
-      "cny_in_median": 0.4,
-      "cny_out_median": 1.55,
+      "multiplier_median": 0.502,
+      "cny_in_median": 0.4016,
+      "cny_out_median": 1.5562,
       "cny_in_low": 0.064,
       "cny_out_low": 0.248,
-      "sample_relays": 402
+      "sample_relays": 410
     }
   ]
 }
