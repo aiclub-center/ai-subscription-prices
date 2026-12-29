@@ -1777,7 +1777,7 @@ def render_readme(pages: list[Page], s: Snapshot, tables: dict) -> str:
 ## 主站 12 款免费工具 & 官方扩展
 
 - **主站直达**：[AI 工具箱总览]({SITE}/tools) · [163 国最低价总榜]({SITE}/cheapest-countries) · [卡网比价]({SITE}/shops) · [API 中转站排行榜]({SITE}/relays)
-- **小白与开发者工具**：[30 秒选型器]({SITE}/picker) · [5 小时/周限额度对照表]({SITE}/limits) · [5 大 AI 宕机监控]({SITE}/status) · [纯本地 ChatGPT Session 解析]({SITE}/chatgpt-session) · [18 模型 API 费用计算器]({SITE}/api-calculator) · [AI 编程工具总榜]({SITE}/coding-ai) · [免费 AI 与学生包]({SITE}/free-ai)
+- **小白与开发者工具**：[30 秒选型器]({SITE}/picker) · [5 小时/周限额度对照表]({SITE}/limits) · [5 大 AI 宕机监控]({SITE}/status) · [纯本地 ChatGPT Session 解析]({SITE}/chatgpt-session)（[开源单文件源码](./tools/chatgpt-session-local-parser.html)） · [API 中转站 TTFT 测速与验真]({SITE}/api-tester)（[开源单文件源码](./tools/api-ttft-verifier.html)） · [18 模型 API 费用计算器]({SITE}/api-calculator) · [AI 编程工具总榜]({SITE}/coding-ai) · [免费 AI 与学生包]({SITE}/free-ai)
 - **官方浏览器插件与 CLI**：[Chrome 插件](https://chromewebstore.google.com/detail/plhomechbiboeoemidjkdjcjhejomini) · [Firefox 插件](https://addons.mozilla.org/en-US/firefox/addon/aiclub-price-helper/) · [VS Code 插件](https://marketplace.visualstudio.com/items?itemName=aiclub-center.aiclub-price-helper) · [npm CLI](https://www.npmjs.com/package/aiclub-prices) · [PyPI CLI](https://pypi.org/project/aiclub-prices/) · 公开 MCP 接口：`{SITE}/api/mcp`
 
 ## 开放数据
