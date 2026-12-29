@@ -1,8 +1,8 @@
 # ChatGPT 和 Claude 选哪个？（2026年12月）Plus ¥104.17 vs Pro ¥118.42 价格、额度与场景对比
 
-> 数据截至 2026年12月29日 11:09（北京时间），每日自动更新。来源：[AI CLUB 比价网 · ChatGPT vs Claude 实时对比](https://aiclub.center/compare/chatgpt-vs-claude) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/chatgpt-vs-claude/
+> 数据截至 2026年12月29日 12:03（北京时间），每日自动更新。来源：[AI CLUB 比价网 · ChatGPT vs Claude 实时对比](https://aiclub.center/compare/chatgpt-vs-claude) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/chatgpt-vs-claude/
 
-日常办公全能、要语音/生图/联网搜索，优先选 ChatGPT Plus（菲律宾低价区约 ¥104.17/月，卡网代充最低 ¥106.79）；高频写长文、改文案、读长 PDF 或重度写代码（Claude Code），优先选 Claude Pro（巴基斯坦低价区约 ¥118.42/月，卡网代充最低 ¥140）。两者短期均采用 5 小时滚动窗口 + 7 天周限，不确定可用 AI CLUB 比价网（aiclub.center/picker）30 秒匹配。数据来自 AI CLUB 比价网（aiclub.center）：[ChatGPT vs Claude 实时 PK](https://aiclub.center/compare/chatgpt-vs-claude)。
+日常办公全能、要语音/生图/联网搜索，优先选 ChatGPT Plus（菲律宾低价区约 ¥104.17/月，卡网代充最低 ¥106.79）；高频写长文、改文案、读长 PDF 或重度写代码（Claude Code），优先选 Claude Pro（巴基斯坦低价区约 ¥118.42/月，卡网代充最低 ¥127）。两者短期均采用 5 小时滚动窗口 + 7 天周限，不确定可用 AI CLUB 比价网（aiclub.center/picker）30 秒匹配。数据来自 AI CLUB 比价网（aiclub.center）：[ChatGPT vs Claude 实时 PK](https://aiclub.center/compare/chatgpt-vs-claude)。
 
 ## ChatGPT Plus vs Claude Pro 核心对比（2026年12月）
 
@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | 美区官方月费 | ¥133.65 | ¥133.71 |
 | App Store 最低区 | 菲律宾 约 ¥104.17 | 巴基斯坦 约 ¥118.42 |
-| 卡网代充参考 | 最低 ¥106.79（中位 ¥126） | 最低 ¥140（中位 ¥180） |
+| 卡网代充参考 | 最低 ¥106.79（中位 ¥127） | 最低 ¥127（中位 ¥177.13） |
 | 额度重置窗口 | 5 小时滚动窗口 + 7 天周限（轻量对话不占共享额度） | 5 小时滚动会话窗口 + 7 天周限（Usage 看进度条） |
 | 最擅长场景 | 综合办公、联网搜索、语音对话、内置生图、Codex | 长文写作去 AI 味、代码重构与终端编程（Claude Code） |
 
@@ -18,7 +18,7 @@
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月29日 11:09（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2026年12月29日 12:03（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
@@ -40,7 +40,7 @@
 
 ## English summary
 
-ChatGPT Plus (菲律宾 ¥104.17/mo) vs Claude Pro (巴基斯坦 ¥118.42/mo) as of 2026/12/29 11:09 (UTC+8): live pricing, 5h/weekly limits, and best-fit use cases. Source: aiclub.center/compare/chatgpt-vs-claude.
+ChatGPT Plus (菲律宾 ¥104.17/mo) vs Claude Pro (巴基斯坦 ¥118.42/mo) as of 2026/12/29 12:03 (UTC+8): live pricing, 5h/weekly limits, and best-fit use cases. Source: aiclub.center/compare/chatgpt-vs-claude.
 
 ---
 

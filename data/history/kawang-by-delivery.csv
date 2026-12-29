@@ -206,23 +206,24 @@ date,product,delivery,lowest_cny,lowest_is_warranted,warranted_lowest_cny,median
 2026-12-28,SuperGrok,代充,155.0,false,215.0,219.5,98,家店铺有货,2026/12/28 18:20,https://aiclub.center/shops/grok-super/topup
 2026-12-28,SuperGrok,成品号,104.81,,,226.0,46,家店铺有货,2026/12/28 18:20,https://aiclub.center/shops/grok-super/account
 2026-12-28,Cursor Ultra,成品号,879.0,false,879.0,1221.0,72,家店铺有货,2026/12/28 18:20,https://aiclub.center/shops/cursor
-2026-12-29,ChatGPT Plus,代充,106.79,false,,126.0,167,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/chatgpt-plus/topup
-2026-12-29,ChatGPT Plus,成品号,39.4,,,82.0,125,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/chatgpt-plus/account
-2026-12-29,ChatGPT Go,代充,29.0,false,31.08,39.6,43,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/chatgpt-go/topup
-2026-12-29,ChatGPT Pro 100,代充,589.8,false,,678.8,75,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/chatgpt-pro-100/topup
-2026-12-29,ChatGPT Pro 100,成品号,627.0,,,720.0,8,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/chatgpt-pro-100/account
-2026-12-29,ChatGPT Pro 200,代充,979.99,false,,1150.0,71,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/chatgpt-pro-200/topup
-2026-12-29,ChatGPT Pro 200,成品号,920.0,,,1196.0,5,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/chatgpt-pro-200/account
-2026-12-29,ChatGPT Pro 500,代充,2980.51,false,,3322.0,32,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/chatgpt-pro-500/topup
-2026-12-29,Claude Pro,代充,140.0,false,174.0,180.0,57,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/claude-pro/topup
-2026-12-29,Claude Pro,成品号,253.0,,,299.0,13,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/claude-pro/account
-2026-12-29,Claude Max（$100，Max 5x）,代充,800.0,false,858.0,955.0,21,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/claude-max-5x/topup
-2026-12-29,Claude Max（$100，Max 5x）,成品号,2000.0,,,2650.0,19,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/claude-max-5x/account
-2026-12-29,Claude Ultra（$200，原 Max 20x）,代充,1600.0,false,,1815.0,13,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/claude-max-20x/topup
-2026-12-29,Google AI Pro（Gemini 会员）,代充,109.0,false,,145.0,87,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/google-ai-pro/topup
-2026-12-29,Google AI Pro（Gemini 会员）,成品号,72.0,,,115.63,40,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/google-ai-pro/account
-2026-12-29,Google AI Ultra（Gemini）,代充,528.0,false,,698.5,129,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/google-ai-ultra/topup
-2026-12-29,Google AI Ultra（Gemini）,成品号,550.0,,,742.5,55,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/google-ai-ultra/account
-2026-12-29,SuperGrok,代充,155.0,false,219.0,223.0,62,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/grok-super/topup
-2026-12-29,SuperGrok,成品号,108.77,,,232.1,26,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/grok-super/account
-2026-12-29,Cursor Ultra,成品号,880.0,false,880.0,1221.0,34,家店铺有货,2026/12/29 11:09,https://aiclub.center/shops/cursor
+2026-12-29,ChatGPT Plus,代充,106.79,false,,127.0,236,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/chatgpt-plus/topup
+2026-12-29,ChatGPT Plus,成品号,39.4,,,82.0,170,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/chatgpt-plus/account
+2026-12-29,ChatGPT Go,代充,28.0,false,31.08,39.6,62,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/chatgpt-go/topup
+2026-12-29,ChatGPT Pro 100,代充,589.8,false,,675.75,96,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/chatgpt-pro-100/topup
+2026-12-29,ChatGPT Pro 100,成品号,627.0,,,720.0,9,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/chatgpt-pro-100/account
+2026-12-29,ChatGPT Pro 200,代充,979.99,false,,1150.0,91,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/chatgpt-pro-200/topup
+2026-12-29,ChatGPT Pro 200,成品号,680.0,,,1035.0,8,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/chatgpt-pro-200/account
+2026-12-29,ChatGPT Pro 500,代充,2980.51,false,,3352.5,42,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/chatgpt-pro-500/topup
+2026-12-29,Claude Pro,代充,127.0,false,174.0,177.13,76,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/claude-pro/topup
+2026-12-29,Claude Pro,成品号,230.0,,,300.0,25,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/claude-pro/account
+2026-12-29,Claude Max（$100，Max 5x）,代充,800.0,false,858.0,942.5,30,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/claude-max-5x/topup
+2026-12-29,Claude Max（$100，Max 5x）,成品号,1284.0,,,2627.5,28,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/claude-max-5x/account
+2026-12-29,Claude Ultra（$200，原 Max 20x）,代充,1600.0,false,,1793.67,24,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/claude-max-20x/topup
+2026-12-29,Claude Ultra（$200，原 Max 20x）,成品号,1850.0,,,2741.25,3,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/claude-max-20x/account
+2026-12-29,Google AI Pro（Gemini 会员）,代充,109.0,false,,145.0,117,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/google-ai-pro/topup
+2026-12-29,Google AI Pro（Gemini 会员）,成品号,72.0,,,118.0,61,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/google-ai-pro/account
+2026-12-29,Google AI Ultra（Gemini）,代充,528.0,false,,699.71,174,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/google-ai-ultra/topup
+2026-12-29,Google AI Ultra（Gemini）,成品号,550.0,,,741.0,81,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/google-ai-ultra/account
+2026-12-29,SuperGrok,代充,155.0,false,219.0,220.0,88,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/grok-super/topup
+2026-12-29,SuperGrok,成品号,107.78,,,230.0,39,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/grok-super/account
+2026-12-29,Cursor Ultra,成品号,880.0,false,880.0,1225.5,48,家店铺有货,2026/12/29 12:03,https://aiclub.center/shops/cursor
