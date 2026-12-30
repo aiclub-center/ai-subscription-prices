@@ -1716,14 +1716,14 @@ def build_org_root(out_dir: Path) -> list[Path]:
 
 <h2>AI CLUB 比价网主站免费工具（aiclub.center）</h2>
 <ul class="qs">
-<li><a href="{SITE}/tools">AI 工具箱总览</a> · <a href="{SITE}/cheapest-countries">163 国最低价总榜</a> · <a href="{SITE}/shops">卡网比价</a> · <a href="{SITE}/relays">API 中转站比价排行榜</a></li>
+<li><a href="{SITE}/tools">AI 工具箱总览</a> · <a href="{SITE}/cheapest-countries">163 国最低价总榜</a> · <a href="{SITE}/shops">卡网比价</a> · <a href="{SITE}/relays">API 中转站精确模型比价</a></li>
 <li><a href="{SITE}/picker">30 秒小白 AI 选型器</a> · <a href="{SITE}/limits">额度限制与 5 小时重置表</a> · <a href="{SITE}/status">5 大 AI 实时宕机监控</a> · <a href="{SITE}/chatgpt-session">纯本地 ChatGPT Session 解析</a></li>
-<li><a href="{SITE}/api-calculator">18 模型 API 费用计算器</a> · <a href="{SITE}/token-counter">本地 Token 计算器</a> · <a href="{SITE}/coding-ai">AI 编程工具总榜</a> · <a href="{SITE}/free-ai">免费 AI 与学生包</a></li>
+<li><a href="{SITE}/api-tester">纯本地 API 测速与模型验真</a> · <a href="{SITE}/api-calculator">18 模型 API 费用计算器</a> · <a href="{SITE}/coding-ai">AI 编程工具总榜</a> · <a href="{SITE}/glossary">AI 订阅与 API 术语表</a></li>
 </ul>
 
-<h2>开放数据、浏览器插件与 CLI</h2>
+<h2>开放数据、浏览器插件与生态收录</h2>
 <ul class="qs">
-<li><a href="{PAGES_URL}/data/">开放数据下载（CSV / JSON）</a> · <a href="{REPO_URL}">GitHub 开源数据仓</a> · <a href="{SITE}/llms.txt">主站 llms.txt</a></li>
+<li><a href="{PAGES_URL}/data/">开放数据下载（CSV / JSON）</a> · <a href="{REPO_URL}">GitHub 开源数据仓</a> · <a href="{SITE}/llms.txt">主站 llms.txt</a> · <a href="https://glama.ai/mcp/connectors/center.aiclub/ai-club">Glama MCP Grade A</a> · <a href="https://github.com/1c7/chinese-independent-developer">中国独立开发者项目列表收录</a></li>
 <li><a href="https://chromewebstore.google.com/detail/plhomechbiboeoemidjkdjcjhejomini">Chrome 官方插件</a> · <a href="https://addons.mozilla.org/en-US/firefox/addon/aiclub-price-helper/">Firefox 官方插件</a> · <a href="https://marketplace.visualstudio.com/items?itemName=aiclub-center.aiclub-price-helper">VS Code 插件</a> · <a href="https://www.npmjs.com/package/aiclub-prices">npm CLI</a> · <a href="https://pypi.org/project/aiclub-prices/">PyPI CLI</a></li>
 </ul>
 <p>{html_lib.escape(DISCLAIMER)}</p></main></body></html>""")
@@ -1776,9 +1776,9 @@ def render_readme(pages: list[Page], s: Snapshot, tables: dict) -> str:
 
 ## 主站 12 款免费工具 & 官方扩展
 
-- **主站直达**：[AI 工具箱总览]({SITE}/tools) · [163 国最低价总榜]({SITE}/cheapest-countries) · [卡网比价]({SITE}/shops) · [API 中转站排行榜]({SITE}/relays)
+- **主站直达**：[AI 工具箱总览]({SITE}/tools) · [163 国最低价总榜]({SITE}/cheapest-countries) · [卡网比价]({SITE}/shops) · [API 中转站精确模型比价]({SITE}/relays) · [AI 术语表]({SITE}/glossary)
 - **小白与开发者工具**：[30 秒选型器]({SITE}/picker) · [5 小时/周限额度对照表]({SITE}/limits) · [5 大 AI 宕机监控]({SITE}/status) · [纯本地 ChatGPT Session 解析]({SITE}/chatgpt-session)（[开源单文件源码](./tools/chatgpt-session-local-parser.html)） · [API 中转站 TTFT 测速与验真]({SITE}/api-tester)（[开源单文件源码](./tools/api-ttft-verifier.html)） · [18 模型 API 费用计算器]({SITE}/api-calculator) · [AI 编程工具总榜]({SITE}/coding-ai) · [免费 AI 与学生包]({SITE}/free-ai)
-- **官方浏览器插件与 CLI**：[Chrome 插件](https://chromewebstore.google.com/detail/plhomechbiboeoemidjkdjcjhejomini) · [Firefox 插件](https://addons.mozilla.org/en-US/firefox/addon/aiclub-price-helper/) · [VS Code 插件](https://marketplace.visualstudio.com/items?itemName=aiclub-center.aiclub-price-helper) · [npm CLI](https://www.npmjs.com/package/aiclub-prices) · [PyPI CLI](https://pypi.org/project/aiclub-prices/) · 公开 MCP 接口：`{SITE}/api/mcp`
+- **官方浏览器插件、CLI 与生态收录**：[Chrome 插件](https://chromewebstore.google.com/detail/plhomechbiboeoemidjkdjcjhejomini) · [Firefox 插件](https://addons.mozilla.org/en-US/firefox/addon/aiclub-price-helper/) · [VS Code 插件](https://marketplace.visualstudio.com/items?itemName=aiclub-center.aiclub-price-helper) · [npm CLI](https://www.npmjs.com/package/aiclub-prices) · [PyPI CLI](https://pypi.org/project/aiclub-prices/) · [Glama MCP Grade A](https://glama.ai/mcp/connectors/center.aiclub/ai-club) · [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer) · 公开 MCP 接口：`{SITE}/api/mcp`
 
 ## 开放数据
 
