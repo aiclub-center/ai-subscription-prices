@@ -80,11 +80,22 @@ _status_cache: dict[str, int] = {}
 
 def http_status(path: str) -> int:
     if path not in _status_cache:
+        url = f"{SITE}{path}"
         try:
-            with urlopen(Request(f"{SITE}{path}", headers={"User-Agent": UA}), timeout=20) as resp:
+            with urlopen(Request(url, headers={"User-Agent": UA}, method="HEAD"), timeout=20) as resp:
                 _status_cache[path] = resp.status
         except HTTPError as exc:
-            _status_cache[path] = exc.code
+            if exc.code == 405:
+                try:
+                    with urlopen(Request(url, headers={"User-Agent": UA}), timeout=20) as resp:
+                        resp.read()
+                        _status_cache[path] = resp.status
+                except HTTPError as inner:
+                    _status_cache[path] = inner.code
+                except (URLError, TimeoutError):
+                    _status_cache[path] = 0
+            else:
+                _status_cache[path] = exc.code
         except (URLError, TimeoutError):
             _status_cache[path] = 0
     return _status_cache[path]
