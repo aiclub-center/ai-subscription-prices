@@ -91,7 +91,7 @@
 | [`data/kawang-by-delivery.csv`](./data/kawang-by-delivery.csv) · [`.json`](./data/kawang-by-delivery.json) | 各 AI 会员商品按买法（代充 / 成品号）分开统计的卡网有货最低价、中位价与有货报价数。 |
 | [`data/relay-multipliers.csv`](./data/relay-multipliers.csv) · [`.json`](./data/relay-multipliers.json) | API 中转站各模型系列的中位倍率、P10–P90 区间与样本站数。 |
 | [`data/api-token-cost.csv`](./data/api-token-cost.csv) · [`.json`](./data/api-token-cost.json) | 主流大模型官方美元单价与按中转倍率估算的每百万 Token 人民币成本。 |
-| [`data/history/`](./data/history/) | 每日历史快照 |
+| [`data/history/`](./data/history/) | 近 30 天每日快照（北京时间） |
 | [`data/regions/`](./data/regions/) | 单个订阅档位在各国家和地区 App Store 的标价与人民币折算。 |
 
 ```bash

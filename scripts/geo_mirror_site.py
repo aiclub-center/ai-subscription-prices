@@ -1577,7 +1577,9 @@ def merge_history(path: Path, header: list[str], rows: list[list], date: str) ->
             reader = csv.reader(fh)
             old_header = next(reader, None)
             if old_header == header:
-                kept = [r for r in reader if r and r[0] != date]
+                # The export date is already a Beijing calendar day. Replace same-day rows.
+                start = (datetime.fromisoformat(date) - timedelta(days=29)).date().isoformat()
+                kept = [r for r in reader if r and start <= r[0] < date and re.fullmatch(r"\d{4}-\d{2}-\d{2}", r[0])]
     return csv_text(header, kept + rows)
 
 
@@ -1665,7 +1667,7 @@ def build_mirror(out_dir: Path) -> list[Path]:
             w.write(f"{base}/regions/{p.spec.app}-{p.spec.plan}.csv", reg)
 
     data_rows = [[f"`{n}`", DATASET_DESC[n], f"[CSV]({RAW_URL}/data/{n}.csv) · [JSON]({RAW_URL}/data/{n}.json)"] for n in tables]
-    data_rows += [["`history/*.csv`", "每日一行的历史快照（从本次改版起累积）", f"[目录]({REPO_URL}/tree/main/data/history)"],
+    data_rows += [["`history/*.csv`", "近 30 个自然日的每日快照（北京时间，含当日）", f"[目录]({REPO_URL}/tree/main/data/history)"],
                   ["`regions/*.csv`", DATASET_DESC["regions"], f"[目录]({REPO_URL}/tree/main/data/regions)"]]
     data_page = Page(
         slug="data", group="综合", title=f"AI 会员与 API 价格开放数据（CSV / JSON，{s.date_iso} 更新）",
@@ -1818,7 +1820,7 @@ def render_readme(pages: list[Page], s: Snapshot, tables: dict) -> str:
 
 ## 开放数据
 
-{tbl(["文件", "内容"], [[f"[`data/{n}.csv`](./data/{n}.csv) · [`.json`](./data/{n}.json)", DATASET_DESC[n]] for n in tables] + [["[`data/history/`](./data/history/)", "每日历史快照"], ["[`data/regions/`](./data/regions/)", DATASET_DESC["regions"]]])}
+{tbl(["文件", "内容"], [[f"[`data/{n}.csv`](./data/{n}.csv) · [`.json`](./data/{n}.json)", DATASET_DESC[n]] for n in tables] + [["[`data/history/`](./data/history/)", "近 30 天每日快照（北京时间）"], ["[`data/regions/`](./data/regions/)", DATASET_DESC["regions"]]])}
 
 ```bash
 curl -s {RAW_URL}/data/kawang-by-delivery.json
