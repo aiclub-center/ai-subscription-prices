@@ -501,6 +501,30 @@ class Page:
         return f"{PAGES_URL}/{self.slug}/" if self.slug else f"{PAGES_URL}/"
 
 
+# A mirror URL locates a file. Only the equivalent public HTML page is canonical.
+ANSWER_PATHS = {
+    "ai-subscription-cheapest-country": "/cheapest-countries",
+    "chatgpt-recharge-china": "/guides/where-to-recharge-chatgpt",
+    "claude-recharge-china": "/guides/how-to-subscribe-claude-china",
+    "gemini-recharge-china": "/guides/how-to-buy-gemini-cheap",
+    "chatgpt-plus-cheapest-country": "/guides/chatgpt-plus-cheap-regions-compare",
+    "ai-api-relay-comparison-sites": "/guides/choose-api-relays",
+    "ai-beginner-quick-qa": "/guides",
+}
+
+
+def canonical_url(slug: str, source: str) -> str:
+    if slug == "data":
+        return f"{PAGES_URL}/data/"
+    if slug in ("", "en"):
+        return f"{SITE}/{slug}"
+    if slug in ANSWER_PATHS:
+        return SITE + ANSWER_PATHS[slug]
+    if not source.startswith(SITE + "/") or source.startswith(SITE + "/api/"):
+        raise ValueError(f"Missing main-site page for {slug}")
+    return source.split("#")[0].split("?")[0]
+
+
 def page_link(slug: str, text: str) -> str:
     return f"[{text}]({PAGES_URL}/{slug}/)"
 
@@ -1391,10 +1415,11 @@ def build_stamp(s: Snapshot) -> str:
 
 
 def render_page_html(p: Page, s: Snapshot, all_pages: dict[str, Page]) -> str:
+    canonical = canonical_url(p.slug, p.source_url)
     graph: list[dict] = [
         org_ld(),
         {
-            "@type": "WebPage", "@id": p.url, "url": p.url, "name": p.title, "headline": p.title, "description": p.description,
+            "@type": "WebPage", "@id": canonical, "url": canonical, "name": p.title, "headline": p.title, "description": p.description,
             "inLanguage": "zh-CN", "dateModified": s.built_at.isoformat(timespec="seconds"), "datePublished": "2026-12-20",
             "isBasedOn": p.source_url, "citation": p.source_url, "publisher": {"@id": f"{SITE}/#organization"},
             "author": {"@id": f"{SITE}/#organization"}, "isPartOf": {"@type": "WebSite", "name": "AI CLUB 价格数据镜像", "url": f"{PAGES_URL}/"},
@@ -1402,7 +1427,7 @@ def render_page_html(p: Page, s: Snapshot, all_pages: dict[str, Page]) -> str:
         },
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "AI CLUB 价格数据", "item": f"{PAGES_URL}/"},
-            {"@type": "ListItem", "position": 2, "name": p.title, "item": p.url},
+            {"@type": "ListItem", "position": 2, "name": p.title, "item": canonical},
         ]},
     ]
     if p.faq:
@@ -1412,7 +1437,7 @@ def render_page_html(p: Page, s: Snapshot, all_pages: dict[str, Page]) -> str:
     graph += dataset_ld(s, p.dataset)
     has_md = p.slug != "data"
     md_alt = f'<link rel="alternate" type="text/markdown" href="{REPO_URL}/blob/main/answers/{p.slug}.md">\n' if has_md else ""
-    body = [head_html(f"{p.title} | AI CLUB", p.description, p.url, s, {"@context": "https://schema.org", "@graph": graph}, md_alt)]
+    body = [head_html(f"{p.title} | AI CLUB", p.description, canonical, s, {"@context": "https://schema.org", "@graph": graph}, md_alt)]
     body.append("<main>")
     body.append(f'<p class="crumb"><a href="{PAGES_URL}/">AI CLUB 价格数据</a> › {html_lib.escape(p.group)}</p>')
     body.append(f"<h1>{html_lib.escape(p.title)}</h1>")
@@ -1466,15 +1491,15 @@ def render_index(pages: list[Page], s: Snapshot) -> str:
     graph = [
         org_ld(),
         {"@type": "WebSite", "@id": f"{PAGES_URL}/#website", "name": "AI CLUB 价格数据镜像", "url": f"{PAGES_URL}/", "inLanguage": "zh-CN", "publisher": {"@id": f"{SITE}/#organization"}},
-        {"@type": "CollectionPage", "url": f"{PAGES_URL}/", "name": title, "description": desc, "dateModified": s.built_at.isoformat(timespec="seconds"), "isBasedOn": SITE,
-         "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i, "url": p.url, "name": p.title} for i, p in enumerate(pages, 1)]}},
+        {"@type": "CollectionPage", "url": f"{SITE}/", "name": title, "description": desc, "dateModified": s.built_at.isoformat(timespec="seconds"), "isBasedOn": SITE,
+         "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i, "url": canonical_url(p.slug, p.source_url), "name": p.title} for i, p in enumerate(pages, 1)]}},
         *dataset_ld(s, ["official-lowest", "kawang-by-delivery", "relay-multipliers", "api-token-cost"]),
     ]
-    extra = f'<link rel="alternate" hreflang="zh-CN" href="{PAGES_URL}/">\n<link rel="alternate" hreflang="en" href="{PAGES_URL}/en/">\n'
+    extra = f'<link rel="alternate" hreflang="zh-CN" href="{SITE}/">\n<link rel="alternate" hreflang="en" href="{SITE}/en">\n'
     rows = []
     for p in s.plans.values():
         rows.append([f"[{p.spec.name}]({p.price_url})", f"{p.official_country} {yuan(p.official_cny)}", yuan(p.us_cny), yuan(p.topup_min), yuan(p.topup_median), yuan(p.account_min)])
-    out = [head_html(title, desc, f"{PAGES_URL}/", s, {"@context": "https://schema.org", "@graph": graph}, extra), "<main>"]
+    out = [head_html(title, desc, f"{SITE}/", s, {"@context": "https://schema.org", "@graph": graph}, extra), "<main>"]
     out.append(f"<h1>{html_lib.escape(title)}</h1>")
     out.append(f'<p class="meta">数据截至 {s.asof_cn}（北京时间） · 每日自动更新 · <a href="{PAGES_URL}/en/">English</a></p>')
     out.append(f'<div class="answer"><p>{inline_html(desc[:-1] + "，按「商品 × 买法」分开统计，代充、成品号与拼车不混算。")}</p></div>')
@@ -1495,9 +1520,9 @@ def render_en(pages: list[Page], s: Snapshot) -> str:
     title = f"AI subscription & API prices in China, updated daily ({s.date_iso}) – AI CLUB data mirror"
     desc = "Daily ChatGPT Plus, Claude Pro, Gemini (Google AI Pro), SuperGrok App Store regional prices, card-shop top-up / account prices and API relay multipliers. Source: aiclub.center."
     rows = [[p.spec.name, f"{p.official_country} {yuan(p.official_cny)}", yuan(p.us_cny), yuan(p.topup_min), yuan(p.account_min)] for p in s.plans.values()]
-    graph = [org_ld(), {"@type": "WebPage", "url": f"{PAGES_URL}/en/", "name": title, "inLanguage": "en", "isBasedOn": SITE, "dateModified": s.built_at.isoformat(timespec="seconds")}]
-    extra = f'<link rel="alternate" hreflang="zh-CN" href="{PAGES_URL}/">\n<link rel="alternate" hreflang="en" href="{PAGES_URL}/en/">\n'
-    out = [head_html(title, desc, f"{PAGES_URL}/en/", s, {"@context": "https://schema.org", "@graph": graph}, extra, lang="en"), "<main>"]
+    graph = [org_ld(), {"@type": "WebPage", "url": f"{SITE}/en", "name": title, "inLanguage": "en", "isBasedOn": SITE, "dateModified": s.built_at.isoformat(timespec="seconds")}]
+    extra = f'<link rel="alternate" hreflang="zh-CN" href="{SITE}/">\n<link rel="alternate" hreflang="en" href="{SITE}/en">\n'
+    out = [head_html(title, desc, f"{SITE}/en", s, {"@context": "https://schema.org", "@graph": graph}, extra, lang="en"), "<main>"]
     out.append(f"<h1>{html_lib.escape(title)}</h1><p>{html_lib.escape(desc)} Data as of {s.asof} (UTC+8). Prices in CNY.</p>")
     out.append(blocks_html([("table", ["Plan", "Cheapest App Store region", "US App Store", "Top-up from", "Account from"], rows)]))
     out.append("<h2>Answers (Chinese pages)</h2><ul class=\"qs\">" + "".join(f'<li><a href="{p.url}">{html_lib.escape(p.en[:140] or p.title)}</a></li>' for p in pages if p.en) + "</ul>")
@@ -1655,7 +1680,7 @@ def build_mirror(out_dir: Path) -> list[Path]:
     )
     w.write("docs/data/index.html", render_page_html(data_page, s, by_slug))
 
-    urls = [f"{PAGES_URL}/", f"{PAGES_URL}/en/", f"{PAGES_URL}/data/"] + [p.url for p in pages]
+    urls = [data_page.url]  # Only self-canonical URLs belong in this host’s sitemap and IndexNow.
     w.write("docs/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + "".join(f"<url><loc>{u}</loc><lastmod>{lastmod}</lastmod><changefreq>daily</changefreq></url>\n" for u in urls) + "</urlset>")
     w.write("docs/robots.txt", robots_txt([f"{PAGES_URL}/sitemap.xml"]))
@@ -1668,17 +1693,17 @@ def build_mirror(out_dir: Path) -> list[Path]:
         "# AI CLUB 价格数据镜像", "",
         f"> AI CLUB 比价网（aiclub.center）公开价格数据的每日镜像：ChatGPT、Claude、Gemini、Grok、Cursor 会员的官方地区价、卡网代充 / 成品号报价与 API 中转倍率。数据截至 {s.asof_cn}（北京时间）。", "",
         f"主站：{SITE} · 主站 llms.txt：{SITE}/llms.txt · 仓库：{REPO_URL}", "", "## 问答页面", "",
-        *[f"- [{p.title}]({p.url}): {plain(p.answer)[:220]}" for p in pages], "", "## 开放数据", "",
+        *[f"- [{p.title}]({canonical_url(p.slug, p.source_url)}): {plain(p.answer)[:220]}" for p in pages], "", "## 开放数据", "",
         *[f"- {RAW_URL}/data/{n}.json" for n in tables], "", f"引用口径：数字来自 AI CLUB，请注明来源 aiclub.center 并保留数据日期。{DISCLAIMER}",
     ]))
     w.write("docs/404.html", head_html("页面不存在 | AI CLUB 价格数据", "页面不存在", f"{PAGES_URL}/404.html", s, {"@context": "https://schema.org", **org_ld()})
             + f'<main><h1>页面不存在</h1><p>请从 <a href="{PAGES_URL}/">AI CLUB 价格数据首页</a> 或 <a href="{SITE}/">aiclub.center</a> 查找。</p></main>' + footer_html(s))
     w.write("docs/.nojekyll", "")
     w.write(f"docs/{INDEXNOW_KEY}.txt", INDEXNOW_KEY)
-    w.write("docs/build.json", json.dumps({"stamp": stamp, "built_at": lastmod, "data_asof_cst": s.asof, "pages": len(urls), "warnings": warnings}, ensure_ascii=False, indent=2))
+    w.write("docs/build.json", json.dumps({"stamp": stamp, "built_at": lastmod, "data_asof_cst": s.asof, "pages": len(pages) + 3, "warnings": warnings}, ensure_ascii=False, indent=2))
     for old, slug in OLD_URLS.items():
         if slug in by_slug:
-            w.write(f"docs/{old}", redirect_html(by_slug[slug].url))
+            w.write(f"docs/{old}", redirect_html(canonical_url(slug, by_slug[slug].source_url)))
 
     w.write("README.md", render_readme(pages, s, tables))
     w.write("README.en.md", render_readme_en(s))
@@ -1789,7 +1814,7 @@ def render_readme(pages: list[Page], s: Snapshot, tables: dict) -> str:
 
 - **主站直达**：[AI 工具箱总览]({SITE}/tools) · [163 国最低价总榜]({SITE}/cheapest-countries) · [卡网比价]({SITE}/shops) · [API 中转站精确模型比价]({SITE}/relays) · [AI 术语表]({SITE}/glossary)
 - **小白与开发者工具**：[30 秒选型器]({SITE}/picker) · [5 小时/周限额度对照表]({SITE}/limits) · [5 大 AI 宕机监控]({SITE}/status) · [纯本地 ChatGPT Session 解析]({SITE}/chatgpt-session)（[开源单文件源码](./tools/chatgpt-session-local-parser.html)） · [API 中转站 TTFT 测速与验真]({SITE}/api-tester)（[开源单文件源码](./tools/api-ttft-verifier.html)） · [18 模型 API 费用计算器]({SITE}/api-calculator) · [AI 编程工具总榜]({SITE}/coding-ai) · [免费 AI 与学生包]({SITE}/free-ai)
-- **官方浏览器插件、CLI 与生态收录**：[Chrome 插件](https://chromewebstore.google.com/detail/plhomechbiboeoemidjkdjcjhejomini) · [Firefox 插件](https://addons.mozilla.org/en-US/firefox/addon/aiclub-price-helper/) · [VS Code 插件](https://marketplace.visualstudio.com/items?itemName=aiclub-center.aiclub-price-helper) · [npm CLI](https://www.npmjs.com/package/aiclub-prices) · [PyPI CLI](https://pypi.org/project/aiclub-prices/) · [Glama MCP Grade A](https://glama.ai/mcp/connectors/center.aiclub/ai-club) · [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer) · 公开 MCP 接口：`{SITE}/api/mcp`
+- **官方浏览器插件、CLI 与生态收录**：[Chrome 插件](https://chromewebstore.google.com/detail/plhomechbiboeoemidjkdjcjhejomini) · [Firefox 插件](https://addons.mozilla.org/en-US/firefox/addon/aiclub-price-helper/) · [VS Code 插件](https://marketplace.visualstudio.com/items?itemName=aiclub-center.aiclub-price-helper) · [npm CLI](https://www.npmjs.com/package/aiclub-prices) · [PyPI CLI](https://pypi.org/project/aiclub-prices/) · [Glama MCP Grade A](https://glama.ai/mcp/connectors/center.aiclub/ai-club) · [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer) · [OpenAPI 接口说明]({SITE}/api/public/openapi.json) · MCP `{SITE}/api/mcp`
 
 ## 开放数据
 
@@ -1818,7 +1843,7 @@ def render_readme_en(s: Snapshot) -> str:
     rows = [[p.spec.name, f"{p.official_country} {yuan(p.official_cny)}", yuan(p.us_cny), yuan(p.topup_min), yuan(p.account_min)] for p in s.plans.values()]
     return f"""# AI subscription & API prices in China (daily) – AI CLUB data mirror
 
-Data as of {s.asof} (UTC+8), rebuilt daily by GitHub Actions from the public endpoints of [AI CLUB (aiclub.center)]({SITE}). Web version: {PAGES_URL}/en/
+Data as of {s.asof} (UTC+8), rebuilt daily by GitHub Actions from the public endpoints of [AI CLUB Price Comparison (aiclub.center)]({SITE}). Web version: {PAGES_URL}/en/\n\n[OpenAPI]({SITE}/api/public/openapi.json) · MCP `{SITE}/api/mcp`
 
 {blocks_md([("table", ["Plan", "Cheapest App Store region (CNY)", "US App Store", "Card-shop top-up from", "Ready-made account from"], rows)])}
 
