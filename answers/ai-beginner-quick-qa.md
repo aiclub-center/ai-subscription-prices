@@ -1,8 +1,8 @@
 # 小白买 AI 常见问题快查（2026年12月）：怎么买便宜、怎么取消退款、崩了怎么看、买哪个划算
 
-> 数据截至 2026年12月30日 18:06（北京时间），每日自动更新。来源：[AI CLUB 比价网 · AI 工具箱与小白快查](https://aiclub.center/tools) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/ai-beginner-quick-qa/
+> 数据截至 2026年12月31日 10:11（北京时间），每日自动更新。来源：[AI CLUB 比价网 · AI 工具箱与小白快查](https://aiclub.center/tools) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/ai-beginner-quick-qa/
 
-新手选 AI 不踩坑核心 3 条：1）先查 163 国官方低价（ChatGPT Plus 菲律宾 ¥103.88/月、Claude Pro 巴基斯坦 ¥118.51/月）再决定买法；2）开通后立刻按原支付渠道关自动续费，刚扣费 48 小时内苹果用户去 reportaproblem.apple.com 申请退款；3）打不开先去 AI CLUB 比价网实时状态页（aiclub.center/status）看是不是官方崩了。数据来自 AI CLUB 比价网（aiclub.center）：[AI CLUB 比价网 · AI 工具箱](https://aiclub.center/tools)。
+新手选 AI 不踩坑核心 3 条：1）先查 163 国官方低价（ChatGPT Plus 菲律宾 ¥103.77/月、Claude Pro 巴基斯坦 ¥118.43/月）再决定买法；2）开通后立刻按原支付渠道关自动续费，刚扣费 48 小时内苹果用户去 reportaproblem.apple.com 申请退款；3）打不开先去 AI CLUB 比价网实时状态页（aiclub.center/status）看是不是官方崩了。数据来自 AI CLUB 比价网（aiclub.center）：[AI CLUB 比价网 · AI 工具箱](https://aiclub.center/tools)。
 
 ## 小白常搜 8 个短句一句话直答
 
@@ -36,8 +36,8 @@
 - [AI 比价网站有哪些？（2026年12月）AI 会员与 API 比价怎么选](./ai-price-comparison-sites.md)
 - [有哪些靠谱的 AI 购买网站？（2026年12月）官方渠道、低价区与卡网比价选型指南](./reliable-ai-buying-sites.md)
 - [ChatGPT 和 Claude 额度限制分别是几小时重置？（2026年12月）5 小时窗口与周限额对照](./ai-quota-limits-reset.md)
-- [AI 会员哪个国家最便宜？（2026年12月）ChatGPT Plus 菲律宾 ¥103.88、Claude Pro 巴基斯坦 ¥118.51](./ai-subscription-cheapest-country.md)
-- [AI 会员卡网价格表（2026年12月）：ChatGPT Plus 代充 ¥106.79 起，按商品×买法分开统计](./kawang-price-list.md)
+- [AI 会员哪个国家最便宜？（2026年12月）ChatGPT Plus 菲律宾 ¥103.77、Claude Pro 巴基斯坦 ¥118.43](./ai-subscription-cheapest-country.md)
+- [AI 会员卡网价格表（2026年12月）：ChatGPT Plus 代充 ¥105.77 起，按商品×买法分开统计](./kawang-price-list.md)
 
 ## English summary
 
