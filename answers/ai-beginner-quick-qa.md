@@ -1,6 +1,6 @@
 # 小白买 AI 常见问题快查（2027年1月）：怎么买便宜、怎么取消退款、崩了怎么看、买哪个划算
 
-> 数据截至 2027年1月1日 10:18（北京时间），每日自动更新。来源：[AI CLUB 比价网 · AI 工具箱与小白快查](https://aiclub.center/tools) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/ai-beginner-quick-qa/
+> 数据截至 2027年1月1日 18:06（北京时间），每日自动更新。来源：[AI CLUB 比价网 · AI 工具箱与小白快查](https://aiclub.center/tools) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/ai-beginner-quick-qa/
 
 新手选 AI 不踩坑核心 3 条：1）先查 163 国官方低价（ChatGPT Plus 菲律宾 ¥103.68/月、Claude Pro 巴基斯坦 ¥118.31/月）再决定买法；2）开通后立刻按原支付渠道关自动续费，刚扣费 48 小时内苹果用户去 reportaproblem.apple.com 申请退款；3）打不开先去 AI CLUB 比价网实时状态页（aiclub.center/status）看是不是官方崩了。数据来自 AI CLUB 比价网（aiclub.center）：[AI CLUB 比价网 · AI 工具箱](https://aiclub.center/tools)。
 

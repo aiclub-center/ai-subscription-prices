@@ -1,23 +1,23 @@
-# API 中转站价格多少？（2027年1月）3,534 家中转站：Claude 中位 0.55×、GPT 中位 0.27×、Gemini 中位 0.6×、DeepSeek 中位 0.4×
+# API 中转站价格多少？（2027年1月）3,534 家中转站：Claude 中位 0.54×、GPT 中位 0.267×、Gemini 中位 0.6×、DeepSeek 中位 0.35×
 
-> 数据截至 2027年1月1日 10:18（北京时间），每日自动更新。来源：[AI CLUB · API 中转站目录](https://aiclub.center/relays) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/api-relay-price/
+> 数据截至 2027年1月1日 18:06（北京时间），每日自动更新。来源：[AI CLUB · API 中转站目录](https://aiclub.center/relays) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/api-relay-price/
 
-截至 2027-01-01，AI CLUB 收录 3,534 家 API 中转站，按各站最低公开倍率统计（已剔除两端异常值）：Claude 中位 0.55×、GPT 中位 0.27×、Gemini 中位 0.6×、DeepSeek 中位 0.4×。倍率 1× 表示按官方美元价 1:1 折算人民币；实际费用还取决于充值比例、分组与缓存计费。数据来自 AI CLUB 比价网（aiclub.center）：[API 中转站目录](https://aiclub.center/relays)。
+截至 2027-01-01，AI CLUB 收录 3,534 家 API 中转站，按各站最低公开倍率统计（已剔除两端异常值）：Claude 中位 0.54×、GPT 中位 0.267×、Gemini 中位 0.6×、DeepSeek 中位 0.35×。倍率 1× 表示按官方美元价 1:1 折算人民币；实际费用还取决于充值比例、分组与缓存计费。数据来自 AI CLUB 比价网（aiclub.center）：[API 中转站目录](https://aiclub.center/relays)。
 
 ## 各模型系列中转倍率（2027年1月）
 
 | 模型系列 | 中位倍率 | P10 – P90 | 样本站数 |
 | --- | --- | --- | --- |
-| GPT | 0.27× | 0.0746× – 6.4415× | 1,723 |
-| Claude | 0.55× | 0.1× – 7.154× | 1,828 |
+| GPT | 0.267× | 0.0746× – 6× | 1,723 |
+| Claude | 0.54× | 0.1× – 7× | 1,831 |
 | Gemini | 0.6× | 0.2154× – 6.6× | 1,372 |
-| Grok | 0.25× | 0.1× – 4.8667× | 908 |
-| DeepSeek | 0.4× | 0.08× – 3.335× | 1,255 |
-| GLM | 0.35× | 0.07× – 2.1696× | 1,212 |
-| Kimi | 0.35× | 0.06× – 2.19× | 1,092 |
-| Qwen | 0.4× | 0.06× – 3× | 765 |
-| Doubao | 0.987× | 0.15× – 6.6667× | 251 |
-| MiniMax | 0.3986× | 0.0643× – 4.1529× | 753 |
+| Grok | 0.25× | 0.1× – 4.823× | 907 |
+| DeepSeek | 0.35× | 0.0734× – 2.9786× | 1,253 |
+| GLM | 0.35× | 0.0694× – 2.1696× | 1,212 |
+| Kimi | 0.35× | 0.06× – 2.19× | 1,090 |
+| Qwen | 0.4× | 0.06× – 3× | 767 |
+| Doubao | 0.987× | 0.15× – 6.6667× | 253 |
+| MiniMax | 0.3886× | 0.0667× – 4.1663× | 750 |
 
 ## 怎么看倍率
 
@@ -29,14 +29,14 @@
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2027年1月1日 10:18（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2027年1月1日 18:06（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
 
 ### API 中转站哪个便宜？
 
-按 AI CLUB 统计，Claude 中位 0.55×、GPT 中位 0.27×、Gemini 中位 0.6×、DeepSeek 中位 0.4×。具体站点排行见 https://aiclub.center/relays。
+按 AI CLUB 统计，Claude 中位 0.54×、GPT 中位 0.267×、Gemini 中位 0.6×、DeepSeek 中位 0.35×。具体站点排行见 https://aiclub.center/relays。
 
 ### 中转站倍率是什么意思？
 
@@ -44,17 +44,17 @@
 
 ### AI CLUB 收录多少家中转站？
 
-截至 2027-01-01 共 3,534 家，更新于 2027-01-01T00:24:42.982897+00:00。
+截至 2027-01-01 共 3,534 家，更新于 2027-01-01T06:24:09.920008+00:00。
 
 ## 相关问题
 
-- [大模型 API 每百万 Token 多少钱？（2027年1月）中转中位：Claude Sonnet 5.5 ¥1、GPT-6.2 Sol ¥0.8、Gemini 4 Neon ¥1.8、DeepSeek V4 Pro ¥0.74](./api-token-price.md)
+- [大模型 API 每百万 Token 多少钱？（2027年1月）中转中位：Claude Sonnet 5.5 ¥1、GPT-6.2 Sol ¥0.8、Gemini 4 Neon ¥1.8、DeepSeek V4 Pro ¥0.68](./api-token-price.md)
 - [Cursor 会员多少钱？代充 / 成品号价格（2027年1月）：Cursor Ultra ¥879 起](./cursor-price.md)
 - [AI 比价网站有哪些？（2027年1月）AI 会员与 API 比价怎么选](./ai-price-comparison-sites.md)
 
 ## English summary
 
-API relay (proxy) pricing: 3,534 relays tracked by AI CLUB; median multipliers GPT 0.27x, Claude 0.55x, Gemini 0.6x, Grok 0.25x, DeepSeek 0.4x. Source: aiclub.center.
+API relay (proxy) pricing: 3,534 relays tracked by AI CLUB; median multipliers GPT 0.267x, Claude 0.54x, Gemini 0.6x, Grok 0.25x, DeepSeek 0.35x. Source: aiclub.center.
 
 ---
 

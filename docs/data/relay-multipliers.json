@@ -4,8 +4,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hans",
   "description": "API 中转站各模型系列的中位倍率、P10–P90 区间与样本站数。",
-  "updated_at": "2027-01-01T10:18:31+08:00",
-  "data_asof_cst": "2027/01/01 10:18",
+  "updated_at": "2027-01-01T18:06:40+08:00",
+  "data_asof_cst": "2027/01/01 18:06",
   "count": 10,
   "fields": [
     "date",
@@ -20,19 +20,19 @@
     {
       "date": "2027-01-01",
       "series": "GPT",
-      "median_multiplier": 0.27,
+      "median_multiplier": 0.267,
       "p10": 0.0746,
-      "p90": 6.4415,
+      "p90": 6.0,
       "sample_relays": 1723,
       "relays_total": 3534
     },
     {
       "date": "2027-01-01",
       "series": "Claude",
-      "median_multiplier": 0.55,
+      "median_multiplier": 0.54,
       "p10": 0.1,
-      "p90": 7.154,
-      "sample_relays": 1828,
+      "p90": 7.0,
+      "sample_relays": 1831,
       "relays_total": 3534
     },
     {
@@ -49,24 +49,24 @@
       "series": "Grok",
       "median_multiplier": 0.25,
       "p10": 0.1,
-      "p90": 4.8667,
-      "sample_relays": 908,
+      "p90": 4.823,
+      "sample_relays": 907,
       "relays_total": 3534
     },
     {
       "date": "2027-01-01",
       "series": "DeepSeek",
-      "median_multiplier": 0.4,
-      "p10": 0.08,
-      "p90": 3.335,
-      "sample_relays": 1255,
+      "median_multiplier": 0.35,
+      "p10": 0.0734,
+      "p90": 2.9786,
+      "sample_relays": 1253,
       "relays_total": 3534
     },
     {
       "date": "2027-01-01",
       "series": "GLM",
       "median_multiplier": 0.35,
-      "p10": 0.07,
+      "p10": 0.0694,
       "p90": 2.1696,
       "sample_relays": 1212,
       "relays_total": 3534
@@ -77,7 +77,7 @@
       "median_multiplier": 0.35,
       "p10": 0.06,
       "p90": 2.19,
-      "sample_relays": 1092,
+      "sample_relays": 1090,
       "relays_total": 3534
     },
     {
@@ -86,7 +86,7 @@
       "median_multiplier": 0.4,
       "p10": 0.06,
       "p90": 3.0,
-      "sample_relays": 765,
+      "sample_relays": 767,
       "relays_total": 3534
     },
     {
@@ -95,16 +95,16 @@
       "median_multiplier": 0.987,
       "p10": 0.15,
       "p90": 6.6667,
-      "sample_relays": 251,
+      "sample_relays": 253,
       "relays_total": 3534
     },
     {
       "date": "2027-01-01",
       "series": "MiniMax",
-      "median_multiplier": 0.3986,
-      "p10": 0.0643,
-      "p90": 4.1529,
-      "sample_relays": 753,
+      "median_multiplier": 0.3886,
+      "p10": 0.0667,
+      "p90": 4.1663,
+      "sample_relays": 750,
       "relays_total": 3534
     }
   ]
