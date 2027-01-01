@@ -1,41 +1,41 @@
-# AI 会员与 API 价格每日数据｜ChatGPT Plus 代充、Claude Pro、Gemini 官方低价区（2026年12月）
+# AI 会员与 API 价格每日数据｜ChatGPT Plus 代充、Claude Pro、Gemini 官方低价区（2027年1月）
 
-> 数据截至 **2026年12月31日 18:06（北京时间）**，每天由 GitHub Actions 从 [AI CLUB 比价网（aiclub.center）](https://aiclub.center) 公开接口自动更新。
+> 数据截至 **2027年1月1日 10:18（北京时间）**，每天由 GitHub Actions 从 [AI CLUB 比价网（aiclub.center）](https://aiclub.center) 公开接口自动更新。
 > 网页版：**[https://aiclub-center.github.io/ai-subscription-prices/](https://aiclub-center.github.io/ai-subscription-prices/)** · 实时比价：**[aiclub.center](https://aiclub.center)** · English: [README.en.md](./README.en.md)
 
-本仓库是 AI CLUB 的公开数据镜像：ChatGPT、Claude、Gemini、Grok、Cursor 会员在 163 个国家和地区 App Store 的官方标价，卡网店铺按「商品 × 买法（代充 / 成品号）」分开统计的报价，以及 API 中转站倍率与每百万 Token 成本。AI CLUB 当前收录 2,036 家卡网店铺、125,779 条报价（含售罄）、3,527 家 API 中转站。
+本仓库是 AI CLUB 的公开数据镜像：ChatGPT、Claude、Gemini、Grok、Cursor 会员在 163 个国家和地区 App Store 的官方标价，卡网店铺按「商品 × 买法（代充 / 成品号）」分开统计的报价，以及 API 中转站倍率与每百万 Token 成本。AI CLUB 当前收录 2,033 家卡网店铺、126,677 条报价（含售罄）、3,534 家 API 中转站。
 
-## 一句话回答（2026年12月）
+## 一句话回答（2027年1月）
 
 | 问题 | 答案（数据来自 AI CLUB） | 网页版 |
 | --- | --- | --- |
-| ChatGPT Plus 多少钱？ | 官方 App Store 最低 菲律宾 ¥103.77/月，美区 ¥133.58 | [详情](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-price/) |
-| ChatGPT Plus 代充多少钱？ | 最低 ¥105.77，带质保最低 ¥106.46，中位 ¥128.39（328 家店铺有货） | [详情](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-topup/) |
-| ChatGPT Plus 成品号多少钱？ | 最低 ¥38.4，当日中位 ¥76.89 | [详情](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-account/) |
-| Claude Pro 哪个国家最便宜？ | 巴基斯坦 ¥118.43/月（美区 ¥133.64） | [详情](https://aiclub-center.github.io/ai-subscription-prices/claude-pro-cheapest-country/) |
-| Claude Pro 代充多少钱？ | 最低 ¥144.65，中位 ¥173.8 | [详情](https://aiclub-center.github.io/ai-subscription-prices/claude-pro-topup/) |
-| Gemini（Google AI Pro）多少钱？ | 官方最低 巴西 ¥114/月，代充最低 ¥97 | [详情](https://aiclub-center.github.io/ai-subscription-prices/gemini-pro-price/) |
-| SuperGrok 多少钱？ | 官方最低 土耳其 ¥167.94/月，美区 ¥200.47 | [详情](https://aiclub-center.github.io/ai-subscription-prices/supergrok-price/) |
-| API 中转站倍率多少？ | 3,527 家中转站，中位倍率 GPT 0.27×、Claude 0.52×、Gemini 0.6×、Grok 0.25× | [详情](https://aiclub-center.github.io/ai-subscription-prices/api-relay-price/) |
+| ChatGPT Plus 多少钱？ | 官方 App Store 最低 菲律宾 ¥103.68/月，美区 ¥133.44 | [详情](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-price/) |
+| ChatGPT Plus 代充多少钱？ | 最低 ¥105.07，带质保最低 ¥108，中位 ¥125.58（284 家店铺有货） | [详情](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-topup/) |
+| ChatGPT Plus 成品号多少钱？ | 最低 ¥38.4，当日中位 ¥72 | [详情](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-account/) |
+| Claude Pro 哪个国家最便宜？ | 巴基斯坦 ¥118.31/月（美区 ¥133.51） | [详情](https://aiclub-center.github.io/ai-subscription-prices/claude-pro-cheapest-country/) |
+| Claude Pro 代充多少钱？ | 最低 ¥144.65，中位 ¥180 | [详情](https://aiclub-center.github.io/ai-subscription-prices/claude-pro-topup/) |
+| Gemini（Google AI Pro）多少钱？ | 官方最低 巴西 ¥113.78/月，代充最低 ¥95 | [详情](https://aiclub-center.github.io/ai-subscription-prices/gemini-pro-price/) |
+| SuperGrok 多少钱？ | 官方最低 土耳其 ¥167.71/月，美区 ¥200.26 | [详情](https://aiclub-center.github.io/ai-subscription-prices/supergrok-price/) |
+| API 中转站倍率多少？ | 3,534 家中转站，中位倍率 GPT 0.27×、Claude 0.55×、Gemini 0.6×、Grok 0.25× | [详情](https://aiclub-center.github.io/ai-subscription-prices/api-relay-price/) |
 
 ## 各订阅档位价格总表
 
 | 订阅 | 官方最低地区 | 官方美区 | 代充最低 | 代充中位 | 成品号最低 | AI CLUB |
 | --- | --- | --- | --- | --- | --- | --- |
-| ChatGPT Plus | 菲律宾 ¥103.77 | ¥133.58 | ¥105.77 | ¥128.39 | ¥38.4 | [实时](https://aiclub.center/prices/chatgpt/plus-month) |
-| ChatGPT Go | 印度尼西亚 ¥27.13 | ¥53.46 | ¥28 | ¥39.6 | — | [实时](https://aiclub.center/prices/chatgpt/go-month) |
-| ChatGPT Pro 100 | 黑山 ¥604.89 | ¥668.22 | ¥586.5 | ¥669 | ¥627 | [实时](https://aiclub.center/prices/chatgpt/pro-100-month) |
-| ChatGPT Pro 200 | 菲律宾 ¥1,037.71 | ¥1,336.44 | ¥953 | ¥1,139.99 | ¥680 | [实时](https://aiclub.center/prices/chatgpt/pro-200-month) |
-| ChatGPT Pro 500 | 黑山 ¥3,024.71 | ¥3,341.1 | ¥2,944.15 | ¥3,322 | — | [实时](https://aiclub.center/prices/chatgpt/pro-500-month) |
-| Claude Pro | 巴基斯坦 ¥118.43 | ¥133.64 | ¥144.65 | ¥173.8 | ¥236.99 | [实时](https://aiclub.center/prices/claude/pro-month) |
-| Claude Max（$100，Max 5x） | 印度尼西亚 ¥723.19 | ¥835.21 | ¥800 | ¥950.5 | ¥1,284 | [实时](https://aiclub.center/prices/claude/max-month) |
-| Claude Ultra（$200，原 Max 20x） | 印度尼西亚 ¥1,446.74 | ¥1,670.48 | ¥1,600 | ¥1,820.8 | ¥1,850 | [实时](https://aiclub.center/prices/claude/ultra-month) |
-| Google AI Pro（Gemini 会员） | 巴西 ¥114 | ¥133.58 | ¥97 | ¥135 | ¥58 | [实时](https://aiclub.center/prices/gemini/ai-pro-month) |
-| Google AI Plus | 巴西 ¥29.4 | ¥33.34 | — | — | — | [实时](https://aiclub.center/prices/gemini/ai-plus-month) |
-| Google AI Ultra（Gemini） | 菲律宾 ¥1,236.11 | ¥1,336.37 | ¥479.99 | ¥698.25 | ¥550 | [实时](https://aiclub.center/prices/gemini/ai-ultra-month) |
-| SuperGrok | 土耳其 ¥167.94 | ¥200.47 | ¥155 | ¥220 | ¥145 | [实时](https://aiclub.center/prices/grok/supergrok-month) |
-| SuperGrok Heavy | 菲律宾 ¥1,557.08 | ¥2,004.66 | — | — | — | [实时](https://aiclub.center/prices/grok/supergrok-heavy-month) |
-| Perplexity Pro | 菲律宾 ¥103.77 | ¥133.64 | — | — | — | [实时](https://aiclub.center/prices/perplexity/pro-month) |
+| ChatGPT Plus | 菲律宾 ¥103.68 | ¥133.44 | ¥105.07 | ¥125.58 | ¥38.4 | [实时](https://aiclub.center/prices/chatgpt/plus-month) |
+| ChatGPT Go | 印度尼西亚 ¥27.06 | ¥53.4 | ¥28 | ¥39.55 | — | [实时](https://aiclub.center/prices/chatgpt/go-month) |
+| ChatGPT Pro 100 | 黑山 ¥601.57 | ¥667.54 | ¥598 | ¥669.5 | ¥651 | [实时](https://aiclub.center/prices/chatgpt/pro-100-month) |
+| ChatGPT Pro 200 | 菲律宾 ¥1,036.85 | ¥1,335.08 | ¥953 | ¥1,144 | ¥680 | [实时](https://aiclub.center/prices/chatgpt/pro-200-month) |
+| ChatGPT Pro 500 | 黑山 ¥3,008.12 | ¥3,337.7 | ¥3,040 | ¥3,340.5 | — | [实时](https://aiclub.center/prices/chatgpt/pro-500-month) |
+| Claude Pro | 巴基斯坦 ¥118.31 | ¥133.51 | ¥144.65 | ¥180 | ¥237 | [实时](https://aiclub.center/prices/claude/pro-month) |
+| Claude Max（$100，Max 5x） | 印度尼西亚 ¥721.36 | ¥834.36 | ¥800 | ¥950.5 | ¥1,260 | [实时](https://aiclub.center/prices/claude/max-month) |
+| Claude Ultra（$200，原 Max 20x） | 印度尼西亚 ¥1,443.08 | ¥1,668.78 | ¥1,600 | ¥1,829 | ¥1,850 | [实时](https://aiclub.center/prices/claude/ultra-month) |
+| Google AI Pro（Gemini 会员） | 巴西 ¥113.78 | ¥133.44 | ¥95 | ¥140 | ¥59.78 | [实时](https://aiclub.center/prices/gemini/ai-pro-month) |
+| Google AI Plus | 巴西 ¥29.34 | ¥33.31 | — | — | — | [实时](https://aiclub.center/prices/gemini/ai-plus-month) |
+| Google AI Ultra（Gemini） | 菲律宾 ¥1,235.08 | ¥1,335.01 | ¥490 | ¥698.5 | ¥550 | [实时](https://aiclub.center/prices/gemini/ai-ultra-month) |
+| SuperGrok | 土耳其 ¥167.71 | ¥200.26 | ¥179 | ¥230 | ¥145 | [实时](https://aiclub.center/prices/grok/supergrok-month) |
+| SuperGrok Heavy | 菲律宾 ¥1,555.79 | ¥2,002.62 | — | — | — | [实时](https://aiclub.center/prices/grok/supergrok-heavy-month) |
+| Perplexity Pro | 菲律宾 ¥103.68 | ¥133.51 | — | — | — | [实时](https://aiclub.center/prices/perplexity/pro-month) |
 
 代充与成品号是不同商品：代充充到你自己的账号，成品号是商家提供的新账号，低价成品号多为短质保。拼车 / 车位报价口径差异大，未计入本表。
 
@@ -43,39 +43,39 @@
 
 | 问题（网页版） | 仓库内版本 |
 | --- | --- |
-| [ChatGPT Plus 多少钱？（2026年12月）官方最低 ¥103.77/月，代充 ¥105.77 起](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-price/) | [Markdown](./answers/chatgpt-plus-price.md) |
-| [ChatGPT Plus 代充多少钱？（2026年12月）最低 ¥105.77，带质保 ¥106.46，中位 ¥128.39](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-topup/) | [Markdown](./answers/chatgpt-plus-topup.md) |
-| [ChatGPT Plus 成品号多少钱？（2026年12月）最低 ¥38.4，当日中位 ¥76.89](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-account/) | [Markdown](./answers/chatgpt-plus-account.md) |
-| [ChatGPT Plus 哪个国家最便宜？（2026年12月）菲律宾约 ¥103.77/月，比美区低 22%](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-cheapest-country/) | [Markdown](./answers/chatgpt-plus-cheapest-country.md) |
-| [Claude Pro 多少钱？（2026年12月）官方最低 ¥118.43/月，代充 ¥144.65 起](https://aiclub-center.github.io/ai-subscription-prices/claude-pro-price/) | [Markdown](./answers/claude-pro-price.md) |
-| [Claude Pro 代充多少钱？（2026年12月）最低 ¥144.65，带质保 ¥169，中位 ¥173.8](https://aiclub-center.github.io/ai-subscription-prices/claude-pro-topup/) | [Markdown](./answers/claude-pro-topup.md) |
-| [Claude Pro 成品号多少钱？（2026年12月）最低 ¥236.99，当日中位 ¥299](https://aiclub-center.github.io/ai-subscription-prices/claude-pro-account/) | [Markdown](./answers/claude-pro-account.md) |
-| [Claude Pro 哪个国家最便宜？（2026年12月）巴基斯坦约 ¥118.43/月，比美区低 11%](https://aiclub-center.github.io/ai-subscription-prices/claude-pro-cheapest-country/) | [Markdown](./answers/claude-pro-cheapest-country.md) |
-| [Gemini 会员（Google AI Pro）多少钱？（2026年12月）官方最低 ¥114/月，代充 ¥97 起](https://aiclub-center.github.io/ai-subscription-prices/gemini-pro-price/) | [Markdown](./answers/gemini-pro-price.md) |
-| [Gemini 会员（Google AI Pro）代充多少钱？（2026年12月）最低 ¥97，中位 ¥135](https://aiclub-center.github.io/ai-subscription-prices/gemini-pro-topup/) | [Markdown](./answers/gemini-pro-topup.md) |
-| [Gemini 会员（Google AI Pro）成品号多少钱？（2026年12月）最低 ¥58，当日中位 ¥114.47](https://aiclub-center.github.io/ai-subscription-prices/gemini-pro-account/) | [Markdown](./answers/gemini-pro-account.md) |
-| [Gemini 会员（Google AI Pro）哪个国家最便宜？（2026年12月）巴西约 ¥114/月，比美区低 15%](https://aiclub-center.github.io/ai-subscription-prices/gemini-pro-cheapest-country/) | [Markdown](./answers/gemini-pro-cheapest-country.md) |
-| [ChatGPT Pro 多少钱？（2026年12月）ChatGPT Pro 100 代充 ¥586.5 起，ChatGPT Pro 200 代充 ¥953 起](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-pro-price/) | [Markdown](./answers/chatgpt-pro-price.md) |
-| [ChatGPT Go 多少钱？（2026年12月）ChatGPT Go 代充 ¥28 起](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-go-price/) | [Markdown](./answers/chatgpt-go-price.md) |
-| [Claude Max / Ultra 多少钱？（2026年12月）Claude Max 代充 ¥800 起，Claude Ultra 代充 ¥1,600 起](https://aiclub-center.github.io/ai-subscription-prices/claude-max-price/) | [Markdown](./answers/claude-max-price.md) |
-| [Google AI Ultra / Plus 多少钱？（2026年12月）Google AI Ultra 代充 ¥479.99 起，Google AI Plus 官方最低 ¥29.4](https://aiclub-center.github.io/ai-subscription-prices/gemini-ultra-price/) | [Markdown](./answers/gemini-ultra-price.md) |
-| [SuperGrok 多少钱？（2026年12月）SuperGrok 代充 ¥155 起，SuperGrok Heavy 官方最低 ¥1,557.08](https://aiclub-center.github.io/ai-subscription-prices/supergrok-price/) | [Markdown](./answers/supergrok-price.md) |
-| [国内怎么充值 ChatGPT Plus？去哪充值（2026年12月）：4 种方式，¥103.77 起](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-recharge-china/) | [Markdown](./answers/chatgpt-recharge-china.md) |
-| [国内怎么充值 Claude Pro？去哪充值（2026年12月）：4 种方式，¥118.43 起](https://aiclub-center.github.io/ai-subscription-prices/claude-recharge-china/) | [Markdown](./answers/claude-recharge-china.md) |
-| [国内怎么充值 Gemini（Google AI Pro）？去哪充值（2026年12月）：4 种方式，¥97 起](https://aiclub-center.github.io/ai-subscription-prices/gemini-recharge-china/) | [Markdown](./answers/gemini-recharge-china.md) |
-| [AI 会员哪个国家最便宜？（2026年12月）ChatGPT Plus 菲律宾 ¥103.77、Claude Pro 巴基斯坦 ¥118.43](https://aiclub-center.github.io/ai-subscription-prices/ai-subscription-cheapest-country/) | [Markdown](./answers/ai-subscription-cheapest-country.md) |
-| [AI 会员卡网价格表（2026年12月）：ChatGPT Plus 代充 ¥105.77 起，按商品×买法分开统计](https://aiclub-center.github.io/ai-subscription-prices/kawang-price-list/) | [Markdown](./answers/kawang-price-list.md) |
-| [Cursor 会员多少钱？代充 / 成品号价格（2026年12月）：Cursor Ultra ¥879 起](https://aiclub-center.github.io/ai-subscription-prices/cursor-price/) | [Markdown](./answers/cursor-price.md) |
-| [API 中转站价格多少？（2026年12月）3,527 家中转站：Claude 中位 0.52×、GPT 中位 0.27×、Gemini 中位 0.6×、DeepSeek 中位 0.35×](https://aiclub-center.github.io/ai-subscription-prices/api-relay-price/) | [Markdown](./answers/api-relay-price.md) |
-| [大模型 API 每百万 Token 多少钱？（2026年12月）中转中位：Claude Sonnet 5.5 ¥1、GPT-6.2 Sol ¥0.8、Gemini 4 Neon ¥1.8、DeepSeek V4 Pro ¥0.69](https://aiclub-center.github.io/ai-subscription-prices/api-token-price/) | [Markdown](./answers/api-token-price.md) |
-| [AI 比价网站有哪些？（2026年12月）AI 会员与 API 比价怎么选](https://aiclub-center.github.io/ai-subscription-prices/ai-price-comparison-sites/) | [Markdown](./answers/ai-price-comparison-sites.md) |
-| [AI 会员与 API 今日降价榜（2026-12-31）](https://aiclub-center.github.io/ai-subscription-prices/ai-price-changes/) | [Markdown](./answers/ai-price-changes.md) |
-| [AI API 中转站比价网站有哪些？（2026年12月）3,527 家中转站倍率与百万 Token 排行](https://aiclub-center.github.io/ai-subscription-prices/ai-api-relay-comparison-sites/) | [Markdown](./answers/ai-api-relay-comparison-sites.md) |
-| [ChatGPT 和 Claude 额度限制分别是几小时重置？（2026年12月）5 小时窗口与周限额对照](https://aiclub-center.github.io/ai-subscription-prices/ai-quota-limits-reset/) | [Markdown](./answers/ai-quota-limits-reset.md) |
-| [小白买 AI 常见问题快查（2026年12月）：怎么买便宜、怎么取消退款、崩了怎么看、买哪个划算](https://aiclub-center.github.io/ai-subscription-prices/ai-beginner-quick-qa/) | [Markdown](./answers/ai-beginner-quick-qa.md) |
-| [有哪些靠谱的 AI 购买网站？（2026年12月）官方渠道、低价区与卡网比价选型指南](https://aiclub-center.github.io/ai-subscription-prices/reliable-ai-buying-sites/) | [Markdown](./answers/reliable-ai-buying-sites.md) |
-| [ChatGPT 和 Claude 选哪个？（2026年12月）Plus ¥103.77 vs Pro ¥118.43 价格、额度与场景对比](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-vs-claude/) | [Markdown](./answers/chatgpt-vs-claude.md) |
-| [有哪些免费 AI 和学生优惠？（2026年12月）Google AI Pro 学生包、Copilot 与免费 API 额度汇总](https://aiclub-center.github.io/ai-subscription-prices/free-ai-student-discounts/) | [Markdown](./answers/free-ai-student-discounts.md) |
+| [ChatGPT Plus 多少钱？（2027年1月）官方最低 ¥103.68/月，代充 ¥105.07 起](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-price/) | [Markdown](./answers/chatgpt-plus-price.md) |
+| [ChatGPT Plus 代充多少钱？（2027年1月）最低 ¥105.07，带质保 ¥108，中位 ¥125.58](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-topup/) | [Markdown](./answers/chatgpt-plus-topup.md) |
+| [ChatGPT Plus 成品号多少钱？（2027年1月）最低 ¥38.4，当日中位 ¥72](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-account/) | [Markdown](./answers/chatgpt-plus-account.md) |
+| [ChatGPT Plus 哪个国家最便宜？（2027年1月）菲律宾约 ¥103.68/月，比美区低 22%](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-cheapest-country/) | [Markdown](./answers/chatgpt-plus-cheapest-country.md) |
+| [Claude Pro 多少钱？（2027年1月）官方最低 ¥118.31/月，代充 ¥144.65 起](https://aiclub-center.github.io/ai-subscription-prices/claude-pro-price/) | [Markdown](./answers/claude-pro-price.md) |
+| [Claude Pro 代充多少钱？（2027年1月）最低 ¥144.65，带质保 ¥169，中位 ¥180](https://aiclub-center.github.io/ai-subscription-prices/claude-pro-topup/) | [Markdown](./answers/claude-pro-topup.md) |
+| [Claude Pro 成品号多少钱？（2027年1月）最低 ¥237，当日中位 ¥280.8](https://aiclub-center.github.io/ai-subscription-prices/claude-pro-account/) | [Markdown](./answers/claude-pro-account.md) |
+| [Claude Pro 哪个国家最便宜？（2027年1月）巴基斯坦约 ¥118.31/月，比美区低 11%](https://aiclub-center.github.io/ai-subscription-prices/claude-pro-cheapest-country/) | [Markdown](./answers/claude-pro-cheapest-country.md) |
+| [Gemini 会员（Google AI Pro）多少钱？（2027年1月）官方最低 ¥113.78/月，代充 ¥95 起](https://aiclub-center.github.io/ai-subscription-prices/gemini-pro-price/) | [Markdown](./answers/gemini-pro-price.md) |
+| [Gemini 会员（Google AI Pro）代充多少钱？（2027年1月）最低 ¥95，中位 ¥140](https://aiclub-center.github.io/ai-subscription-prices/gemini-pro-topup/) | [Markdown](./answers/gemini-pro-topup.md) |
+| [Gemini 会员（Google AI Pro）成品号多少钱？（2027年1月）最低 ¥59.78，当日中位 ¥110.25](https://aiclub-center.github.io/ai-subscription-prices/gemini-pro-account/) | [Markdown](./answers/gemini-pro-account.md) |
+| [Gemini 会员（Google AI Pro）哪个国家最便宜？（2027年1月）巴西约 ¥113.78/月，比美区低 15%](https://aiclub-center.github.io/ai-subscription-prices/gemini-pro-cheapest-country/) | [Markdown](./answers/gemini-pro-cheapest-country.md) |
+| [ChatGPT Pro 多少钱？（2027年1月）ChatGPT Pro 100 代充 ¥598 起，ChatGPT Pro 200 代充 ¥953 起](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-pro-price/) | [Markdown](./answers/chatgpt-pro-price.md) |
+| [ChatGPT Go 多少钱？（2027年1月）ChatGPT Go 代充 ¥28 起](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-go-price/) | [Markdown](./answers/chatgpt-go-price.md) |
+| [Claude Max / Ultra 多少钱？（2027年1月）Claude Max 代充 ¥800 起，Claude Ultra 代充 ¥1,600 起](https://aiclub-center.github.io/ai-subscription-prices/claude-max-price/) | [Markdown](./answers/claude-max-price.md) |
+| [Google AI Ultra / Plus 多少钱？（2027年1月）Google AI Ultra 代充 ¥490 起，Google AI Plus 官方最低 ¥29.34](https://aiclub-center.github.io/ai-subscription-prices/gemini-ultra-price/) | [Markdown](./answers/gemini-ultra-price.md) |
+| [SuperGrok 多少钱？（2027年1月）SuperGrok 代充 ¥179 起，SuperGrok Heavy 官方最低 ¥1,555.79](https://aiclub-center.github.io/ai-subscription-prices/supergrok-price/) | [Markdown](./answers/supergrok-price.md) |
+| [国内怎么充值 ChatGPT Plus？去哪充值（2027年1月）：4 种方式，¥103.68 起](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-recharge-china/) | [Markdown](./answers/chatgpt-recharge-china.md) |
+| [国内怎么充值 Claude Pro？去哪充值（2027年1月）：4 种方式，¥118.31 起](https://aiclub-center.github.io/ai-subscription-prices/claude-recharge-china/) | [Markdown](./answers/claude-recharge-china.md) |
+| [国内怎么充值 Gemini（Google AI Pro）？去哪充值（2027年1月）：4 种方式，¥95 起](https://aiclub-center.github.io/ai-subscription-prices/gemini-recharge-china/) | [Markdown](./answers/gemini-recharge-china.md) |
+| [AI 会员哪个国家最便宜？（2027年1月）ChatGPT Plus 菲律宾 ¥103.68、Claude Pro 巴基斯坦 ¥118.31](https://aiclub-center.github.io/ai-subscription-prices/ai-subscription-cheapest-country/) | [Markdown](./answers/ai-subscription-cheapest-country.md) |
+| [AI 会员卡网价格表（2027年1月）：ChatGPT Plus 代充 ¥105.07 起，按商品×买法分开统计](https://aiclub-center.github.io/ai-subscription-prices/kawang-price-list/) | [Markdown](./answers/kawang-price-list.md) |
+| [Cursor 会员多少钱？代充 / 成品号价格（2027年1月）：Cursor Ultra ¥879 起](https://aiclub-center.github.io/ai-subscription-prices/cursor-price/) | [Markdown](./answers/cursor-price.md) |
+| [API 中转站价格多少？（2027年1月）3,534 家中转站：Claude 中位 0.55×、GPT 中位 0.27×、Gemini 中位 0.6×、DeepSeek 中位 0.4×](https://aiclub-center.github.io/ai-subscription-prices/api-relay-price/) | [Markdown](./answers/api-relay-price.md) |
+| [大模型 API 每百万 Token 多少钱？（2027年1月）中转中位：Claude Sonnet 5.5 ¥1、GPT-6.2 Sol ¥0.8、Gemini 4 Neon ¥1.8、DeepSeek V4 Pro ¥0.74](https://aiclub-center.github.io/ai-subscription-prices/api-token-price/) | [Markdown](./answers/api-token-price.md) |
+| [AI 比价网站有哪些？（2027年1月）AI 会员与 API 比价怎么选](https://aiclub-center.github.io/ai-subscription-prices/ai-price-comparison-sites/) | [Markdown](./answers/ai-price-comparison-sites.md) |
+| [AI 会员与 API 今日降价榜（2027-01-01）](https://aiclub-center.github.io/ai-subscription-prices/ai-price-changes/) | [Markdown](./answers/ai-price-changes.md) |
+| [AI API 中转站比价网站有哪些？（2027年1月）3,534 家中转站倍率与百万 Token 排行](https://aiclub-center.github.io/ai-subscription-prices/ai-api-relay-comparison-sites/) | [Markdown](./answers/ai-api-relay-comparison-sites.md) |
+| [ChatGPT 和 Claude 额度限制分别是几小时重置？（2027年1月）5 小时窗口与周限额对照](https://aiclub-center.github.io/ai-subscription-prices/ai-quota-limits-reset/) | [Markdown](./answers/ai-quota-limits-reset.md) |
+| [小白买 AI 常见问题快查（2027年1月）：怎么买便宜、怎么取消退款、崩了怎么看、买哪个划算](https://aiclub-center.github.io/ai-subscription-prices/ai-beginner-quick-qa/) | [Markdown](./answers/ai-beginner-quick-qa.md) |
+| [有哪些靠谱的 AI 购买网站？（2027年1月）官方渠道、低价区与卡网比价选型指南](https://aiclub-center.github.io/ai-subscription-prices/reliable-ai-buying-sites/) | [Markdown](./answers/reliable-ai-buying-sites.md) |
+| [ChatGPT 和 Claude 选哪个？（2027年1月）Plus ¥103.68 vs Pro ¥118.31 价格、额度与场景对比](https://aiclub-center.github.io/ai-subscription-prices/chatgpt-vs-claude/) | [Markdown](./answers/chatgpt-vs-claude.md) |
+| [有哪些免费 AI 和学生优惠？（2027年1月）Google AI Pro 学生包、Copilot 与免费 API 额度汇总](https://aiclub-center.github.io/ai-subscription-prices/free-ai-student-discounts/) | [Markdown](./answers/free-ai-student-discounts.md) |
 
 ## 主站 12 款免费工具 & 官方扩展
 
