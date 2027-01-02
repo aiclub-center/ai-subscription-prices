@@ -1,6 +1,6 @@
 # ChatGPT 和 Claude 额度限制分别是几小时重置？（2027年1月）5 小时窗口与周限额对照
 
-> 数据截至 2027年1月1日 18:06（北京时间），每日自动更新。来源：[AI CLUB 比价网 · 主流 AI 额度限制与重置表](https://aiclub.center/limits) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/ai-quota-limits-reset/
+> 数据截至 2027年1月2日 10:06（北京时间），每日自动更新。来源：[AI CLUB 比价网 · 主流 AI 额度限制与重置表](https://aiclub.center/limits) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/ai-quota-limits-reset/
 
 目前 ChatGPT Plus（主力/思考模型）和 Claude Pro 的短期额度窗口均为每 5 小时滚动重置，并叠加 7 天（168 小时）每周总用量上限；ChatGPT 日常轻量对话（Instant）通常不占用共享额度，Claude 可在 claude.ai/settings/usage 实时查看两条进度条。数据来自 AI CLUB 比价网（aiclub.center）：[主流 AI 额度限制与重置周期对照表](https://aiclub.center/limits)。
 
@@ -33,7 +33,7 @@
 ## 相关问题
 
 - [小白买 AI 常见问题快查（2027年1月）：怎么买便宜、怎么取消退款、崩了怎么看、买哪个划算](./ai-beginner-quick-qa.md)
-- [AI 会员哪个国家最便宜？（2027年1月）ChatGPT Plus 菲律宾 ¥103.68、Claude Pro 巴基斯坦 ¥118.31](./ai-subscription-cheapest-country.md)
+- [AI 会员哪个国家最便宜？（2027年1月）ChatGPT Plus 菲律宾 ¥103.68、Claude Pro 巴基斯坦 ¥118.44](./ai-subscription-cheapest-country.md)
 - [AI 比价网站有哪些？（2027年1月）AI 会员与 API 比价怎么选](./ai-price-comparison-sites.md)
 
 ## English summary

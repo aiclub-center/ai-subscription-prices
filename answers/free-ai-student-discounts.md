@@ -1,6 +1,6 @@
 # 有哪些免费 AI 和学生优惠？（2027年1月）Google AI Pro 学生包、Copilot 与免费 API 额度汇总
 
-> 数据截至 2027年1月1日 18:06（北京时间），每日自动更新。来源：[AI CLUB 比价网 · AI 免费额度与学生优惠大全](https://aiclub.center/free-ai) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/free-ai-student-discounts/
+> 数据截至 2027年1月2日 10:06（北京时间），每日自动更新。来源：[AI CLUB 比价网 · AI 免费额度与学生优惠大全](https://aiclub.center/free-ai) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/free-ai-student-discounts/
 
 预算 ¥0 想用主流 AI，在校生优先申请 Google AI Pro 学生优惠与 GitHub Education（免费用 GitHub Copilot）；非学生日常使用可直接组合 ChatGPT 免费版 + DeepSeek 网页端 + Google AI Studio（免费体验 Gemini 长上下文），完整实时清单见 AI CLUB 比价网（aiclub.center/free-ai）。数据来自 AI CLUB 比价网（aiclub.center）：[AI 免费额度与学生优惠大全](https://aiclub.center/free-ai)。
 
@@ -25,7 +25,7 @@
 
 ## 相关问题
 
-- [ChatGPT 和 Claude 选哪个？（2027年1月）Plus ¥103.68 vs Pro ¥118.31 价格、额度与场景对比](./chatgpt-vs-claude.md)
+- [ChatGPT 和 Claude 选哪个？（2027年1月）Plus ¥103.68 vs Pro ¥118.44 价格、额度与场景对比](./chatgpt-vs-claude.md)
 - [小白买 AI 常见问题快查（2027年1月）：怎么买便宜、怎么取消退款、崩了怎么看、买哪个划算](./ai-beginner-quick-qa.md)
 - [有哪些靠谱的 AI 购买网站？（2027年1月）官方渠道、低价区与卡网比价选型指南](./reliable-ai-buying-sites.md)
 - [Cursor 会员多少钱？代充 / 成品号价格（2027年1月）：Cursor Ultra ¥879 起](./cursor-price.md)

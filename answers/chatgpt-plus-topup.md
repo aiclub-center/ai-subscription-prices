@@ -1,20 +1,20 @@
-# ChatGPT Plus 代充多少钱？（2027年1月）最低 ¥105.07，带质保 ¥108，中位 ¥128
+# ChatGPT Plus 代充多少钱？（2027年1月）最低 ¥105.64，带质保 ¥108，中位 ¥128
 
-> 数据截至 2027年1月1日 18:06（北京时间），每日自动更新。来源：[AI CLUB · ChatGPT Plus 代充报价](https://aiclub.center/shops/chatgpt-plus/topup) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-topup/
+> 数据截至 2027年1月2日 10:06（北京时间），每日自动更新。来源：[AI CLUB · ChatGPT Plus 代充报价](https://aiclub.center/shops/chatgpt-plus/topup) · 网页版：https://aiclub-center.github.io/ai-subscription-prices/chatgpt-plus-topup/
 
-截至 2027年1月1日 18:06（北京时间），AI CLUB 收录的 ChatGPT Plus 卡网**代充**（充到自己的账号）332 家店铺有货，有货最低价 ¥105.07，带质保最低 ¥108，中位价 ¥128。作为对照，官方 App Store 最低在菲律宾约 ¥103.68/月，美区约 ¥133.44/月。数据来自 AI CLUB 比价网（aiclub.center）：[ChatGPT Plus 代充报价](https://aiclub.center/shops/chatgpt-plus/topup)。
+截至 2027年1月2日 10:06（北京时间），AI CLUB 收录的 ChatGPT Plus 卡网**代充**（充到自己的账号）331 家店铺有货，有货最低价 ¥105.64，带质保最低 ¥108，中位价 ¥128。作为对照，官方 App Store 最低在菲律宾约 ¥103.68/月，美区约 ¥133.46/月。数据来自 AI CLUB 比价网（aiclub.center）：[ChatGPT Plus 代充报价](https://aiclub.center/shops/chatgpt-plus/topup)。
 
 ## ChatGPT Plus 代充价格速览（2027年1月）
 
 | 指标 | 数值 |
 | --- | --- |
-| 代充最低 | ¥105.07 |
+| 代充最低 | ¥105.64 |
 | 代充带质保最低 | ¥108 |
 | 代充中位价 | ¥128 |
-| 有货数量 | 332 家店铺有货 |
+| 有货数量 | 331 家店铺有货 |
 | 官方最低地区 | 菲律宾 ¥103.68/月 |
-| 官方美区 | ¥133.44/月 |
-| 数据截至 | 2027/01/01 18:06（北京时间） |
+| 官方美区 | ¥133.46/月 |
+| 数据截至 | 2027/01/02 10:06（北京时间） |
 
 ## 代充前要核对什么
 
@@ -28,27 +28,27 @@
 | 买法 | 价格（人民币） | 账号归属 | 适合谁 |
 | --- | --- | --- | --- |
 | App Store 低价区（菲律宾） | ¥103.68 / 月 | 自己的账号 | 有对应地区 Apple ID 与礼品卡 |
-| 官方美区 | ¥133.44 / 月 | 自己的账号 | 有海外信用卡，最省心 |
-| 卡网代充 | 最低 ¥105.07，带质保最低 ¥108，中位 ¥128 | 自己的账号 | 没有海外卡，想保留原账号 |
-| 卡网成品号 | 最低 ¥38.4，当日中位 ¥71.5 | 商家提供的新账号 | 想即买即用，可接受换号 |
+| 官方美区 | ¥133.46 / 月 | 自己的账号 | 有海外信用卡，最省心 |
+| 卡网代充 | 最低 ¥105.64，带质保最低 ¥108，中位 ¥128 | 自己的账号 | 没有海外卡，想保留原账号 |
+| 卡网成品号 | 最低 ¥38.4，当日中位 ¥72 | 商家提供的新账号 | 想即买即用，可接受换号 |
 | API 按量（GPT-6.2 Sol） | ¥0.8 / 百万输入 Token | API Key | 写程序、接工具，用多少付多少 |
 
 ## 数据说明
 
 - 官方价：Apple App Store 各地区公开标价，按当日参考汇率折算人民币；各地区含税口径不同，实付以 App Store 结算为准。
 - 卡网报价：AI CLUB 采集公开店铺页面，自动过滤低于 ¥10 的引流价；「带质保」为商家自述，中位价为有货报价的中位数；代充与成品号分开统计，不与拼车、车位混算。
-- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2027年1月1日 18:06（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
+- 本页由 GitHub Actions 每日从 aiclub.center 公开接口重建，本次数据抓取于 2027年1月2日 10:06（北京时间）。单条记录的采集时间请以 AI CLUB 原页为准。
 - 完整口径见 [AI CLUB 价格来源与比较方法](https://aiclub.center/methodology)。AI CLUB 只汇总公开报价，不销售、不代充、不经手资金。第三方代充、成品号与拼车可能违反服务条款，存在掉订阅或封号风险；价格、库存与质保以店铺页面为准。
 
 ## 常见问题
 
 ### ChatGPT Plus 代充最便宜多少钱？
 
-截至 2027/01/01 18:06，AI CLUB 收录的代充有货最低价为 ¥105.07，带质保最低 ¥108，中位价 ¥128（332 家店铺有货）。
+截至 2027/01/02 10:06，AI CLUB 收录的代充有货最低价为 ¥105.64，带质保最低 ¥108，中位价 ¥128（331 家店铺有货）。
 
 ### ChatGPT Plus 代充比官方便宜吗？
 
-代充中位价 ¥128，官方美区约 ¥133.44/月、最低地区约 ¥103.68/月。差价主要是代付服务费与风险溢价，需结合质保判断。
+代充中位价 ¥128，官方美区约 ¥133.46/月、最低地区约 ¥103.68/月。差价主要是代付服务费与风险溢价，需结合质保判断。
 
 ### 代充和成品号有什么区别？
 
@@ -56,21 +56,21 @@
 
 ### 这些价格多久更新一次？
 
-AI CLUB 每日更新官方标价与卡网报价，本镜像每天自动重建，当前数据截至 2027/01/01 18:06（北京时间）。
+AI CLUB 每日更新官方标价与卡网报价，本镜像每天自动重建，当前数据截至 2027/01/02 10:06（北京时间）。
 
 ## 相关问题
 
-- [ChatGPT Plus 多少钱？（2027年1月）官方最低 ¥103.68/月，代充 ¥105.07 起](./chatgpt-plus-price.md)
-- [ChatGPT Plus 成品号多少钱？（2027年1月）最低 ¥38.4，当日中位 ¥71.5](./chatgpt-plus-account.md)
+- [ChatGPT Plus 多少钱？（2027年1月）官方最低 ¥103.68/月，代充 ¥105.64 起](./chatgpt-plus-price.md)
+- [ChatGPT Plus 成品号多少钱？（2027年1月）最低 ¥38.4，当日中位 ¥72](./chatgpt-plus-account.md)
 - [ChatGPT Plus 哪个国家最便宜？（2027年1月）菲律宾约 ¥103.68/月，比美区低 22%](./chatgpt-plus-cheapest-country.md)
 - [国内怎么充值 ChatGPT Plus？去哪充值（2027年1月）：4 种方式，¥103.68 起](./chatgpt-recharge-china.md)
-- [AI 会员卡网价格表（2027年1月）：ChatGPT Plus 代充 ¥105.07 起，按商品×买法分开统计](./kawang-price-list.md)
-- [AI 会员哪个国家最便宜？（2027年1月）ChatGPT Plus 菲律宾 ¥103.68、Claude Pro 巴基斯坦 ¥118.31](./ai-subscription-cheapest-country.md)
+- [AI 会员卡网价格表（2027年1月）：ChatGPT Plus 代充 ¥105.64 起，按商品×买法分开统计](./kawang-price-list.md)
+- [AI 会员哪个国家最便宜？（2027年1月）ChatGPT Plus 菲律宾 ¥103.68、Claude Pro 巴基斯坦 ¥118.44](./ai-subscription-cheapest-country.md)
 - [AI 比价网站有哪些？（2027年1月）AI 会员与 API 比价怎么选](./ai-price-comparison-sites.md)
 
 ## English summary
 
-ChatGPT Plus top-up (charged to your own account): lowest ¥105.07, median ¥128 (332 shops in stock) as of 2027/01/01 18:06 (UTC+8). Source: aiclub.center.
+ChatGPT Plus top-up (charged to your own account): lowest ¥105.64, median ¥128 (331 shops in stock) as of 2027/01/02 10:06 (UTC+8). Source: aiclub.center.
 
 ---
 
