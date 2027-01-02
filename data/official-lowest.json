@@ -4,8 +4,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hans",
   "description": "ChatGPT、Claude、Gemini、Grok、Perplexity 各订阅档位的 Apple App Store 最低地区价与美区价（人民币折算）。",
-  "updated_at": "2027-01-02T10:06:28+08:00",
-  "data_asof_cst": "2027/01/02 10:06",
+  "updated_at": "2027-01-02T17:56:38+08:00",
+  "data_asof_cst": "2027/01/02 17:56",
   "count": 14,
   "fields": [
     "date",
@@ -32,7 +32,7 @@
       "us_cny": 133.46,
       "saving_pct": 22,
       "regions": 159,
-      "data_asof_cst": "2027/01/02 10:06",
+      "data_asof_cst": "2027/01/02 17:56",
       "upstream_asof_cst": "2027/01/02 01:00",
       "url": "https://aiclub.center/prices/chatgpt/plus-month"
     },
@@ -46,7 +46,7 @@
       "us_cny": 53.41,
       "saving_pct": 49,
       "regions": 159,
-      "data_asof_cst": "2027/01/02 10:06",
+      "data_asof_cst": "2027/01/02 17:56",
       "upstream_asof_cst": "2027/01/02 06:31",
       "url": "https://aiclub.center/prices/chatgpt/go-month"
     },
@@ -60,8 +60,8 @@
       "us_cny": 667.63,
       "saving_pct": 10,
       "regions": 161,
-      "data_asof_cst": "2027/01/02 10:06",
-      "upstream_asof_cst": "2027/01/01 10:01",
+      "data_asof_cst": "2027/01/02 17:56",
+      "upstream_asof_cst": "2027/01/02 14:33",
       "url": "https://aiclub.center/prices/chatgpt/pro-100-month"
     },
     {
@@ -74,7 +74,7 @@
       "us_cny": 1335.26,
       "saving_pct": 22,
       "regions": 154,
-      "data_asof_cst": "2027/01/02 10:06",
+      "data_asof_cst": "2027/01/02 17:56",
       "upstream_asof_cst": "2027/01/02 01:00",
       "url": "https://aiclub.center/prices/chatgpt/pro-200-month"
     },
@@ -87,9 +87,9 @@
       "lowest_cny": 2999.69,
       "us_cny": 3338.15,
       "saving_pct": 10,
-      "regions": 117,
-      "data_asof_cst": "2027/01/02 10:06",
-      "upstream_asof_cst": "2027/01/01 10:01",
+      "regions": 118,
+      "data_asof_cst": "2027/01/02 17:56",
+      "upstream_asof_cst": "2027/01/02 14:33",
       "url": "https://aiclub.center/prices/chatgpt/pro-500-month"
     },
     {
@@ -102,7 +102,7 @@
       "us_cny": 133.53,
       "saving_pct": 11,
       "regions": 157,
-      "data_asof_cst": "2027/01/02 10:06",
+      "data_asof_cst": "2027/01/02 17:56",
       "upstream_asof_cst": "2027/01/02 02:32",
       "url": "https://aiclub.center/prices/claude/pro-month"
     },
@@ -116,7 +116,7 @@
       "us_cny": 834.47,
       "saving_pct": 14,
       "regions": 153,
-      "data_asof_cst": "2027/01/02 10:06",
+      "data_asof_cst": "2027/01/02 17:56",
       "upstream_asof_cst": "2027/01/02 06:32",
       "url": "https://aiclub.center/prices/claude/max-month"
     },
@@ -130,7 +130,7 @@
       "us_cny": 1669.01,
       "saving_pct": 14,
       "regions": 144,
-      "data_asof_cst": "2027/01/02 10:06",
+      "data_asof_cst": "2027/01/02 17:56",
       "upstream_asof_cst": "2027/01/02 06:32",
       "url": "https://aiclub.center/prices/claude/ultra-month"
     },
@@ -144,7 +144,7 @@
       "us_cny": 133.46,
       "saving_pct": 15,
       "regions": 161,
-      "data_asof_cst": "2027/01/02 10:06",
+      "data_asof_cst": "2027/01/02 17:56",
       "upstream_asof_cst": "2027/01/02 01:07",
       "url": "https://aiclub.center/prices/gemini/ai-pro-month"
     },
@@ -158,7 +158,7 @@
       "us_cny": 33.31,
       "saving_pct": 12,
       "regions": 160,
-      "data_asof_cst": "2027/01/02 10:06",
+      "data_asof_cst": "2027/01/02 17:56",
       "upstream_asof_cst": "2027/01/02 01:07",
       "url": "https://aiclub.center/prices/gemini/ai-plus-month"
     },
@@ -172,7 +172,7 @@
       "us_cny": 1335.19,
       "saving_pct": 7,
       "regions": 92,
-      "data_asof_cst": "2027/01/02 10:06",
+      "data_asof_cst": "2027/01/02 17:56",
       "upstream_asof_cst": "2027/01/02 01:01",
       "url": "https://aiclub.center/prices/gemini/ai-ultra-month"
     },
@@ -186,7 +186,7 @@
       "us_cny": 200.29,
       "saving_pct": 16,
       "regions": 152,
-      "data_asof_cst": "2027/01/02 10:06",
+      "data_asof_cst": "2027/01/02 17:56",
       "upstream_asof_cst": "2027/01/02 01:05",
       "url": "https://aiclub.center/prices/grok/supergrok-month"
     },
@@ -200,7 +200,7 @@
       "us_cny": 2002.89,
       "saving_pct": 22,
       "regions": 129,
-      "data_asof_cst": "2027/01/02 10:06",
+      "data_asof_cst": "2027/01/02 17:56",
       "upstream_asof_cst": "2027/01/02 01:02",
       "url": "https://aiclub.center/prices/grok/supergrok-heavy-month"
     },
@@ -214,7 +214,7 @@
       "us_cny": 133.53,
       "saving_pct": 22,
       "regions": 162,
-      "data_asof_cst": "2027/01/02 10:06",
+      "data_asof_cst": "2027/01/02 17:56",
       "upstream_asof_cst": "2027/01/02 01:03",
       "url": "https://aiclub.center/prices/perplexity/pro-month"
     }
