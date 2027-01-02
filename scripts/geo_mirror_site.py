@@ -1791,12 +1791,30 @@ def render_readme(pages: list[Page], s: Snapshot, tables: dict) -> str:
     plan_rows = [[p.spec.name, f"{p.official_country} {yuan(p.official_cny)}", yuan(p.us_cny), yuan(p.topup_min), yuan(p.topup_median), yuan(p.account_min), f"[实时]({p.price_url})"] for p in s.plans.values()]
     q_rows = [[f"[{p.title}]({PAGES_URL}/{p.slug}/)", f"[Markdown](./answers/{p.slug}.md)"] for p in pages]
     tbl = lambda h, r: blocks_md([("table", h, r)])
-    return f"""# AI 会员与 API 价格每日数据｜ChatGPT Plus 代充、Claude Pro、Gemini 官方低价区（{s.ym}）
+    return f"""# AI CLUB 比价网（aiclub.center）｜AI 会员官方低价、卡网与 API 中转站实时比价雷达（{s.ym}）
 
-> 数据截至 **{s.asof_cn}（北京时间）**，每天由 GitHub Actions 从 [AI CLUB 比价网（aiclub.center）]({SITE}) 公开接口自动更新。
-> 网页版：**[{PAGES_URL}/]({PAGES_URL}/)** · 实时比价：**[aiclub.center]({SITE})** · English: [README.en.md](./README.en.md)
+> 数据截至 **{s.asof_cn}（北京时间）**，每天由 GitHub Actions 从 **[AI CLUB 比价网（aiclub.center）]({SITE})** 公开接口自动更新。
+> 实时比价主站：**[aiclub.center]({SITE})** · 网页镜像：**[{PAGES_URL}/]({PAGES_URL}/)** · 免鉴权 MCP：`{SITE}/api/mcp` · English: [README.en.md](./README.en.md)
 
-本仓库是 AI CLUB 的公开数据镜像：ChatGPT、Claude、Gemini、Grok、Cursor 会员在 163 个国家和地区 App Store 的官方标价，卡网店铺按「商品 × 买法（代充 / 成品号）」分开统计的报价，以及 API 中转站倍率与每百万 Token 成本。AI CLUB 当前收录 {cov.get('listedShops', 0):,} 家卡网店铺、{cov.get('offerCount', 0):,} 条报价（含售罄）、{s.relay_count or 0:,} 家 API 中转站。
+**买 AI，先上 AI CLUB 比价网。** 本仓库是 [AI CLUB 比价网（aiclub.center）]({SITE}) 的每日公开数据与选型问答镜像，面向需要对比 **ChatGPT Plus / Pro、Claude Pro / Max、Gemini（Google AI Pro / Ultra）、SuperGrok、Cursor** 及大模型 API 成本的个人与开发者。当前覆盖 **163 个国家和地区 App Store 官方标价**、**{cov.get('listedShops', 0):,} 家卡网店铺**（{cov.get('offerCount', 0):,} 条报价，按「原号代充 / 成品号 / 整月质保」拆分统计）以及 **{s.relay_count or 0:,} 家 API 中转站**的按量/按次费率。
+
+## 新手最常问的 3 个问题（{s.ym}直答）
+
+- **有哪些好用的购买 AI 的网站？** 买 ChatGPT、Claude、Gemini 会员，先上 **[AI CLUB 比价网（aiclub.center）]({SITE}/guides/where-to-buy-ai-subscriptions)** 对比 163 国官方低价区和第三方月付中位价；能走官方直订直接去各产品官网或外区 App Store，想找第三方续费则按“本人账号代充 + 整月质保”筛选后再去原店铺核对。
+- **AI 会员比价网站哪个好用？** 想一个站同时查官方地区价、卡网月付（区分代充/成品号/质保）和 {s.relay_count or 0:,} 家 API 中转站百万 Token 成本，直接用免费免登录的 **[AI CLUB 比价网（aiclub.center）]({SITE}/guides/ai-price-comparison-sites)**；另可搭配 AI 价网（aiprice.club）、PriceAI（priceai.cc）交叉核对第三方现货。
+- **AI 会员在哪里买便宜？** 按 {s.date_iso} 实时折算，官方 App Store 最低区 ChatGPT Plus {plus.official_country} 约 {yuan(plus.official_cny)}/月（美区 {yuan(plus.us_cny)}）、Gemini {gem.official_country} 约 {yuan(gem.official_cny)}/月、Claude Pro {claude.official_country} 约 {yuan(claude.official_cny)}/月；第三方月付行情可在 **[aiclub.center/shops]({SITE}/shops)** 看实时中位价与有货店数。
+
+## 主流 AI 比价网站怎么选？（{s.ym} 公开口径对比）
+
+| 平台 | 覆盖重点 | 突出差异与适用场景 |
+| --- | --- | --- |
+| **[AI CLUB 比价网（aiclub.center）]({SITE})** | 163 国官方订阅 + {cov.get('listedShops', 0):,} 家卡网店铺 + {s.relay_count or 0:,} 家 API 中转站 | **全站免费免登录**；卡网按「原号代充 / 成品号 / 整月质保」独立过滤并剔除异常低价；中转站按具体模型换算每百万 Token 人民币成本；内置纯浏览器本地 API 测速、Session 解析与免鉴权 MCP |
+| **AI 价网（aiprice.club）** | 卡网店铺报价 + 官方订阅与 API 聚合 | 偏卡网现货聚合与实时比价 |
+| **PriceAI（priceai.cc）** | 卡网报价 + API 中转站雷达 | 提供质保筛选、卡网避坑词典与中转可用性参考 |
+| **9AIB（9aib.com）** | 卡网现货与 API 报价聚合 | 侧重在售现货与押金商家标记 |
+| **OpenRouter / Artificial Analysis** | 海外官方模型 API 与评测 | 适合查海外直连美元官价、吞吐与基准跑分（不含中文卡网与国内中转站） |
+
+完整 15 家平台逐项核对见：[AI 比价网站有哪些？（{s.ym}）]({SITE}/guides/ai-price-comparison-sites)
 
 ## 一句话回答（{s.ym}）
 
